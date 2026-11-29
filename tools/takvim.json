@@ -480,5 +480,16 @@
    "projelendirme"
   ],
   "durum": "bekliyor"
+ },
+ {
+  "no": 40,
+  "konu": "Cephe iskelesinde tip proje yeterli mi? Hangi durumda iskeleye özel statik hesap gerekir?",
+  "kategori": "saha",
+  "ilgili": [
+   "iskele-kurulum-projesi",
+   "iskele-statik-analizi",
+   "statik-analiz"
+  ],
+  "durum": "bekliyor"
  }
 ]
