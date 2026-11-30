@@ -132,7 +132,7 @@ Tarih: ______________________
 
 ### Kaynak ve dayanak notu
 
-- Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013, sayı 28633: https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm — Patlamadan korunma dokümanı yükümlülüğü ve içeriği 10. maddededir (site sayfasıyla tutarlı). Yönetmeliğin güncel (değişiklik işlenmiş) metni mevzuat.gov.tr üzerinden ayrıca kontrol edilmeli: `[DOĞRULANACAK]`.
+- Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013, sayı 28633: https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm — Patlamadan korunma dokümanı yükümlülüğü ve içeriği 10. maddededir (site sayfasıyla tutarlı). Yönetmeliğin güncel (değişiklik işlenmiş) metni mevzuat.gov.tr üzerinden ayrıca kontrol edilmeli: `[DOĞRULANACAK]`. 30 Kasım taramasında 2026 içinde bu yönetmelikte bir değişiklik bulunamadı. Tarama arama özetleriyle yapıldı, mevzuat.gov.tr açılamadı (`operasyon/mevzuat/2026-12.md`).
 - ÇSGB, "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunmalarına İlişkin Uygulama Rehberi": https://csgb.gov.tr/Media/jtdbfc44/çalişanlarin-patlayici-ortamlarin-tehlikelerinden-korunmalarina-ilişkin-uygulama-rehberi.pdf
 - Standart adları site sayfasıyla aynıdır: TS EN IEC 60079-10-1 (gaz ortamlar için bölge sınıflandırması), TS EN IEC 60079-10-2 (toz ortamlar için bölge sınıflandırması), TS EN 1127-1, TS EN IEC 60079-14. Bu listede standartlardan bölge uzaklığı, havalandırma derecesi veya katsayı aktarılmamıştır.
 - PKD'yi kimin hazırlayabileceğine dair yeterlilik şartı (unvan / belge) imza bloğuna yazılmadan önce yönetmelik metninden teyit edilmeli: `[DOĞRULANACAK]`.
