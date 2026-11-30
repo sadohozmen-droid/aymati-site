@@ -7,6 +7,10 @@ Toplu yükleme dosyaları:
 - `pazarlama/reklam/ads-editor-2026-11.csv`: anahtar kelimeler ve negatifler (Campaign, Ad group, Keyword, Match type)
 - `pazarlama/reklam/ads-editor-reklamlar-2026-11.csv`: duyarlı arama reklamları (Campaign, Ad group, Headline 1–15, Description 1–4, Final URL, Path 1, Path 2)
 
+## 30 Kasım ek değişiklik
+
+Site sahibinin talebi: *"Asma kat statik analizi ile ilgili reklam girelim."* Statik Analiz kampanyasına ayrı **Asma Kat / Mezanin Statik Analizi** reklam grubu eklendi (bölüm 4.3a): 18 anahtar kelime, 6 grup negatifi, 1 duyarlı arama reklamı. Asma kat / mezanin kelimeleri 4.3 grubundan bu gruba taşındı; 4.3 artık yalnızca çelik platform aramalarını alır. Bölüm 2 tablosundaki Statik Analiz ve toplam satırları güncellendi.
+
 ## Bu ay değişenler (Kasım 2026, revizyon — 5 Kasım)
 
 Site sahibinin talebi: *"Google reklamlarını planla; özellikle statik analiz, PKD ve projeler."* Yapı bu önceliğe göre baştan kuruldu. Bu revizyon, PR #15 ile aynı gün eklenen "2. aşama statik grupları" (eski bölüm 5) ve "bölge varyantları" (eski bölüm 6) bölümlerinin yerine geçer ve içeriklerini kapsar. 2. aşama grupları artık Statik Analiz kampanyasında; "dönüşüm ölçümü kurulmadan açılmaz" şartı tüm kampanyalar için bölüm 1'de geçerli.
@@ -48,11 +52,11 @@ Dört ayrı kampanya; her birinin **ayrı günlük bütçesi** olur (paylaşıla
 
 | Kampanya | Öncelik | Bütçe payı | Reklam grubu | Anahtar kelime |
 | --- | --- | --- | --- | --- |
-| Statik Analiz | Öncelikli | %40 | 10 | 162 |
+| Statik Analiz | Öncelikli | %40 | 11 | 171 |
 | PKD | Öncelikli | %20 | 3 | 48 |
 | Projelendirme | Öncelikli | %30 | 9 | 135 |
 | Muayene ve İş Hijyeni | İkincil | %10 | 3 | 51 |
-| **Toplam** | | **%100** | **25** | **396** |
+| **Toplam** | | **%100** | **26** | **405** |
 
 **Gerekçe:**
 
@@ -68,7 +72,8 @@ Dört ayrı kampanya; her birinin **ayrı günlük bütçesi** olur (paylaşıla
 | --- | --- | --- | --- | --- | --- |
 | Statik Analiz | 4.1 | Statik Analiz Raporu (genel) | `statik-analiz.html` | /Statik-Analiz/Rapor | 15 |
 | Statik Analiz | 4.2 | Raf Statik Analizi | `raf-statik-analizi.html` | /Raf-Statik/Analiz | 18 |
-| Statik Analiz | 4.3 | Platform / Asma Kat Statik Analizi | `platform-statik-analizi.html` | /Platform-Statik/Asma-Kat | 14 |
+| Statik Analiz | 4.3 | Platform Statik Analizi | `platform-statik-analizi.html` | /Platform-Statik/Asma-Kat | 5 |
+| Statik Analiz | 4.3a | Asma Kat / Mezanin Statik Analizi | `platform-statik-analizi.html` | /Asma-Kat/Statik-Rapor | 18 |
 | Statik Analiz | 4.4 | İskele Statik Analizi | `iskele-statik-analizi.html` | /Iskele-Statik/Rapor | 11 |
 | Statik Analiz | 4.5 | Fuar Standı Statik Analizi | `fuar-standi-statik-analizi.html` | /Fuar-Standi/Statik | 17 |
 | Statik Analiz | 4.6 | Vinç Statik Analizi | `vinc-statik-analizi.html` | /Vinc-Statik/Temel | 17 |
@@ -324,29 +329,20 @@ Bütçe payı **%40**. Tüm metinlerde imza ifadesi "MMO kayıtlı makina mühen
 | 3 | TS EN 15512, TS EN 15635 ve deprem yönetmeliğine göre hesap; yük kapasite etiketi bilgisi. | 90 |
 | 4 | Sitemizdeki örnek raporu inceleyin, raf bilgilerinizi gönderin, size dönüş yapalım. | 83 |
 
-### 4.3 Platform / Asma Kat Statik Analizi
+### 4.3 Platform Statik Analizi
 
 - **Nihai URL:** https://www.aymati.com.tr/platform-statik-analizi
 - **Görünen yol:** www.aymati.com.tr/Platform-Statik/Asma-Kat (15 / 8 karakter, sınır 15)
 
-**Anahtar kelimeler (14)**
+**Anahtar kelimeler (5)** — asma kat ve mezanin kelimeleri 30 Kasım'da 4.3a grubuna taşındı.
 
 | Anahtar kelime | Eşleme |
 | --- | --- |
 | `[platform statik analizi]` | Tam |
 | `[platform statik hesabı]` | Tam |
-| `[asma kat statik hesabı]` | Tam |
-| `[asma kat statik raporu]` | Tam |
-| `[mezanin statik hesabı]` | Tam |
 | `[çelik platform statik hesabı]` | Tam |
-| `[çelik asma kat statik]` | Tam |
-| `[mezanin kat statik raporu]` | Tam |
-| `"asma kat statik"` | Sıralı |
-| `"mezanin statik"` | Sıralı |
 | `"çelik platform statik"` | Sıralı |
-| `"asma kat taşıma kapasitesi"` | Sıralı |
 | `"platform taşıma kapasitesi"` | Sıralı |
-| `"hadımköy asma kat statik"` | Sıralı |
 
 **Grup negatifleri (sıralı):** `"web"` (Yazılım platformu), `"yazılım"` (Yazılım platformu), `"oyun"` (Alakasız)
 
@@ -378,6 +374,71 @@ Bütçe payı **%40**. Tüm metinlerde imza ifadesi "MMO kayıtlı makina mühen
 | 2 | Yük, gerilme ve deformasyon analizi Eurocode 3 ve TS 498'e göre yapılır. | 72 |
 | 3 | Rapor MMO kayıtlı makina mühendisi tarafından hazırlanır ve e-imzalı PDF teslim edilir. | 87 |
 | 4 | Mevcut asma katınızın bilgilerini gönderin, kapsamı birlikte belirleyip dönüş yapalım. | 86 |
+
+### 4.3a Asma Kat / Mezanin Statik Analizi (30 Kasım, site sahibinin talebiyle)
+
+Site sahibi asma kat statik analizi için ayrı reklam istedi. Asma kat ve mezanin aramaları 4.3'ten ayrıldı; böylece reklam metni yalnızca asma katı anlatır ve bütçe/performans ayrı izlenir. Açılış sayfası aynı hizmet sayfası (asma kat başlıkta ve ilk paragrafta geçiyor). Bilgi amaçlı aramalar ("asma kat statik hesabı gerekir mi") için reklam yerine blog yazısı yayımlandı: `blog-asma-kat-statik-hesabi-gerekir-mi` (PR #81); kampanya negatiflerindeki `"nedir"`, `"nasıl hesaplanır"` bu grupta da geçerli.
+
+- **Nihai URL:** https://www.aymati.com.tr/platform-statik-analizi
+- **Görünen yol:** www.aymati.com.tr/Asma-Kat/Statik-Rapor (8 / 12 karakter, sınır 15)
+- **Tek başına yükleme dosyaları:** `ads-editor-asma-kat-2026-11.csv` (kelimeler + negatifler), `ads-editor-asma-kat-reklam-2026-11.csv` (reklam). Ana CSV'ler de güncellendi.
+- **Hesapta 4.3 zaten yüklüyse:** önce "Platform / Asma Kat Statik Analizi" grubunun adını "Platform Statik Analizi" yapın ve o gruptaki 9 asma kat / mezanin kelimesini silin (aynı kelime iki grupta olursa gruplar birbiriyle yarışır), sonra bu iki dosyayı içe aktarın.
+
+**Anahtar kelimeler (18)**
+
+| Anahtar kelime | Eşleme |
+| --- | --- |
+| `[asma kat statik hesabı]` | Tam |
+| `[asma kat statik raporu]` | Tam |
+| `[mezanin statik hesabı]` | Tam |
+| `[çelik asma kat statik]` | Tam |
+| `[mezanin kat statik raporu]` | Tam |
+| `"asma kat statik"` | Sıralı |
+| `"mezanin statik"` | Sıralı |
+| `"asma kat taşıma kapasitesi"` | Sıralı |
+| `"hadımköy asma kat statik"` | Sıralı |
+| `[asma kat statik analizi]` | Tam |
+| `[çelik asma kat statik hesabı]` | Tam |
+| `[mezanin kat statik hesabı]` | Tam |
+| `[asma kat statik projesi]` | Tam |
+| `"depo asma kat statik"` | Sıralı |
+| `"çelik asma kat statik"` | Sıralı |
+| `"asma kat yük kapasitesi"` | Sıralı |
+| `"mezanin taşıma kapasitesi"` | Sıralı |
+| `"asma kat statik raporu"` | Sıralı |
+
+**Grup negatifleri (sıralı):** `"yapımı"` (Asma kat yaptırmak isteyen), `"imalatı"` (Asma kat yaptırmak isteyen), `"dubleks"` (Konut), `"daire"` (Konut), `"web"` (Alakasız), `"yazılım"` (Alakasız)
+
+**Başlıklar (15, sınır 30)**
+
+| # | Başlık | Kr. |
+| --- | --- | --- |
+| 1 | Asma Kat Statik Hesabı | 22 |
+| 2 | Asma Kat Statik Raporu | 22 |
+| 3 | Mezanin Kat Statik Analizi | 26 |
+| 4 | Çelik Asma Kat Taşıma Hesabı | 28 |
+| 5 | MMO Kayıtlı Mühendis İmzalı | 27 |
+| 6 | Asma Katınız Kaç Kg Taşır? | 26 |
+| 7 | Projesi Olmayan Asma Katlar | 27 |
+| 8 | Sahada Ölçüm ve Modelleme | 25 |
+| 9 | İzin Verilen Yük Belgelenir | 27 |
+| 10 | Gerekirse Güçlendirme Önerisi | 29 |
+| 11 | Depo ve Fabrika Asma Katları | 28 |
+| 12 | İSG Denetimi İçin Rapor | 23 |
+| 13 | E-İmzalı PDF Rapor | 18 |
+| 14 | İstanbul Tesislerine Hizmet | 27 |
+| 15 | Arayın veya WhatsApp Yazın | 26 |
+
+**Açıklamalar (4, sınır 90)**
+
+| # | Açıklama | Kr. |
+| --- | --- | --- |
+| 1 | Depo ve fabrikalardaki çelik asma kat ve mezaninler için taşıma kapasitesi hesabı. | 82 |
+| 2 | Projesi olmayan asma katta ölçüleri sahada alıyor, yapıyı modelleyip hesaplıyoruz. | 82 |
+| 3 | Metrekare başına izin verilen yük raporda yazılır. MMO kayıtlı mühendis imzalı. | 79 |
+| 4 | Asma katın ilçesini, ölçülerini ve kullanım amacını gönderin, size dönüş yapalım. | 81 |
+
+Başlık ve açıklamalardaki her iddia açılış sayfasında geçiyor (MMO kayıtlı makina mühendisi imzası, projesi olmayan asma katta sahada ölçüm, metrekare başına izin verilen yük, gerekirse güçlendirme önerisi, e-imzalı PDF, WhatsApp). Fiyat, yıl, garanti ifadesi yok.
 
 ### 4.4 İskele Statik Analizi
 

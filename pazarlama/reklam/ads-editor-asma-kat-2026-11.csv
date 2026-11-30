@@ -1,0 +1,25 @@
+Campaign,Ad group,Keyword,Match type
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik raporu,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,çelik asma kat statik,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin kat statik raporu,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat taşıma kapasitesi,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,hadımköy asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik analizi,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,çelik asma kat statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin kat statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik projesi,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,depo asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,çelik asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat yük kapasitesi,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin taşıma kapasitesi,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik raporu,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,yapımı,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,imalatı,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,dubleks,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,daire,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,web,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,yazılım,Negative Phrase
