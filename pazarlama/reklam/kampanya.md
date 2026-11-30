@@ -2,16 +2,38 @@
 
 Bu dosya reklam uzmanı ajanı tarafından her ay güncellenir. Ajanın hesaba erişimi yoktur; aşağıdaki yapı Google Ads Editor'e veya Google Ads arayüzüne elle girilmek üzere hazırlanmıştır. Bu dosya `site/` dışında olduğu için yayına girmez.
 
-Toplu yükleme dosyaları:
+Toplu yükleme dosyaları (Aralık):
 
-- `pazarlama/reklam/ads-editor-2026-11.csv`: anahtar kelimeler ve negatifler (Campaign, Ad group, Keyword, Match type)
-- `pazarlama/reklam/ads-editor-reklamlar-2026-11.csv`: duyarlı arama reklamları (Campaign, Ad group, Headline 1–15, Description 1–4, Final URL, Path 1, Path 2)
+- `pazarlama/reklam/ads-editor-2026-12.csv`: tüm anahtar kelimeler ve negatifler (Campaign, Ad group, Keyword, Match type). Hesap sıfırdan kurulacaksa bu.
+- `pazarlama/reklam/ads-editor-reklamlar-2026-12.csv`: tüm duyarlı arama reklamları (Campaign, Ad group, Headline 1–15, Description 1–4, Final URL, Path 1, Path 2).
+- `pazarlama/reklam/ads-editor-2026-12-ekler.csv` ve `pazarlama/reklam/ads-editor-reklamlar-2026-12-ekler.csv`: **hesapta Kasım yapısı zaten yüklüyse** yalnız bunlar yüklenir (5 Kasım revizyonundan bu yana eklenen ve değişen satırlar). Ayrıntı bölüm 9'da.
 
-## 30 Kasım ek değişiklik
+İki dosya takımı da bu dosyadan betikle üretildi; CSV ile bu dosya birebir aynı içeriktedir. Kasım CSV'leri kaldırıldı (git geçmişinde duruyor).
+
+## Bu ay değişenler (Aralık 2026 — 30 Kasım)
+
+Site sahibinin önceliği: Statik Analiz (raf, fuar standı, sahne / truss, vinç, kaldırma aparatı, monoray, tabela), PKD ve Projelendirme. Bu hizmetlerin tüm reklam grupları betikle denetlendi: her grupta 10–20 anahtar kelime, 15 başlık (≤30), 4 açıklama (≤90), görünen yol (≤15), .html'siz ve `site/` içinde var olan nihai URL, yasaklı ifade yok, hiçbir negatif (ortak, kampanya, grup) aynı kampanyadaki bir anahtar kelimeyi engellemiyor, kampanya içinde tekrarlı anahtar kelime yok.
+
+- **Eksik bulunan ve düzeltilenler:**
+  - **4.3 Platform Statik Analizi:** 30 Kasım'da asma kat kelimeleri 4.3a'ya taşınınca grupta 5 kelime kalmıştı ve reklam başlıklarının 6'sı hâlâ asma kat / mezanin anlatıyordu (görünen yol da `/Platform-Statik/Asma-Kat`). Grup 12 kelimeye çıkarıldı (çalışma / bakım platformu, çelik platform taşıma kapasitesi), reklam yalnız platformu anlatacak şekilde yeniden yazıldı, görünen yol `/Platform-Statik/Rapor` oldu. `"asma kat"`, `"mezanin"`, `"makaslı"`, `"yükseltici"`, `"sepetli"` grup negatifi eklendi.
+  - **Nihai URL yazımı:** Bölüm 2'deki "Reklam grubu → açılış sayfası" tablosu ve bölüm 3.4'teki site bağlantıları tablosu dosya adını (`raf-statik-analizi.html`) yazıyordu. Hepsi .html'siz tam adrese çevrildi (`https://www.aymati.com.tr/raf-statik-analizi`). CSV'lerdeki nihai URL'ler zaten .html'sizdi.
+- **Yeni reklam grupları (öncelikli hizmetlerde açık kalan iki sayfa):**
+  - **4.11 İskele Kurulum Projesi** (Statik Analiz): `https://www.aymati.com.tr/iskele-kurulum-projesi`. 16 kelime, 7 grup negatifi, 1 RSA. İmza ifadesi yalnızca statik hesaba bağlandı (sayfa kurma-sökme planının imzasını teklif aşamasına bırakıyor). 4.4 İskele Statik grubuna `"kurulum"` negatifi eklendi.
+  - **6.10 FM-200 Gazlı Söndürme Projesi** (Projelendirme): `https://www.aymati.com.tr/otomatik-gazli-yangin-sondurme-fm-200-projesi`. 15 kelime, 10 grup negatifi, 1 RSA, MMO imzası. 6.7 Sprinkler grubuna `"gazlı"` ve `"fm200"` negatifi eklendi.
+- **Bütçe dağılımı:** Statik %40 → **%45**, Muayene ve İş Hijyeni %10 → **%5**; Projelendirme %30 ve PKD %20 aynı. Muayene/İş hijyeni aramaları kardeş site teknikisg.com'un alanı; o site aynı kelimelerde reklam veriyorsa kampanya duraklatılır (bölüm 2). Statik kampanyası içinde grup öncelik sırası yazıldı.
+- **0 gösterim kontrol listesi:** Bölüm 1 baştan yazıldı. Eski "yayına almadan önce" adımları güncel değildi (Google etiketi PR #25 ile GTM olarak eklenmişti). Yerine 14 maddelik, sırayla bakılacak teşhis listesi geldi: reklam önizleme ve teşhis aracı, faturalama, reklamveren doğrulaması, reklam grubu / reklam düzeyinde "duraklatılmış" kalma, "düşük arama hacmi", maksimum TBM sınırı, saat dilimi, konum, dil, negatif çakışması, GTM dönüşüm etiketleri.
+- **Snippet:** Statik "Türler" listesine Sahne ve Truss, İskele Kurulum; Projelendirme "Hizmetler" listesine FM-200 Gazlı Söndürme eklendi.
+- **CSV'ler:** Aralık tam dosyaları ve "ekler" dosyaları üretildi. 30 Kasım'da eklenen ayrı asma kat CSV'leri ekler dosyalarına dahil edildi ve kaldırıldı.
+- **Arama terimleri raporu:** `sonuclar-2026-11.csv` depoda yok; hesap 0 gösterimde olduğu için rapor da boş olur. Negatif / yeni kelime analizi yapılmadı. PKD'deki "nedir" kararı (bölüm 8.2) veri gelene kadar aynı kaldı.
+- Toplam: 4 kampanya, 28 reklam grubu, 443 anahtar kelime.
+
+### Önceki değişiklikler
+
+#### 30 Kasım ek değişiklik (PR #82)
 
 Site sahibinin talebi: *"Asma kat statik analizi ile ilgili reklam girelim."* Statik Analiz kampanyasına ayrı **Asma Kat / Mezanin Statik Analizi** reklam grubu eklendi (bölüm 4.3a): 18 anahtar kelime, 6 grup negatifi, 1 duyarlı arama reklamı. Asma kat / mezanin kelimeleri 4.3 grubundan bu gruba taşındı; 4.3 artık yalnızca çelik platform aramalarını alır. Bölüm 2 tablosundaki Statik Analiz ve toplam satırları güncellendi.
 
-## Bu ay değişenler (Kasım 2026, revizyon — 5 Kasım)
+#### Kasım 2026, revizyon — 5 Kasım
 
 Site sahibinin talebi: *"Google reklamlarını planla; özellikle statik analiz, PKD ve projeler."* Yapı bu önceliğe göre baştan kuruldu. Bu revizyon, PR #15 ile aynı gün eklenen "2. aşama statik grupları" (eski bölüm 5) ve "bölge varyantları" (eski bölüm 6) bölümlerinin yerine geçer ve içeriklerini kapsar. 2. aşama grupları artık Statik Analiz kampanyasında; "dönüşüm ölçümü kurulmadan açılmaz" şartı tüm kampanyalar için bölüm 1'de geçerli.
 
@@ -28,74 +50,101 @@ Site sahibinin talebi: *"Google reklamlarını planla; özellikle statik analiz,
 - Tüm başlık, açıklama, görünen yol, site bağlantısı ve snippet karakter sayıları Python `len()` ile sayıldı (Türkçe harfler tek karakter). Betik ayrıca yasaklı ifadeleri (fiyat, garanti, %100, en ucuz, hemen, aynı gün, yıl), imza kuralını (EMO yalnızca elektrik projelerinde, MMO yalnızca statik ve mekanik projelerde, PKD'de hiçbiri), tekrarlı anahtar kelimeleri, negatiflerin anahtar kelimeleri engelleyip engellemediğini ve her nihai URL'nin `site/` içinde var olduğunu denetledi.
 - Arama terimleri raporu (`sonuclar-2026-11.csv`) henüz yok; negatif ve yeni anahtar kelime analizi yapılmadı. Bütçe rakamı yok.
 
-### Önceki değişiklikler
+#### Daha önce
 
 - **Kasım 2026, 2. güncelleme (PR #15):** Topraklama EMO başlığı geri alındı; 2. aşama statik grupları (vinç, monoray, kaldırma aparatı, fuar, sahne, tabela) ve bölge varyantları eklendi. Bu revizyonda yukarıdaki gibi kapsandı.
 - **Kasım 2026, ilk sürüm:** Tek kampanya, 8 reklam grubu (Elektrik Projesi, Raf, Platform, İskele, PKD, Topraklama, Forklift, İş Hijyeni). Bu grupların metinleri yeni yapıda ilgili kampanyalara taşındı.
 
-## 1. Yayına almadan önce yapılması gerekenler (site sahibi)
+## 1. Durum ve site sahibi kontrol listesi
 
-Hesap açma, ödeme bilgisi girme ve harcamayı başlatma site sahibine aittir.
+Hesap açma, ödeme bilgisi girme, hesaba girip ayar değiştirme ve harcamayı başlatma site sahibine aittir. Ajanın hesaba erişimi yoktur; aşağıdaki maddeler site sahibinin Google Ads arayüzünde bakacağı yerlerdir.
 
-1. **Google Ads hesabı:** ads.google.com adresinde şirketin Google hesabıyla (ör. info@aymati.com.tr) hesap açın. Kurulum sihirbazı "Akıllı kampanya" önerirse **"Uzman moduna geç"** seçeneğiyle kampanya oluşturmadan hesabı tamamlayın. Ülke: Türkiye, saat dilimi: (GMT+03:00) İstanbul, para birimi: TRY. **Saat dilimi ve para birimi sonradan değiştirilemez.**
-2. **Faturalama:** Ödeme profili türü "Kuruluş". Ticari ünvanı, adresi, vergi dairesini ve vergi numarasını girin; ödeme yöntemini (kart) ekleyin. Faturalar ve belgeler Faturalama > Belgeler bölümünden indirilir. Google reklamveren doğrulaması (kimlik / kuruluş bilgisi) isteyebilir; vergi levhası ve ticaret sicil bilgisini hazır tutun.
-3. **Dönüşüm işlemlerini oluşturun** (Hedefler > Dönüşümler > Yeni dönüşüm işlemi > Web sitesi > manuel kurulum). Bölüm 3.2'deki üç dönüşümü oluşturun; Google'ın vereceği **dönüşüm kimliği (AW-…) ve üç dönüşüm etiketini** bu depoya not olarak iletin.
-4. **Sitede Google etiketi yok.** Dönüşüm kimliği gelince ayrı bir PR'da tüm sayfalara Google etiketi (gtag.js) ve bölüm 3.2'deki olaylar eklenecek. **Bu yapılmadan reklam açılmamalı**, çünkü yalnızca tıklama ölçülür ve teklif stratejisi öğrenemez.
-5. **Çerez / KVKK:** Google etiketi çerez kullanır. `kvkk.html` ve aydınlatma metnine reklam ölçüm çerezleri eklenmeli; açık rıza (çerez onay bandı) gerekip gerekmediğini hukuk danışmanınızla netleştirin. Etiket PR'ı bu karara göre hazırlanacak.
-6. **Test:** Etiket PR'ı yayına girdikten sonra Google Etiket Asistanı (tagassistant.google.com) ile teklif formunu (WhatsApp'a aktarım), bir telefon bağlantısını ve bir WhatsApp bağlantısını deneyin. Dönüşümler Google Ads'te 24 saat içinde "Kayıt yapılıyor" durumuna geçmeli.
-7. **Google Ads Editor** programını kurun, hesabı indirin ve bölüm 9'daki gibi iki CSV dosyasını içe aktarın. Kampanyaları **duraklatılmış** olarak yükleyin, ayarları (bölüm 3) kontrol edip yayınlayın.
-8. Kampanya bütçelerini bölüm 2'deki yüzdelere göre girin ve kampanyaları etkinleştirin.
+### 1.1 Tamamlananlar (depodan doğrulanabilen)
+
+- **Google etiketi:** Google Tag Manager (`GTM-T8L9P64K`) PR #25 ile sitedeki tüm sayfalara eklendi (108/108 HTML sayfası). Sayfalar şu olayları `dataLayer`'a gönderiyor: `teklif_gonderimi` (teklif formu; `yontem: whatsapp` veya `form`), `telefon_tiklama`, `whatsapp_tiklama`, `eposta_tiklama`.
+- **Kampanyalar:** 16 Kasım raporuna göre hesapta kampanyalar "Uygun" durumda, ancak 6–9 Kasım arasında **0 gösterim** alındı. 23 Kasım raporunda da "Kampanya teşhisleri" ekranının görüntüsü hâlâ bekleniyordu. Supermetrics'e Google Ads hesabı bağlı değil, bu yüzden ajanlar hesap verisini göremiyor.
+
+Not: 7–8 Kasım cumartesi-pazar. Reklam planlaması yalnız hafta içi olduğu için o iki günde 0 gösterim beklenir. Sorun 6 ve 9 Kasım (cuma, pazartesi) için de geçerliyse aşağıdaki liste uygulanmalı.
+
+### 1.2 0 gösterim kontrol listesi (sırayla bakın)
+
+Her maddeyi kontrol edip sonucunu (ekran görüntüsü yeterli) bir sonraki haftalık rapora iletin. Kampanyalar hâlâ 0 gösterimdeyse sorun büyük olasılıkla ilk beş maddeden birindedir.
+
+1. [ ] **Reklam önizleme ve teşhis aracı:** Araçlar > Sorun giderme > Reklam önizleme ve teşhis. Konum "İstanbul", dil "Türkçe", cihaz "Mobil" seçip `raf statik analizi` ve `patlamadan korunma dokümanı` aramalarını deneyin. Araç reklamın neden gösterilmediğini doğrudan yazar (ör. "reklam planlaması", "teklif düşük", "düşük arama hacmi"). Bu ekranın görüntüsü en hızlı teşhisi sağlar. Reklamı kendi tarayıcınızda Google'da aramayın: Her seferinde tıklamadığınız için Google size reklamı göstermeyi bırakır, ayrıca gösterim istatistiğini bozar.
+2. [ ] **Faturalama ve hesap durumu:** Faturalama > Özet. "Ödeme reddedildi", "ödeme bilgisi eksik" veya "hesap askıya alındı" uyarısı olmamalı. Kart ödemesi reddedilmişse reklamlar sessizce durur.
+3. [ ] **Reklamveren doğrulaması:** Faturalama > Reklamveren doğrulaması. Doğrulama istendiyse ve süresi dolduysa reklamlar durdurulur. Durum "Tamamlandı" olmalı.
+4. [ ] **Üç düzeyde durum:** Kampanya, **reklam grubu** ve **reklam** düzeylerinin üçü de "Etkin" olmalı. CSV'ler Ads Editor'e "duraklatılmış" yüklendiyse yalnızca kampanyayı etkinleştirmek yetmeyebilir; reklam grupları ve reklamlar duraklatılmış kalmış olabilir. Reklam grupları sekmesinde "Durum" sütununa bakın. Kampanya ayarlarında başlangıç tarihi geçmiş, bitiş tarihi boş olmalı.
+5. [ ] **Anahtar kelime durumu:** Anahtar kelimeler sekmesinde "Durum" sütunu. "Düşük arama hacmi" çok sayıda kelimede görünüyorsa sebep budur: tam/sıralı eşlemeli niş B2B kelimeler (ör. monoray, kaldırma aparatı) Türkiye'de az aranır. Öncelikli kampanyaların (Statik, PKD, Projelendirme) her grubunda "Uygun" durumda en az birkaç kelime kalmalı. Kalmıyorsa geniş eşleme açmayın; durumu rapora yazın, gruba daha genel sıralı kelimeler eklenir.
+6. [ ] **Teklif sınırı:** Teklif stratejisi "Tıklamaları en üst düzeye çıkar" ise kampanya ayarlarındaki "Maksimum TBM teklif sınırı" çok düşük girilmiş olabilir. Bu durumda müzayedeye hiç girilmez ve 0 gösterim alınır. Teklif stratejisi durumu "Sınırlı" görünüyorsa sınırı Anahtar Kelime Planlayıcı'daki "sayfanın üstü teklifi (yüksek aralık)" seviyesine çekin ya da ilk hafta için sınırı kaldırıp günlük bütçeyle kontrol edin.
+7. [ ] **Reklam planlaması ve saat dilimi:** Planlama Pazartesi–Cuma 08:00–18:30 olmalı (bölüm 3.1). Hesap saat dilimi (GMT+03:00) İstanbul değilse saatler kayar. Kontrolü bu saatlerin dışında yapıyorsanız reklam görmemeniz normaldir.
+8. [ ] **Konum:** Hedef "İstanbul" (il), seçenek "Varlık: hedeflenen konumda bulunan veya düzenli olarak ziyaret eden kişiler". Konum yanlışlıkla "Hariç tutulanlar" listesine eklenmemiş olmalı.
+9. [ ] **Ağlar ve dil:** Yalnız Google Arama Ağı işaretli olmalı. Dil "Türkçe". Gösterim yine de yoksa dile "İngilizce" eklenebilir; Google arayüzünü İngilizce kullanan Türk kullanıcılar da hedeflenmiş olur. Konum hedefi değişmediği için gereksiz trafik getirmez.
+10. [ ] **Reklam durumu:** Reklamlar sekmesinde durum "Uygun" olmalı; "İnceleniyor" 1–2 iş gününden uzun sürüyorsa veya "Sınırlı uygun / Reddedildi" görünüyorsa durum sütunundaki nedeni rapora yazın.
+11. [ ] **Negatif çakışması:** Öneriler sayfasında "Çakışan negatif anahtar kelimeler" uyarısı olmamalı. Ortak negatifleri hem paylaşılan liste hem kampanya negatifi olarak iki kez eklediyseniz birini kaldırın (bölüm 8).
+12. [ ] **Bütçe:** Günlük bütçe sıfır veya çok düşük girilmemiş olmalı. Bütçe dağılımı bölüm 2'de; tutarı site sahibi belirler.
+13. [ ] **Dönüşümler** (gösterimi etkilemez, ölçümü etkiler): Hedefler > Dönüşümler sayfasında üç birincil dönüşüm (teklif formu, telefon tıklaması, WhatsApp tıklaması) "Kayıt yapılıyor" veya "Etkileşim yok" görünmeli, "Etkin değil" görünmemeli. GTM'de bu üç olay için birer "Google Ads Dönüşüm İzleme" etiketi ve "Conversion Linker" etiketi bulunmalı ve kapsayıcı **yayınlanmış** olmalı (GTM > Gönder). E-posta tıklaması isteğe bağlı ikincil dönüşüm olarak eklenebilir.
+14. [ ] **Supermetrics bağlantısı:** İsterseniz Google Ads hesabını Supermetrics'e bağlayın. Böylece ajan gösterim, tıklama ve arama terimi verisini doğrudan görüp aylık güncellemeyi veriyle yapabilir.
+
+### 1.3 Aylık rutin
+
+- Her ayın son haftasında arama terimleri raporunu `pazarlama/reklam/sonuclar-YYYY-AA.csv` olarak depoya ekleyin (bölüm 11). Kasım raporu (`sonuclar-2026-11.csv`) henüz gelmedi.
+- Bu ayki yeni grupları ve değişiklikleri `ads-editor-2026-12-ekler.csv` ve `ads-editor-reklamlar-2026-12-ekler.csv` ile yükleyin (bölüm 9).
 
 ## 2. Kampanya yapısı ve bütçe dağılımı
 
 Dört ayrı kampanya; her birinin **ayrı günlük bütçesi** olur (paylaşılan bütçe kullanmayın). Tutarları site sahibi belirler; aşağıdaki yüzdeler toplam reklam bütçesinin kampanyalara bölünmesi içindir.
 
-| Kampanya | Öncelik | Bütçe payı | Reklam grubu | Anahtar kelime |
-| --- | --- | --- | --- | --- |
-| Statik Analiz | Öncelikli | %40 | 11 | 171 |
-| PKD | Öncelikli | %20 | 3 | 48 |
-| Projelendirme | Öncelikli | %30 | 9 | 135 |
-| Muayene ve İş Hijyeni | İkincil | %10 | 3 | 51 |
-| **Toplam** | | **%100** | **26** | **405** |
+| Kampanya | Öncelik | Bütçe payı (Aralık) | Kasım | Reklam grubu | Anahtar kelime |
+| --- | --- | --- | --- | --- | --- |
+| Statik Analiz | 1. öncelik | **%45** | %40 | 12 | 194 |
+| Projelendirme | 2. öncelik | **%30** | %30 | 10 | 150 |
+| PKD | 2. öncelik | **%20** | %20 | 3 | 48 |
+| Muayene ve İş Hijyeni | İkincil | **%5** | %10 | 3 | 51 |
+| **Toplam** | | **%100** | %100 | **28** | **443** |
+
+**Aralık değişikliği:** Site sahibinin önceliği (Statik Analiz, PKD, Projelendirme) gereği Muayene ve İş Hijyeni payı %10'dan %5'e indirildi, fark Statik Analiz'e aktarıldı. Tutar yazılmadı; yüzdeler toplam bütçenin bölünmesi içindir.
 
 **Gerekçe:**
 
-- **Statik Analiz (%40):** Site sahibinin ilk önceliği. En fazla grup (10) ve en geniş arama yelpazesi bu kampanyada. "Raporu fuar merkezi, belediye veya periyodik kontrol kuruluşu istedi" niyeti güçlü ve teslim tarihli; arama yapan kişi doğrudan hizmet arıyor. "MMO kayıtlı makina mühendisi imzalı" ifadesi gerçek bir farklılık.
-- **Projelendirme (%30):** 9 grup. Periyodik kontrolde "proje eksik" uygunsuzluğu düzenli talep yaratıyor. Elektrik projesi aramaları hacimli ama öğrenci ve konut karışık; negatiflerle daraltıldı. Statikten düşük tutulmasının nedeni, aramaların daha rekabetçi ve bilgi amaçlı olması.
-- **PKD (%20):** Tek hizmet, yüksek değerli iş, ama arama hacmi sınırlı. Daha yüksek pay büyük olasılıkla harcanamaz. PKD kampanyası 2 hafta üst üste günlük bütçesinin belirgin altında harcıyorsa artan pay Statik'e aktarılır.
-- **Muayene ve İş Hijyeni (%10, ikincil):** Periyodik muayene pazarında çok sayıda firma var, teklifler yüksek ve iş başına değer projelere göre düşük. Kampanya açık kalır ama bütçe sınırlı. İlk ay dönüşüm maliyeti öncelikli kampanyalardan iyiyse pay artırılabilir.
+- **Statik Analiz (%45):** Site sahibinin ilk önceliği. En fazla grup (12) ve en geniş arama yelpazesi bu kampanyada. "Raporu fuar merkezi, belediye veya periyodik kontrol kuruluşu istedi" niyeti güçlü ve teslim tarihli; arama yapan kişi doğrudan hizmet arıyor. "MMO kayıtlı makina mühendisi imzalı" ifadesi gerçek bir farklılık. Kampanya içinde site sahibinin saydığı gruplar önce gelir: raf, fuar standı, sahne / truss, vinç, kaldırma aparatı, monoray, tabela; ardından asma kat, platform, iskele, iskele kurulum ve genel grup. "Tıklamaları en üst düzeye çıkar" stratejisinde grup bazında teklif verilemez. Bu yüzden öncelik şöyle uygulanır: bütçeyi tüketen ama dönüşüm getirmeyen grup öncelik listesinin sonundaysa ilk o duraklatılır.
+- **Projelendirme (%30):** 10 grup. Periyodik kontrolde "proje eksik" uygunsuzluğu düzenli talep yaratıyor. Elektrik projesi aramaları hacimli ama öğrenci ve konut karışık; negatiflerle daraltıldı. Statikten düşük tutulmasının nedeni, aramaların daha rekabetçi ve bilgi amaçlı olması.
+- **PKD (%20):** Tek hizmet, yüksek değerli iş, ama arama hacmi sınırlı. Daha yüksek pay büyük olasılıkla harcanamaz. PKD kampanyası 2 hafta üst üste günlük bütçesinin belirgin altında harcıyorsa artan pay Statik'e aktarılır; tersine "bütçe nedeniyle sınırlı" olursa pay önce Muayene'den, sonra Projelendirme'den alınır.
+- **Muayene ve İş Hijyeni (%5, ikincil):** Periyodik muayene ve iş hijyeni aramalarını kardeş site teknikisg.com hedefliyor (`.claude/product-marketing.md`); iki sitenin aynı arama için yarışmaması gerekir. Periyodik muayene pazarında teklifler yüksek ve iş başına değer projelere göre düşük. Grupları ajan tanımı gereği dosyada duruyor. teknikisg.com aynı kelimelerde Google Ads reklamı veriyorsa bu kampanyayı **duraklatın**; o durumda %5'lik pay Statik Analiz'e eklenir.
 - Kampanyalardan biri "bütçe nedeniyle sınırlı" uyarısı alıp dönüşüm getiriyorsa, payı en düşük dönüşüm getiren kampanyadan alınarak artırılır. Toplam bütçe değişmez.
+- 0 gösterim sorunu çözülmeden bütçe oranlarının bir anlamı yok; önce bölüm 1.2.
 
 ### Reklam grubu → açılış sayfası
 
 | Kampanya | # | Reklam grubu | Nihai URL | Görünen yol | Anahtar kelime |
 | --- | --- | --- | --- | --- | --- |
-| Statik Analiz | 4.1 | Statik Analiz Raporu (genel) | `statik-analiz.html` | /Statik-Analiz/Rapor | 15 |
-| Statik Analiz | 4.2 | Raf Statik Analizi | `raf-statik-analizi.html` | /Raf-Statik/Analiz | 18 |
-| Statik Analiz | 4.3 | Platform Statik Analizi | `platform-statik-analizi.html` | /Platform-Statik/Asma-Kat | 5 |
-| Statik Analiz | 4.3a | Asma Kat / Mezanin Statik Analizi | `platform-statik-analizi.html` | /Asma-Kat/Statik-Rapor | 18 |
-| Statik Analiz | 4.4 | İskele Statik Analizi | `iskele-statik-analizi.html` | /Iskele-Statik/Rapor | 11 |
-| Statik Analiz | 4.5 | Fuar Standı Statik Analizi | `fuar-standi-statik-analizi.html` | /Fuar-Standi/Statik | 17 |
-| Statik Analiz | 4.6 | Vinç Statik Analizi | `vinc-statik-analizi.html` | /Vinc-Statik/Temel | 17 |
-| Statik Analiz | 4.7 | Kaldırma Aparatı Statik Hesabı | `kaldirma-aparati-statik-hesabi.html` | /Kaldirma-Aparat/WLL | 16 |
-| Statik Analiz | 4.8 | Monoray / Vinç Yolu Statik Analizi | `monoray-vinc-yolu-statik-analizi.html` | /Monoray/Vinc-Yolu | 18 |
-| Statik Analiz | 4.9 | Sahne / Truss / Tribün Statik Analizi | `sahne-truss-tribun-statik-analizi.html` | /Sahne-Truss/Statik | 19 |
-| Statik Analiz | 4.10 | Tabela / Pilon Statik Hesabı | `tabela-pilon-statik-hesabi.html` | /Tabela-Pilon/Statik | 17 |
-| PKD | 5.1 | PKD Genel | `patlamadan-korunma-dokumani.html` | /PKD/Hazirlama | 17 |
-| PKD | 5.2 | ATEX / Tehlikeli Bölge Sınıflandırması | `patlamadan-korunma-dokumani.html` | /ATEX/Zone | 15 |
-| PKD | 5.3 | Toz Patlaması ve Sektörel PKD | `patlamadan-korunma-dokumani.html` | /PKD/Toz-Patlamasi | 16 |
-| Projelendirme | 6.1 | Elektrik Projesi / Rölöve | `elektrik-ic-tesisat-projesi.html` | /Elektrik-Proje/Rolove | 20 |
-| Projelendirme | 6.2 | Elektrik Projesi Eksik (Periyodik Kontrol) | `elektrik-ic-tesisat-projesi.html` | /Elektrik-Proje/Eksik | 15 |
-| Projelendirme | 6.3 | Pano Tek Hat Şeması | `pano-tek-hat-semasi-projesi.html` | /Tek-Hat/Pano | 14 |
-| Projelendirme | 6.4 | Yangın Algılama ve İhbar Projesi | `yangin-algilama-ve-ihbar-sistemleri-projesi.html` | /Yangin-Algilama/Proje | 14 |
-| Projelendirme | 6.5 | Yıldırımdan Korunma / Paratoner / Faraday | `yildirimdan-korunma-tesisati-projesi.html` | /Paratoner/Proje | 14 |
-| Projelendirme | 6.6 | Faraday Kafesi Hesaplama | `faraday-kafesi-hesaplama.html` | /Faraday-Kafesi/Hesaplama | 12 |
-| Projelendirme | 6.7 | Sulu Söndürme / Sprinkler Projesi | `sulu-sondurme-yangin-tesisat-projesi.html` | /Sprinkler/Proje | 16 |
-| Projelendirme | 6.8 | Acil Durum Tahliye Planı | `acil-durum-tahliye-plani-projesi.html` | /Tahliye-Plani/Cizim | 15 |
-| Projelendirme | 6.9 | Havalandırma Tesisat Projesi | `havalandirma-tesisat-projesi.html` | /Havalandirma/Proje | 15 |
-| Muayene ve İş Hijyeni | 7.1 | Topraklama Ölçümü | `topraklama-olcumu.html` | /Topraklama/Olcum | 17 |
-| Muayene ve İş Hijyeni | 7.2 | Forklift Periyodik Kontrolü | `forklift-periyodik-kontrolu.html` | /Forklift/Periyodik | 15 |
-| Muayene ve İş Hijyeni | 7.3 | İş Hijyeni Ölçümleri | `is-hijyeni-olcumleri.html` | /Is-Hijyeni/Olcum | 19 |
+| Statik Analiz | 4.1 | Statik Analiz Raporu (genel) | https://www.aymati.com.tr/statik-analiz | /Statik-Analiz/Rapor | 15 |
+| Statik Analiz | 4.2 | Raf Statik Analizi | https://www.aymati.com.tr/raf-statik-analizi | /Raf-Statik/Analiz | 18 |
+| Statik Analiz | 4.3 | Platform Statik Analizi | https://www.aymati.com.tr/platform-statik-analizi | /Platform-Statik/Rapor | 12 |
+| Statik Analiz | 4.3a | Asma Kat / Mezanin Statik Analizi | https://www.aymati.com.tr/platform-statik-analizi | /Asma-Kat/Statik-Rapor | 18 |
+| Statik Analiz | 4.4 | İskele Statik Analizi | https://www.aymati.com.tr/iskele-statik-analizi | /Iskele-Statik/Rapor | 11 |
+| Statik Analiz | 4.5 | Fuar Standı Statik Analizi | https://www.aymati.com.tr/fuar-standi-statik-analizi | /Fuar-Standi/Statik | 17 |
+| Statik Analiz | 4.6 | Vinç Statik Analizi | https://www.aymati.com.tr/vinc-statik-analizi | /Vinc-Statik/Temel | 17 |
+| Statik Analiz | 4.7 | Kaldırma Aparatı Statik Hesabı | https://www.aymati.com.tr/kaldirma-aparati-statik-hesabi | /Kaldirma-Aparat/WLL | 16 |
+| Statik Analiz | 4.8 | Monoray / Vinç Yolu Statik Analizi | https://www.aymati.com.tr/monoray-vinc-yolu-statik-analizi | /Monoray/Vinc-Yolu | 18 |
+| Statik Analiz | 4.9 | Sahne / Truss / Tribün Statik Analizi | https://www.aymati.com.tr/sahne-truss-tribun-statik-analizi | /Sahne-Truss/Statik | 19 |
+| Statik Analiz | 4.10 | Tabela / Pilon Statik Hesabı | https://www.aymati.com.tr/tabela-pilon-statik-hesabi | /Tabela-Pilon/Statik | 17 |
+| Statik Analiz | 4.11 | İskele Kurulum Projesi (Aralık, yeni) | https://www.aymati.com.tr/iskele-kurulum-projesi | /Iskele-Kurulum/Proje | 16 |
+| PKD | 5.1 | PKD Genel | https://www.aymati.com.tr/patlamadan-korunma-dokumani | /PKD/Hazirlama | 17 |
+| PKD | 5.2 | ATEX / Tehlikeli Bölge Sınıflandırması | https://www.aymati.com.tr/patlamadan-korunma-dokumani | /ATEX/Zone | 15 |
+| PKD | 5.3 | Toz Patlaması ve Sektörel PKD | https://www.aymati.com.tr/patlamadan-korunma-dokumani | /PKD/Toz-Patlamasi | 16 |
+| Projelendirme | 6.1 | Elektrik Projesi / Rölöve | https://www.aymati.com.tr/elektrik-ic-tesisat-projesi | /Elektrik-Proje/Rolove | 20 |
+| Projelendirme | 6.2 | Elektrik Projesi Eksik (Periyodik Kontrol) | https://www.aymati.com.tr/elektrik-ic-tesisat-projesi | /Elektrik-Proje/Eksik | 15 |
+| Projelendirme | 6.3 | Pano Tek Hat Şeması | https://www.aymati.com.tr/pano-tek-hat-semasi-projesi | /Tek-Hat/Pano | 14 |
+| Projelendirme | 6.4 | Yangın Algılama ve İhbar Projesi | https://www.aymati.com.tr/yangin-algilama-ve-ihbar-sistemleri-projesi | /Yangin-Algilama/Proje | 14 |
+| Projelendirme | 6.5 | Yıldırımdan Korunma / Paratoner / Faraday | https://www.aymati.com.tr/yildirimdan-korunma-tesisati-projesi | /Paratoner/Proje | 14 |
+| Projelendirme | 6.6 | Faraday Kafesi Hesaplama | https://www.aymati.com.tr/faraday-kafesi-hesaplama | /Faraday-Kafesi/Hesaplama | 12 |
+| Projelendirme | 6.7 | Sulu Söndürme / Sprinkler Projesi | https://www.aymati.com.tr/sulu-sondurme-yangin-tesisat-projesi | /Sprinkler/Proje | 16 |
+| Projelendirme | 6.8 | Acil Durum Tahliye Planı | https://www.aymati.com.tr/acil-durum-tahliye-plani-projesi | /Tahliye-Plani/Cizim | 15 |
+| Projelendirme | 6.9 | Havalandırma Tesisat Projesi | https://www.aymati.com.tr/havalandirma-tesisat-projesi | /Havalandirma/Proje | 15 |
+| Projelendirme | 6.10 | FM-200 Gazlı Söndürme Projesi (Aralık, yeni) | https://www.aymati.com.tr/otomatik-gazli-yangin-sondurme-fm-200-projesi | /FM-200/Gaz-Hesabi | 15 |
+| Muayene ve İş Hijyeni | 7.1 | Topraklama Ölçümü | https://www.aymati.com.tr/topraklama-olcumu | /Topraklama/Olcum | 17 |
+| Muayene ve İş Hijyeni | 7.2 | Forklift Periyodik Kontrolü | https://www.aymati.com.tr/forklift-periyodik-kontrolu | /Forklift/Periyodik | 15 |
+| Muayene ve İş Hijyeni | 7.3 | İş Hijyeni Ölçümleri | https://www.aymati.com.tr/is-hijyeni-olcumleri | /Is-Hijyeni/Olcum | 19 |
 
 ## 3. Kampanya ayarları (dört kampanyada aynı)
 
@@ -120,6 +169,8 @@ Dört ayrı kampanya; her birinin **ayrı günlük bütçesi** olur (paylaşıla
 Not: Fuar standı ve sahne/truss aramaları İstanbul dışındaki stand ve organizasyon firmalarından da gelebilir. Konum hedefi değiştirilmedi; konum raporuna göre sonraki ay değerlendirilecek.
 
 ### 3.2 Dönüşümler
+
+**Durum (Aralık):** Aşağıdaki tetikleyiciler PR #25 ile Google Tag Manager üzerinden uygulandı. Site `teklif_gonderimi` (`yontem: whatsapp` veya `form`), `telefon_tiklama`, `whatsapp_tiklama` ve `eposta_tiklama` olaylarını `dataLayer`'a gönderiyor. Google Ads dönüşüm etiketleri GTM kapsayıcısında kurulur; kapsayıcı depoda olmadığı için kontrolü site sahibine aittir (bölüm 1.2, madde 13). Aşağıdaki tablo tasarım kaydı olarak duruyor.
 
 `site/teklif.html` incelendi (PR #12 sonrası): Formda `FORM_ENDPOINT` boş. Doğrulamadan geçen talep, ziyaretçinin WhatsApp'ında hazır mesaj olarak açılıyor (`sendFallback` → `https://wa.me/905551428474?text=...`). Ayrı bir teşekkür sayfası yok, bu yüzden URL tabanlı dönüşüm kullanılamaz; dönüşümler kod içinden olay olarak gönderilmeli.
 
@@ -166,47 +217,47 @@ PKD ve Muayene kampanyaları dönüşüm eşiğine geç ulaşabilir; bu kampanya
 
 | Başlık | Kr. | URL | Açıklama 1 | Kr. | Açıklama 2 | Kr. |
 | --- | --- | --- | --- | --- | --- | --- |
-| Fuar Standı Statik | 18 | `fuar-standi-statik-analizi.html` | Çift katlı stand statik raporu | 30 | Teknik ofis formatına uygun | 27 |
-| Vinç Statik Analizi | 19 | `vinc-statik-analizi.html` | Kule vinç temeli, ayak yükü | 27 | Zemin basıncı ve altlık | 23 |
-| Raf Statik Örnek Rapor | 22 | `raf-statik-analizi.html` | Örnek rapor sayfalarını görün | 29 | Raporda neler var inceleyin | 27 |
-| Tüm Statik Hizmetler | 20 | `statik-analiz.html` | Raf, platform, iskele, tabela | 29 | MMO kayıtlı mühendis imzalı | 27 |
-| Teklif Alın | 11 | `teklif.html` | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
+| Fuar Standı Statik | 18 | https://www.aymati.com.tr/fuar-standi-statik-analizi | Çift katlı stand statik raporu | 30 | Teknik ofis formatına uygun | 27 |
+| Vinç Statik Analizi | 19 | https://www.aymati.com.tr/vinc-statik-analizi | Kule vinç temeli, ayak yükü | 27 | Zemin basıncı ve altlık | 23 |
+| Raf Statik Örnek Rapor | 22 | https://www.aymati.com.tr/raf-statik-analizi | Örnek rapor sayfalarını görün | 29 | Raporda neler var inceleyin | 27 |
+| Tüm Statik Hizmetler | 20 | https://www.aymati.com.tr/statik-analiz | Raf, platform, iskele, tabela | 29 | MMO kayıtlı mühendis imzalı | 27 |
+| Teklif Alın | 11 | https://www.aymati.com.tr/teklif | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
 
 **PKD**
 
 | Başlık | Kr. | URL | Açıklama 1 | Kr. | Açıklama 2 | Kr. |
 | --- | --- | --- | --- | --- | --- | --- |
-| Teklif Alın | 11 | `teklif.html` | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
-| Paratoner Projesi | 17 | `yildirimdan-korunma-tesisati-projesi.html` | Yıldırım risk analizi | 21 | Koruma alanı hesabı | 19 |
-| Topraklama Ölçümü | 17 | `topraklama-olcumu.html` | Topraklama ölçüm raporu | 23 | Yerinde ölçüm ve test | 21 |
-| Sık Sorulanlar | 14 | `sss.html` | Hizmetlerle ilgili sorular | 26 | Kapsam ve teslim bilgisi | 24 |
+| Teklif Alın | 11 | https://www.aymati.com.tr/teklif | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
+| Paratoner Projesi | 17 | https://www.aymati.com.tr/yildirimdan-korunma-tesisati-projesi | Yıldırım risk analizi | 21 | Koruma alanı hesabı | 19 |
+| Topraklama Ölçümü | 17 | https://www.aymati.com.tr/topraklama-olcumu | Topraklama ölçüm raporu | 23 | Yerinde ölçüm ve test | 21 |
+| Sık Sorulanlar | 14 | https://www.aymati.com.tr/sss | Hizmetlerle ilgili sorular | 26 | Kapsam ve teslim bilgisi | 24 |
 
 **Projelendirme**
 
 | Başlık | Kr. | URL | Açıklama 1 | Kr. | Açıklama 2 | Kr. |
 | --- | --- | --- | --- | --- | --- | --- |
-| Elektrik İç Tesisat | 19 | `elektrik-ic-tesisat-projesi.html` | Yerinde rölöve ile proje | 24 | EMO kayıtlı S.M.M. imzalı | 25 |
-| Tek Hat Şeması | 14 | `pano-tek-hat-semasi-projesi.html` | Panolar yerinde incelenir | 25 | Her pano için ayrı pafta | 24 |
-| Tahliye Planı | 13 | `acil-durum-tahliye-plani-projesi.html` | ISO 23601 kaçış planı | 21 | A3 laminasyonlu baskı | 21 |
-| Tüm Projeler | 12 | `projelendirme.html` | Elektrik ve mekanik projeler | 28 | EMO / MMO kayıtlı mühendis | 26 |
-| Teklif Alın | 11 | `teklif.html` | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
+| Elektrik İç Tesisat | 19 | https://www.aymati.com.tr/elektrik-ic-tesisat-projesi | Yerinde rölöve ile proje | 24 | EMO kayıtlı S.M.M. imzalı | 25 |
+| Tek Hat Şeması | 14 | https://www.aymati.com.tr/pano-tek-hat-semasi-projesi | Panolar yerinde incelenir | 25 | Her pano için ayrı pafta | 24 |
+| Tahliye Planı | 13 | https://www.aymati.com.tr/acil-durum-tahliye-plani-projesi | ISO 23601 kaçış planı | 21 | A3 laminasyonlu baskı | 21 |
+| Tüm Projeler | 12 | https://www.aymati.com.tr/projelendirme | Elektrik ve mekanik projeler | 28 | EMO / MMO kayıtlı mühendis | 26 |
+| Teklif Alın | 11 | https://www.aymati.com.tr/teklif | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
 
 **Muayene ve İş Hijyeni**
 
 | Başlık | Kr. | URL | Açıklama 1 | Kr. | Açıklama 2 | Kr. |
 | --- | --- | --- | --- | --- | --- | --- |
-| Periyodik Muayene | 17 | `periyodik-muayene.html` | Forklift, vinç, kazan, tesisat | 30 | Yerinde kontrol ve rapor | 24 |
-| İş Hijyeni | 10 | `is-hijyeni-olcumleri.html` | Gürültü, toz, VOC ölçümleri | 27 | Kişisel ve ortam ölçümleri | 26 |
-| Hizmet Bölgeleri | 16 | `hizmet-bolgeleri.html` | İkitelli, Hadımköy, Esenyurt | 28 | İstanbul batı yakası OSB'ler | 28 |
-| Teklif Alın | 11 | `teklif.html` | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
+| Periyodik Muayene | 17 | https://www.aymati.com.tr/periyodik-muayene | Forklift, vinç, kazan, tesisat | 30 | Yerinde kontrol ve rapor | 24 |
+| İş Hijyeni | 10 | https://www.aymati.com.tr/is-hijyeni-olcumleri | Gürültü, toz, VOC ölçümleri | 27 | Kişisel ve ortam ölçümleri | 26 |
+| Hizmet Bölgeleri | 16 | https://www.aymati.com.tr/hizmet-bolgeleri | İkitelli, Hadımköy, Esenyurt | 28 | İstanbul batı yakası OSB'ler | 28 |
+| Teklif Alın | 11 | https://www.aymati.com.tr/teklif | Formu doldurun, dönüş yapalım | 29 | WhatsApp ile iletilir | 21 |
 
 - **Yapılandırılmış snippet** (kampanya düzeyi, her değer ≤25):
 
 | Kampanya | Başlık | Değerler |
 | --- | --- | --- |
-| Statik Analiz | Türler | Raf (3), Platform / Asma Kat (19), İskele (6), Fuar Standı (11), Kule Vinç Temeli (16), Kaldırma Aparatı (16), Monoray / Vinç Yolu (19), Tabela ve Pilon (15) |
+| Statik Analiz | Türler | Raf (3), Platform / Asma Kat (19), İskele (6), Fuar Standı (11), Kule Vinç Temeli (16), Kaldırma Aparatı (16), Monoray / Vinç Yolu (19), Tabela ve Pilon (15), Sahne ve Truss (14), İskele Kurulum (14) |
 | PKD | Hizmetler | Bölge Sınıflandırması (21), Patlama Riski Analizi (21), Bölge Haritaları (16), Ex Ekipman Kontrolü (19), Eylem Planı (11) |
-| Projelendirme | Hizmetler | Elektrik İç Tesisat (19), Tek Hat Şeması (14), Yangın Algılama (15), Paratoner (9), Sprinkler (9), Tahliye Planı (13), Havalandırma (12) |
+| Projelendirme | Hizmetler | Elektrik İç Tesisat (19), Tek Hat Şeması (14), Yangın Algılama (15), Paratoner (9), Sprinkler (9), FM-200 Gazlı Söndürme (21), Tahliye Planı (13), Havalandırma (12) |
 | Muayene ve İş Hijyeni | Hizmetler | Topraklama Ölçümü (17), Forklift Kontrolü (17), Gürültü Ölçümü (14), Toz Ölçümü (10), VOC Ölçümü (10) |
 
 ## 4. Kampanya: Statik Analiz
@@ -332,34 +383,42 @@ Bütçe payı **%40**. Tüm metinlerde imza ifadesi "MMO kayıtlı makina mühen
 ### 4.3 Platform Statik Analizi
 
 - **Nihai URL:** https://www.aymati.com.tr/platform-statik-analizi
-- **Görünen yol:** www.aymati.com.tr/Platform-Statik/Asma-Kat (15 / 8 karakter, sınır 15)
+- **Görünen yol:** www.aymati.com.tr/Platform-Statik/Rapor (15 / 5 karakter, sınır 15)
+- **Aralık değişikliği:** Asma kat ve mezanin kelimeleri 30 Kasım'da 4.3a grubuna taşındıktan sonra grupta 5 kelime kalmıştı ve reklam metni hâlâ asma katı anlatıyordu. Sayfada geçen çalışma platformu, bakım platformu ve makine üstü yürüme yolu aramaları eklendi (12 kelime). Başlık ve açıklamalardaki asma kat / mezanin ifadeleri çıkarıldı; asma kat aramaları 4.3a'nın reklamını görür. `"asma kat"` ve `"mezanin"` grup negatifi oldu, böylece iki grup aynı arama için yarışmaz. Makaslı / personel yükseltici platform aramaları (periyodik kontrol konusu) negatife alındı.
 
-**Anahtar kelimeler (5)** — asma kat ve mezanin kelimeleri 30 Kasım'da 4.3a grubuna taşındı.
+**Anahtar kelimeler (12)**
 
 | Anahtar kelime | Eşleme |
 | --- | --- |
 | `[platform statik analizi]` | Tam |
 | `[platform statik hesabı]` | Tam |
 | `[çelik platform statik hesabı]` | Tam |
+| `[çelik platform statik analizi]` | Tam |
+| `[çelik platform taşıma kapasitesi]` | Tam |
+| `[çalışma platformu statik hesabı]` | Tam |
+| `[bakım platformu statik hesabı]` | Tam |
+| `[çelik platform statik raporu]` | Tam |
 | `"çelik platform statik"` | Sıralı |
 | `"platform taşıma kapasitesi"` | Sıralı |
+| `"çalışma platformu statik"` | Sıralı |
+| `"bakım platformu statik"` | Sıralı |
 
-**Grup negatifleri (sıralı):** `"web"` (Yazılım platformu), `"yazılım"` (Yazılım platformu), `"oyun"` (Alakasız)
+**Grup negatifleri (sıralı):** `"web"` (Yazılım platformu), `"yazılım"` (Yazılım platformu), `"oyun"` (Alakasız), `"asma kat"` (4.3a grubuna gider), `"mezanin"` (4.3a grubuna gider), `"makaslı"` (Personel yükseltici, periyodik kontrol), `"yükseltici"` (Personel yükseltici, periyodik kontrol), `"sepetli"` (Personel yükseltici, periyodik kontrol)
 
 **Başlıklar (15, sınır 30)**
 
 | # | Başlık | Kr. |
 | --- | --- | --- |
 | 1 | Platform Statik Analizi | 23 |
-| 2 | Asma Kat Statik Hesabı | 22 |
-| 3 | Mezanin Kat Statik Raporu | 25 |
+| 2 | Çelik Platform Statik Hesabı | 28 |
+| 3 | Bakım Platformu Statik Rapor | 28 |
 | 4 | MMO Kayıtlı Mühendis İmzalı | 27 |
 | 5 | Çelik Platform Taşıma Hesabı | 28 |
-| 6 | Asma Kat Yük Kapasitesi | 23 |
+| 6 | Makine Üstü Yürüme Yolları | 26 |
 | 7 | Yük, Gerilme, Deformasyon | 25 |
 | 8 | Eurocode 3'e Göre Hesap | 23 |
-| 9 | Mevcut Asma Katlar İçin | 23 |
-| 10 | İSG Denetimi İçin Rapor | 23 |
+| 9 | Projesi Olmayan Platformlar | 27 |
+| 10 | Metrekare Başına İzinli Yük | 27 |
 | 11 | E-İmzalı PDF Rapor | 18 |
 | 12 | Statik Rapor Teklifi Alın | 25 |
 | 13 | İstanbul Tesislerine Hizmet | 27 |
@@ -370,10 +429,12 @@ Bütçe payı **%40**. Tüm metinlerde imza ifadesi "MMO kayıtlı makina mühen
 
 | # | Açıklama | Kr. |
 | --- | --- | --- |
-| 1 | Çelik platform, asma kat ve mezaninler için taşıma kapasitesi hesabı ve statik rapor. | 85 |
+| 1 | Çelik çalışma ve bakım platformları için taşıma kapasitesi hesabı ve statik rapor. | 82 |
 | 2 | Yük, gerilme ve deformasyon analizi Eurocode 3 ve TS 498'e göre yapılır. | 72 |
 | 3 | Rapor MMO kayıtlı makina mühendisi tarafından hazırlanır ve e-imzalı PDF teslim edilir. | 87 |
-| 4 | Mevcut asma katınızın bilgilerini gönderin, kapsamı birlikte belirleyip dönüş yapalım. | 86 |
+| 4 | Platformun ilçesini, yaklaşık ölçülerini ve kullanım amacını yazın, size dönüş yapalım. | 87 |
+
+Hesapta bu grubun Kasım reklamı yüklüyse yeni reklam yüklendikten sonra eski reklamı **kaldırın** (asma kat başlıkları içeriyor).
 
 ### 4.3a Asma Kat / Mezanin Statik Analizi (30 Kasım, site sahibinin talebiyle)
 
@@ -381,8 +442,8 @@ Site sahibi asma kat statik analizi için ayrı reklam istedi. Asma kat ve mezan
 
 - **Nihai URL:** https://www.aymati.com.tr/platform-statik-analizi
 - **Görünen yol:** www.aymati.com.tr/Asma-Kat/Statik-Rapor (8 / 12 karakter, sınır 15)
-- **Tek başına yükleme dosyaları:** `ads-editor-asma-kat-2026-11.csv` (kelimeler + negatifler), `ads-editor-asma-kat-reklam-2026-11.csv` (reklam). Ana CSV'ler de güncellendi.
-- **Hesapta 4.3 zaten yüklüyse:** önce "Platform / Asma Kat Statik Analizi" grubunun adını "Platform Statik Analizi" yapın ve o gruptaki 9 asma kat / mezanin kelimesini silin (aynı kelime iki grupta olursa gruplar birbiriyle yarışır), sonra bu iki dosyayı içe aktarın.
+- **Yükleme:** Bu grup Aralık ek dosyalarında (`ads-editor-2026-12-ekler.csv`, `ads-editor-reklamlar-2026-12-ekler.csv`) yer alır. Kasım'daki ayrı asma kat CSV'leri ek dosyalarla birleştirildi ve kaldırıldı.
+- **Hesapta 4.3 zaten yüklüyse:** önce "Platform / Asma Kat Statik Analizi" grubunun adını "Platform Statik Analizi" yapın ve o gruptaki 9 asma kat / mezanin kelimesini silin (aynı kelime iki grupta olursa gruplar birbiriyle yarışır), sonra Aralık ek dosyalarını içe aktarın (bölüm 9-A).
 
 **Anahtar kelimeler (18)**
 
@@ -461,7 +522,7 @@ Başlık ve açıklamalardaki her iddia açılış sayfasında geçiyor (MMO kay
 | `"iskele statik rapor"` | Sıralı |
 | `"iskele stabilite hesabı"` | Sıralı |
 
-**Grup negatifleri (sıralı):** `"kiralama"` (İskele kiralama), `"kiralık"` (İskele kiralama), `"satılık"` (İskele satın alma), `"tekne"` (Deniz iskelesi), `"liman"` (Deniz iskelesi)
+**Grup negatifleri (sıralı):** `"kiralama"` (İskele kiralama), `"kiralık"` (İskele kiralama), `"satılık"` (İskele satın alma), `"tekne"` (Deniz iskelesi), `"liman"` (Deniz iskelesi), `"kurulum"` (Aralık: kurulum projesi aramaları 4.11 grubuna gider)
 
 **Başlıklar (15, sınır 30)**
 
@@ -845,6 +906,69 @@ Başlık ve açıklamalardaki her iddia açılış sayfasında geçiyor (MMO kay
 | 3 | Belediye başvurusu için taşıyıcı sistem çizimi ve MMO kayıtlı mühendis imzalı rapor. | 84 |
 | 4 | Belediyenin istediği belgeleri birlikte teyit edelim. Tabela ölçülerini gönderin. | 81 |
 
+### 4.11 İskele Kurulum Projesi (Aralık, yeni)
+
+`iskele-kurulum-projesi.html` sayfası Statik Analiz ve Projelendirme sayfalarından bağlantı alıyor ama reklam grubu yoktu. Kurulum projesi, statik hesaptan geniş bir paket (yerleşim, kesit ve ankraj çizimleri, statik hesap, kurma-kullanma-sökme planı); arayan kişi çoğunlukla ana yüklenicisi veya İSG uzmanı bu dosyayı isteyen şantiye. Bu yüzden 4.4'ten ayrı grup. Grup Statik Analiz kampanyasında, çünkü Projelendirme kampanyasında `"kurulum"` kampanya negatifi var ve sayfa "Statik analiz · MMO" etiketli.
+
+**İmza dikkat:** Sayfaya göre yalnızca **statik hesabı** MMO kayıtlı makina mühendisi imzalar; kurma-kullanma-sökme planının imza yetkisi teklif aşamasında netleştiriliyor (ÇSGB rehberi bu plan için inşaat mühendisi / teknikeri öngörüyor). Bu nedenle bu grupta "MMO Kayıtlı Mühendis İmzalı" genel başlığı kullanılmadı; imza ifadesi yalnızca statik hesaba bağlandı.
+
+- **Nihai URL:** https://www.aymati.com.tr/iskele-kurulum-projesi
+- **Görünen yol:** www.aymati.com.tr/Iskele-Kurulum/Proje (14 / 5 karakter, sınır 15)
+
+**Anahtar kelimeler (16)**
+
+| Anahtar kelime | Eşleme |
+| --- | --- |
+| `[iskele kurulum projesi]` | Tam |
+| `[iskele projesi]` | Tam |
+| `[cephe iskelesi projesi]` | Tam |
+| `[iş iskelesi projesi]` | Tam |
+| `[cephe iskelesi kurulum projesi]` | Tam |
+| `[iskele kurma sökme planı]` | Tam |
+| `[iskele kurma kullanma sökme planı]` | Tam |
+| `[iskele ankraj planı]` | Tam |
+| `[iskele ankraj projesi]` | Tam |
+| `[iskele yerleşim projesi]` | Tam |
+| `"iskele kurulum projesi"` | Sıralı |
+| `"iskele kurma sökme planı"` | Sıralı |
+| `"cephe iskelesi projesi"` | Sıralı |
+| `"iskele projesi çizimi"` | Sıralı |
+| `"iskele ankraj planı"` | Sıralı |
+| `"iskele montaj planı"` | Sıralı |
+
+**Grup negatifleri (sıralı):** `"kiralama"` (İskele kiralama), `"kiralık"` (İskele kiralama), `"satılık"` (İskele satın alma), `"tekne"` (Deniz iskelesi), `"liman"` (Deniz iskelesi), `"dübel"` (Ankraj ürünü alımı), `"ustası"` (Kurulum işçiliği / iş arayan)
+
+**Başlıklar (15, sınır 30)**
+
+| # | Başlık | Kr. |
+| --- | --- | --- |
+| 1 | İskele Kurulum Projesi | 22 |
+| 2 | Kurma-Kullanma-Sökme Planı | 26 |
+| 3 | Statik Hesabı MMO İmzalı | 24 |
+| 4 | Cephe İskelesi Projesi | 22 |
+| 5 | Yerleşim ve Kesit Çizimleri | 27 |
+| 6 | Ankraj Planı Dahil | 18 |
+| 7 | Rüzgâr ve Branda Etkisi | 23 |
+| 8 | Dikme ve Taban Yükleri | 22 |
+| 9 | Standart Dışı İskeleler İçin | 28 |
+| 10 | Ana Yüklenici İstediyse | 23 |
+| 11 | Denetime Hazır İskele Dosyası | 29 |
+| 12 | TS EN 12811-1 Esas Alınır | 25 |
+| 13 | İskele Projesi Teklifi Alın | 27 |
+| 14 | Aymati Proje Mühendislik | 24 |
+| 15 | Arayın veya WhatsApp Yazın | 26 |
+
+**Açıklamalar (4, sınır 90)**
+
+| # | Açıklama | Kr. |
+| --- | --- | --- |
+| 1 | Cephe ve iş iskelesi için yerleşim, kesit ve ankraj çizimleri ile kurma-sökme planı. | 84 |
+| 2 | Platform yük sınıfı, rüzgâr ve branda etkisi, dikme ve taban yükleri hesaplanır. | 80 |
+| 3 | İskelenin statik hesabını MMO kayıtlı makina mühendisi hazırlar ve imzalar. | 75 |
+| 4 | Cephe ölçüsü, iskele yüksekliği ve sistemini yazın, kapsamı birlikte belirleyelim. | 82 |
+
+Her iddia sayfada geçiyor: yerleşim/kesit/ankraj çizimleri, kurma-kullanma-sökme planı, yük sınıfı, rüzgâr ve branda etkisi, dikme ve taban yükleri, standart dışı yapılandırma, ana yüklenici talebi, denetime hazır hâle getirme, TS EN 12811-1, statik hesapta MMO imzası.
+
 ## 5. Kampanya: PKD
 
 Bütçe payı **%20**. Üç grup da `patlamadan-korunma-dokumani.html` sayfasına gider (sitede ATEX veya toz patlaması için ayrı sayfa yok). Metinlerde mühendis veya meslek odası iddiası **yok**. Kampanya negatifleri "PKD" kısaltmasının tıp anlamını (polikistik böbrek hastalığı), ATEX ürün ve ekipman alımını ve şablon arayanları dışarıda bırakır.
@@ -1020,7 +1144,7 @@ Bütçe payı **%20**. Üç grup da `patlamadan-korunma-dokumani.html` sayfasın
 
 ## 6. Kampanya: Projelendirme
 
-Bütçe payı **%30**. İmza ifadeleri sayfalarla uyumlu: elektrik grubu (elektrik projesi, tek hat şeması, yangın algılama, yıldırımdan korunma) "EMO kayıtlı S.M.M. elektrik mühendisi"; mekanik grubu (sprinkler, havalandırma, tahliye planı) "MMO kayıtlı makina mühendisi". Faraday kafesi hesaplama grubunda imza iddiası yok. `otomatik-gazli-yangin-sondurme-fm-200-projesi.html` sayfası da var ama hacmi çok düşük olduğu için ilk ay grup açılmadı.
+Bütçe payı **%30**. İmza ifadeleri sayfalarla uyumlu: elektrik grubu (elektrik projesi, tek hat şeması, yangın algılama, yıldırımdan korunma) "EMO kayıtlı S.M.M. elektrik mühendisi"; mekanik grubu (sprinkler, FM-200 gazlı söndürme, havalandırma, tahliye planı) "MMO kayıtlı makina mühendisi". Faraday kafesi hesaplama grubunda imza iddiası yok. Aralık'ta `otomatik-gazli-yangin-sondurme-fm-200-projesi.html` için 6.10 grubu eklendi (mekanik grubu, MMO).
 
 ### 6.1 Elektrik Projesi / Rölöve
 
@@ -1384,7 +1508,7 @@ Bütçe payı **%30**. İmza ifadeleri sayfalarla uyumlu: elektrik grubu (elektr
 | `"sprinkler hidrolik hesap"` | Sıralı |
 | `"yangın dolabı projesi"` | Sıralı |
 
-**Grup negatifleri (sıralı):** `"bahçe"` (Bahçe sulama), `"çim"` (Bahçe sulama), `"sulama"` (Bahçe sulama)
+**Grup negatifleri (sıralı):** `"bahçe"` (Bahçe sulama), `"çim"` (Bahçe sulama), `"sulama"` (Bahçe sulama), `"gazlı"` (Aralık: 6.10 grubuna gider), `"fm200"` (Aralık: 6.10 grubuna gider)
 
 **Başlıklar (15, sınır 30)**
 
@@ -1526,6 +1650,66 @@ Bütçe payı **%30**. İmza ifadeleri sayfalarla uyumlu: elektrik grubu (elektr
 | 2 | Mahal hacmine ve kullanımına göre gerekli hava değişimi ve debi hesaplanır. | 75 |
 | 3 | Yetersiz kalan alanlar için önerilerimizi rapora ekliyoruz. MMO kayıtlı mühendis imzalı. | 88 |
 | 4 | Periyodik kontrol veya İSG denetiminde havalandırma projesi mi istendi? Teklif alın. | 84 |
+
+### 6.10 FM-200 Gazlı Söndürme Projesi (Aralık, yeni)
+
+Kasım'da "hacmi düşük" gerekçesiyle grup açılmamıştı. Tam ve sıralı eşlemede düşük hacimli grup bütçe harcamaz (bölüm 2'deki ilke), site sahibinin önceliği Projelendirme ve sayfa yayında; bu yüzden eklendi. Arayan kişi çoğunlukla sunucu / elektrik odası için sistem kurduracak ya da sigorta denetimi için gaz hesabı isteyen işletme. Sayfa yalnızca FM-200'ü anlatıyor; başka söndürme gazlarının aramaları negatif.
+
+- **Nihai URL:** https://www.aymati.com.tr/otomatik-gazli-yangin-sondurme-fm-200-projesi
+- **Görünen yol:** www.aymati.com.tr/FM-200/Gaz-Hesabi (6 / 10 karakter, sınır 15)
+
+**Anahtar kelimeler (15)**
+
+| Anahtar kelime | Eşleme |
+| --- | --- |
+| `[fm200 projesi]` | Tam |
+| `[fm 200 projesi]` | Tam |
+| `[fm200 gaz hesabı]` | Tam |
+| `[fm 200 gaz hesabı]` | Tam |
+| `[fm200 söndürme sistemi projesi]` | Tam |
+| `[gazlı söndürme projesi]` | Tam |
+| `[gazlı yangın söndürme projesi]` | Tam |
+| `[otomatik gazlı söndürme projesi]` | Tam |
+| `[sunucu odası yangın söndürme projesi]` | Tam |
+| `[server odası yangın söndürme projesi]` | Tam |
+| `"fm200 projesi"` | Sıralı |
+| `"fm200 gaz hesabı"` | Sıralı |
+| `"gazlı söndürme projesi"` | Sıralı |
+| `"gazlı söndürme sistemi projesi"` | Sıralı |
+| `"sistem odası söndürme projesi"` | Sıralı |
+
+**Grup negatifleri (sıralı):** `"dolum"` (Tüp dolumu), `"dolumu"` (Tüp dolumu), `"tüp fiyatı"` (Ürün alımı), `"msds"` (Ürün belgesi), `"güvenlik bilgi formu"` (Ürün belgesi), `"co2"` (Farklı söndürme gazı, sayfada yok), `"novec"` (Farklı söndürme gazı, sayfada yok), `"inergen"` (Farklı söndürme gazı, sayfada yok), `"aerosol"` (Farklı söndürme türü, sayfada yok), `"araç"` (Araç söndürme sistemi)
+
+**Başlıklar (15, sınır 30)**
+
+| # | Başlık | Kr. |
+| --- | --- | --- |
+| 1 | FM-200 Gazlı Söndürme Projesi | 29 |
+| 2 | FM-200 Gaz Hesabı Raporu | 24 |
+| 3 | MMO Kayıtlı Mühendis İmzalı | 27 |
+| 4 | Sunucu Odası Söndürme Projesi | 29 |
+| 5 | Elektrik ve Trafo Odaları | 25 |
+| 6 | Arşiv ve Kontrol Odaları | 24 |
+| 7 | Tüp, Boru ve Nozul Yerleşimi | 28 |
+| 8 | Çapraz Bölgeli Algılama | 23 |
+| 9 | TS EN 15004-5'e Göre Hesap | 26 |
+| 10 | Asma Tavan ve Döşeme Boşluğu | 28 |
+| 11 | Malzeme Listesi Dahil | 21 |
+| 12 | Mevcut Sistemin Gaz Hesabı | 26 |
+| 13 | Gazlı Söndürme Teklifi Alın | 27 |
+| 14 | Aymati Proje Mühendislik | 24 |
+| 15 | Arayın veya WhatsApp Yazın | 26 |
+
+**Açıklamalar (4, sınır 90)**
+
+| # | Açıklama | Kr. |
+| --- | --- | --- |
+| 1 | Sunucu, elektrik ve arşiv odaları için FM-200 gaz miktarı hesabı ve söndürme projesi. | 85 |
+| 2 | Tüp, boru ve nozul yerleşimi ile algılama ve tetikleme düzeni projede çizilir. | 78 |
+| 3 | Gaz hesabı raporu ve çizimler MMO kayıtlı makina mühendisi tarafından imzalanır. | 80 |
+| 4 | Oda sayısını, ölçülerini ve asma tavan olup olmadığını yazın, size dönüş yapalım. | 81 |
+
+Her iddia sayfada geçiyor: gaz miktarı hesabı, sunucu / elektrik / trafo / arşiv / kontrol odaları, tüp-boru-nozul yerleşimi, çapraz bölgeli dedektör, TS EN 15004-5, asma tavan ve döşeme boşluğu, malzeme listesi, mevcut sistemin gaz hesabı, MMO imzası. "FM-200" sayfada hizmet adı olarak geçen söndürme gazının adıdır; rakip firma adı değildir.
 
 ## 7. Kampanya: Muayene ve İş Hijyeni (ikincil)
 
@@ -1881,14 +2065,34 @@ Betik kontrolü: hiçbir ortak, kampanya veya grup negatifi aynı kampanyadaki b
 
 Dosyalar UTF-8 (BOM'suz), virgülle ayrılmış. Excel'de çift tıklayarak açarsanız Türkçe karakterler bozuk görünebilir; düzenlemek gerekirse Excel'de Veri > Metinden/CSV'den > "65001: Unicode (UTF-8)" ile açın.
 
-1. Ads Editor > Hesap > İçe aktar > **Dosyadan** > `ads-editor-2026-11.csv`. Kampanyalar ve reklam grupları yoksa Ads Editor bunları oluşturmayı önerir. Kampanyaların **Duraklatıldı** durumunda olduğunu kontrol edin ve ayarları bölüm 3'e göre girin (ağlar, konum, planlama, bütçe, teklif).
+**A. Hesapta Kasım yapısı zaten yüklüyse (mevcut durum) — yalnız ek dosyalar**
+
+Önce elle yapılacaklar (Ads Editor'de veya arayüzde):
+
+1. Statik Analiz kampanyasındaki **"Platform / Asma Kat Statik Analizi"** grubunun adını **"Platform Statik Analizi"** yapın.
+2. Bu gruptaki 9 asma kat / mezanin kelimesini silin (adında "asma kat" veya "mezanin" geçen tüm kelimeler). Bu kelimeler artık 4.3a grubunda; iki grupta aynı kelime olursa gruplar birbiriyle yarışır.
+
+Sonra içe aktarın:
+
+3. Hesap > İçe aktar > Dosyadan > `ads-editor-2026-12-ekler.csv`. İçerik: 4.3 Platform'a eklenen 7 kelime ve 5 negatif, 4.3a Asma Kat grubu (18 kelime, 6 negatif), 4.4 İskele'ye `"kurulum"` negatifi, 4.11 İskele Kurulum Projesi grubu (16 kelime, 7 negatif), 6.7 Sprinkler'a 2 negatif, 6.10 FM-200 grubu (15 kelime, 10 negatif). Yeni gruplar yoksa Ads Editor oluşturmayı önerir; onaylayın.
+4. Hesap > İçe aktar > Dosyadan > `ads-editor-reklamlar-2026-12-ekler.csv`. 4 reklam: 4.3 Platform (yeni metin), 4.3a Asma Kat, 4.11 İskele Kurulum, 6.10 FM-200.
+5. 4.3 Platform grubundaki **eski reklamı kaldırın** (asma kat başlıkları içeren Kasım reklamı). Yeni reklam yüklenince grupta iki reklam olur.
+6. Yeni grupların ve reklamların durumunun **Etkin** olduğunu kontrol edin (bölüm 1.2, madde 4).
+7. Snippet'lere eklenen üç değeri (bölüm 3.4) elle girin.
+8. "Değişiklikleri kontrol et" > "Yayınla".
+
+**B. Hesap sıfırdan kurulacaksa — tam dosyalar**
+
+1. Ads Editor > Hesap > İçe aktar > **Dosyadan** > `ads-editor-2026-12.csv`. Kampanyalar ve reklam grupları yoksa Ads Editor bunları oluşturmayı önerir. Ayarları bölüm 3'e göre girin (ağlar, konum, planlama, bütçe, teklif).
    - `Match type` sütunu: `Exact` = tam, `Phrase` = sıralı, `Negative Phrase` = grup negatifi, `Campaign Negative Phrase` = kampanya negatifi (Ad group boş). Ads Editor sütunu otomatik eşleştirmezse "Match type" sütununu **"Criterion Type"** alanına eşleyin.
    - Ortak negatifler bu dosyada her kampanyaya kampanya negatifi olarak yazılmıştır. Paylaşılan negatif liste kullanmak isterseniz bu satırları silip listeyi Paylaşılan kitaplık'ta oluşturun.
-2. Hesap > İçe aktar > Dosyadan > `ads-editor-reklamlar-2026-11.csv`. Her satır bir duyarlı arama reklamıdır (15 başlık, 4 açıklama, nihai URL, görünen yol). Ads Editor reklam türünü sormazsa "Responsive search ad" olarak kabul eder; sorarsa bu türü seçin.
+2. Hesap > İçe aktar > Dosyadan > `ads-editor-reklamlar-2026-12.csv`. Her satır bir duyarlı arama reklamıdır (15 başlık, 4 açıklama, nihai URL, görünen yol). Ads Editor reklam türünü sormazsa "Responsive search ad" olarak kabul eder; sorarsa bu türü seçin.
 3. Hesap düzeyi öğeleri (çağrı, açıklama metni) ile kampanya düzeyindeki site bağlantılarını ve snippet'leri bölüm 3'teki tablolardan elle girin.
-4. "Değişiklikleri kontrol et" deyip hataları giderin, ardından "Yayınla" deyin. Kampanyalar duraklatılmış olarak gider; bölüm 1 tamamlanınca etkinleştirin.
+4. "Değişiklikleri kontrol et" deyip hataları giderin, ardından "Yayınla" deyin. Yayından önce **kampanya, reklam grubu ve reklam** düzeylerinin üçünün de "Etkin" olduğunu kontrol edin.
 
 ## 10. İlk 4 hafta: haftalık kontrol listesi
+
+Not: Kampanyalar Kasım'da 0 gösterim aldığı için "ilk 4 hafta" sayımı, bölüm 1.2'deki sorun çözülüp gösterim başladığı haftadan itibaren başlar. Aralık'ta eklenen 4.11 ve 6.10 grupları için de aynı liste geçerlidir.
 
 **Hafta 1 (ilk 2–3 gün dahil)**
 
@@ -1913,7 +2117,7 @@ Dosyalar UTF-8 (BOM'suz), virgülle ayrılmış. Excel'de çift tıklayarak aça
 
 **Hafta 4**
 
-- [ ] Arama terimleri raporunu CSV olarak indirip `pazarlama/reklam/sonuclar-2026-11.csv` adıyla depoya ekleyin (bölüm 11).
+- [ ] Arama terimleri raporunu CSV olarak indirip `pazarlama/reklam/sonuclar-YYYY-AA.csv` adıyla depoya ekleyin (ör. Aralık sonu için `sonuclar-2026-12.csv`; bölüm 11).
 - [ ] 4 hafta boyunca hiç gösterim almayan reklam grubunu duraklatın (silmeyin).
 - [ ] Dönüşüm sayısı yaklaşık 15/30 günü geçen kampanyada "Dönüşümleri en üst düzeye çıkar" stratejisine geçin (bölüm 3.3).
 - [ ] Kampanya bazında dönüşüm başına maliyeti karşılaştırın ve bütçe yüzdelerini gerekirse güncelleyin.
