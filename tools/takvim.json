@@ -156,9 +156,11 @@
    "statik-analiz",
    "projelendirme"
   ],
-  "durum": "bekliyor",
-  "pr": "",
-  "kaynak": "TS 498 ve TS EN 1991-1-4 (TSE) yük ve rüzgâr esasları; belediye tabela/reklam yönetmelikleri belediyeye göre değişir, genel ifade edilecek"
+  "durum": "taslak",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/84",
+  "kaynak": "TS 498 ve TS EN 1991-1-4 (TSE) yük ve rüzgâr esasları; belediye tabela/reklam yönetmelikleri belediyeye göre değişir, genel ifade edilecek",
+  "konu_yayinlanan": "Tabela ve Pilon İçin Statik Hesap Gerekir mi? Rüzgâr Yükü ve Belediye İzni",
+  "slug": "tabela-ve-pilon-statik-hesabi-gerekir-mi"
  },
  {
   "no": 16,
@@ -505,5 +507,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Search Console: 'pano projesi' 7 günde 4 gösterim, ort. 45. sıra; pano-tek-hat-semasi-projesi 177 gösterim / 2 tıklama, 24. sıra. Yazılırken EMO ve TS EN 61439 esasları resmî kaynaktan doğrulanmalı."
+ },
+ {
+  "no": 42,
+  "konu": "Toz patlaması nedir? Un, şeker, ahşap ve metal tozu olan işyerlerinde patlamadan korunma dokümanı gerekir mi?",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "havalandirma-tesisat-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); toz bölgeleri için TS EN IEC 60079-10-2 (TSE). No 4 (sektör listesi) ve no 26 (bölge sınıfları) ile çakışmaması için yalnız yanıcı toz riskine odaklanılacak."
  }
 ]
