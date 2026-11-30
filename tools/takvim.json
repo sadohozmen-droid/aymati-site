@@ -491,5 +491,18 @@
    "statik-analiz"
   ],
   "durum": "bekliyor"
+ },
+ {
+  "no": 41,
+  "konu": "Pano projesi nedir? Pano imalat projesi, tek hat şeması ve görünüş çizimi arasındaki fark",
+  "kategori": "saha",
+  "ilgili": [
+   "pano-tek-hat-semasi-projesi",
+   "elektrik-ic-tesisat-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Search Console: 'pano projesi' 7 günde 4 gösterim, ort. 45. sıra; pano-tek-hat-semasi-projesi 177 gösterim / 2 tıklama, 24. sıra. Yazılırken EMO ve TS EN 61439 esasları resmî kaynaktan doğrulanmalı."
  }
 ]
