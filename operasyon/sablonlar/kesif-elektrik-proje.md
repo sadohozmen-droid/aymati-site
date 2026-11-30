@@ -134,6 +134,9 @@ Tarih: ______________________
 ### Kaynak ve dayanak notu
 
 - Yönetmelik ve standart adları site sayfasıyla aynıdır: Elektrik İç Tesisleri Yönetmeliği, Elektrik Kuvvetli Akım Tesisleri Yönetmeliği, Elektrik Tesislerinde Topraklamalar Yönetmeliği, TS HD 60364 serisi, TS EN 60909-0, TS EN 12464-1, TS EN 62305, TS EN 50522. Bu listede yönetmeliklerden sınır değer veya madde numarası aktarılmamıştır.
-- Yönetmeliklerin Resmî Gazete tarih–sayı bilgisi ve güncel metinleri mevzuat.gov.tr'den kontrol edilip buraya eklenecek: `[DOĞRULANACAK]`.
-- Gerilim düşümü sınırları ve topraklama hedef değerleri keşif konusu değildir; proje aşamasında mühendis güncel yönetmelik metninden uygular. Site sayfasındaki gerilim düşümü yüzdeleri için kaynak teyidi: `[DOĞRULANACAK]`.
+- Yönetmeliklerin Resmî Gazete tarih–sayı bilgileri aşağıdadır. Bu bilgiler birden çok ikincil kaynakta (EMO yayınları, Lexpera, ÇŞİDB duyurusu) tutarlı çıktı. Resmî Gazete ve mevzuat.gov.tr bu ortamdan açılamadığı için güncel (değişiklikleri işlenmiş) metinle teyit gerekir: `[DOĞRULANACAK]` (30 Kasım taraması, `operasyon/mevzuat/2026-12.md`).
+  - Elektrik İç Tesisleri Yönetmeliği: RG 04.11.1984 / 18565
+  - Elektrik Kuvvetli Akım Tesisleri Yönetmeliği: RG 30.11.2000 / 24246
+  - Elektrik Tesislerinde Topraklamalar Yönetmeliği: RG 21.08.2001 / 24500
+- Gerilim düşümü sınırları ve topraklama hedef değerleri keşif konusu değildir; proje aşamasında mühendis güncel yönetmelik metninden uygular. Site sayfasındaki %1,5 (aydınlatma ve priz) ve %3 (motor) değerleri, EMO İzmir Şubesi bülteninde (Mayıs 2017) Elektrik İç Tesisleri Yönetmeliği 57. madde olarak aktarılan değerlerle aynıdır. Aynı aktarımda ölçü noktası "yapı bağlantı kutusu ile tüketim araçları arası" olarak geçiyor; site metni ise "sayaçtan itibaren" diyor. Resmî metinden teyit ve mühendis kararı gerekir: `[DOĞRULANACAK]`.
 - Projenin onay süreci (dağıtım şirketi / belediye) ve istenen ek belgeler bölgeye göre değişebilir: `[DOĞRULANACAK]`.
