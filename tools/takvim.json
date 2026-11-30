@@ -446,7 +446,8 @@
    "statik-analiz",
    "raf-statik-analizi"
   ],
-  "durum": "bekliyor"
+  "durum": "taslak",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/81"
  },
  {
   "no": 37,
