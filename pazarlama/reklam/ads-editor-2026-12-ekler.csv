@@ -1,0 +1,88 @@
+Campaign,Ad group,Keyword,Match type
+Statik Analiz,Platform Statik Analizi,çelik platform statik analizi,Exact
+Statik Analiz,Platform Statik Analizi,çelik platform taşıma kapasitesi,Exact
+Statik Analiz,Platform Statik Analizi,çalışma platformu statik hesabı,Exact
+Statik Analiz,Platform Statik Analizi,bakım platformu statik hesabı,Exact
+Statik Analiz,Platform Statik Analizi,çelik platform statik raporu,Exact
+Statik Analiz,Platform Statik Analizi,çalışma platformu statik,Phrase
+Statik Analiz,Platform Statik Analizi,bakım platformu statik,Phrase
+Statik Analiz,Platform Statik Analizi,asma kat,Negative Phrase
+Statik Analiz,Platform Statik Analizi,mezanin,Negative Phrase
+Statik Analiz,Platform Statik Analizi,makaslı,Negative Phrase
+Statik Analiz,Platform Statik Analizi,yükseltici,Negative Phrase
+Statik Analiz,Platform Statik Analizi,sepetli,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik raporu,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,çelik asma kat statik,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin kat statik raporu,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat taşıma kapasitesi,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,hadımköy asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik analizi,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,çelik asma kat statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin kat statik hesabı,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik projesi,Exact
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,depo asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,çelik asma kat statik,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat yük kapasitesi,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,mezanin taşıma kapasitesi,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,asma kat statik raporu,Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,yapımı,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,imalatı,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,dubleks,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,daire,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,web,Negative Phrase
+Statik Analiz,Asma Kat / Mezanin Statik Analizi,yazılım,Negative Phrase
+Statik Analiz,İskele Statik Analizi,kurulum,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,iskele kurulum projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,cephe iskelesi projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,iş iskelesi projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,cephe iskelesi kurulum projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele kurma sökme planı,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele kurma kullanma sökme planı,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele ankraj planı,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele ankraj projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele yerleşim projesi,Exact
+Statik Analiz,İskele Kurulum Projesi,iskele kurulum projesi,Phrase
+Statik Analiz,İskele Kurulum Projesi,iskele kurma sökme planı,Phrase
+Statik Analiz,İskele Kurulum Projesi,cephe iskelesi projesi,Phrase
+Statik Analiz,İskele Kurulum Projesi,iskele projesi çizimi,Phrase
+Statik Analiz,İskele Kurulum Projesi,iskele ankraj planı,Phrase
+Statik Analiz,İskele Kurulum Projesi,iskele montaj planı,Phrase
+Statik Analiz,İskele Kurulum Projesi,kiralama,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,kiralık,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,satılık,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,tekne,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,liman,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,dübel,Negative Phrase
+Statik Analiz,İskele Kurulum Projesi,ustası,Negative Phrase
+Projelendirme,Sulu Söndürme / Sprinkler Projesi,gazlı,Negative Phrase
+Projelendirme,Sulu Söndürme / Sprinkler Projesi,fm200,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm200 projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm 200 projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm200 gaz hesabı,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm 200 gaz hesabı,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm200 söndürme sistemi projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,gazlı söndürme projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,gazlı yangın söndürme projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,otomatik gazlı söndürme projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,sunucu odası yangın söndürme projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,server odası yangın söndürme projesi,Exact
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm200 projesi,Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,fm200 gaz hesabı,Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,gazlı söndürme projesi,Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,gazlı söndürme sistemi projesi,Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,sistem odası söndürme projesi,Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,dolum,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,dolumu,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,tüp fiyatı,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,msds,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,güvenlik bilgi formu,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,co2,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,novec,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,inergen,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,aerosol,Negative Phrase
+Projelendirme,FM-200 Gazlı Söndürme Projesi,araç,Negative Phrase
