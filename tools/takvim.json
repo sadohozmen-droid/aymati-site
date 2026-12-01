@@ -394,9 +394,10 @@
    "faraday-kafesi-hesaplama",
    "projelendirme"
   ],
-  "durum": "bekliyor",
+  "durum": "yayında",
   "oncelik": "gündem",
-  "kaynak": "Bina Yangın Yönetmeliği, Resmî Gazete 27.11.2026/33443 (Cumhurbaşkanı Kararı 12041; yürürlük 01.01.2028). Yıldırımdan korunma maddesinin metni yazıdan önce Resmî Gazete'den teyit edilmeli: operasyon/mevzuat/2026-12.md"
+  "kaynak": "Bina Yangın Yönetmeliği, Resmî Gazete 27.11.2026/33443 (Cumhurbaşkanı Kararı 12041; yürürlük 01.01.2028). Yıldırımdan korunma maddesinin metni yazıdan önce Resmî Gazete'den teyit edilmeli: operasyon/mevzuat/2026-12.md",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/95"
  },
  {
   "no": 30,
