@@ -435,6 +435,38 @@ header nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #d3a467;border-r
 <style>#mainnav .dd{position:relative;display:flex}#mainnav .ddm{display:none;position:absolute;top:100%;left:0;min-width:280px;padding:8px;background:#0d2547;border:1px solid #1e3d6b;border-radius:10px;box-shadow:0 14px 34px #00000055;z-index:20;flex-direction:column}#mainnav .dd:hover .ddm,#mainnav .dd:focus-within .ddm{display:flex}#mainnav .ddm a{display:block;padding:9px 12px;border-radius:6px;white-space:nowrap;box-shadow:none}#mainnav .ddm a:first-child{color:#d3a467;border-bottom:1px solid #1e3d6b;border-radius:6px 6px 0 0;margin-bottom:4px}@media (max-width:1140px){#mainnav .dd{display:none}}</style>
 <link rel="preload" href="fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.sample{display:grid;grid-template-columns:1fr;gap:24px;align-items:start;background:var(--paper);border:1px solid var(--line);padding:24px}
+@media (max-width:760px){.sample{padding:18px}}
+.pages{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}
+.pages button{border:1px solid var(--line);background:#fff;padding:0;overflow:hidden;box-shadow:0 6px 18px #0d254726;cursor:zoom-in;transition:transform .15s}
+.pages button:hover{transform:translateY(-3px)}
+.pages img{display:block;width:100%;height:auto;aspect-ratio:1000/1414}
+.pages figcaption{grid-column:1/-1;font:500 .72rem var(--f-mono);color:var(--muted);letter-spacing:.06em;text-align:center}
+.sres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px 28px;min-width:0;align-items:start}
+.sres>.sl{display:grid;gap:14px;min-width:0}
+@media (max-width:760px){.sres{grid-template-columns:1fr}}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.caps div{border:1px solid var(--line);padding:10px 12px;background:var(--bg);white-space:nowrap;min-width:0}
+.caps span{display:block;font:500 .66rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:normal}
+.caps b{font:800 1.2rem var(--f-display);font-variant-numeric:tabular-nums}
+.caps small{font:600 .8rem var(--f-display);color:var(--muted)}
+@media (max-width:420px){.caps b{font-size:1.05rem}.caps div{padding:8px}}
+.util{width:100%;border-collapse:collapse;font-size:.86rem}
+.util th{font:600 .7rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 6px 6px}
+.util td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}
+.util td:first-child{font:600 .86rem var(--f-display)}
+.util td.ok{color:var(--ok);font-weight:600;white-space:nowrap}
+.sact{display:flex;gap:10px;flex-wrap:wrap}
+.snote{font-size:.82rem;color:var(--muted)}
+.lb{position:fixed;inset:0;z-index:50;background:#0a1424e6;display:grid;grid-template-rows:auto 1fr;padding:calc(12px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+.lb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#eaf1fb;font:600 .9rem var(--f-display);padding-bottom:10px}
+.lb-bar div{display:flex;gap:8px}
+.lb-bar button{background:#ffffff1a;color:#fff;border:1px solid #ffffff33;padding:7px 12px;font:600 .85rem var(--f-display)}
+.lb-img{overflow:auto;display:grid;place-items:start center}
+.lb-img img{max-width:min(900px,100%);height:auto;background:#fff}
+.tblwrap{overflow-x:auto}
+</style>
 <link rel="stylesheet" href="css/saha.css">
 </head>
 <body>
@@ -468,12 +500,37 @@ header nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #d3a467;border-r
 </section>
 <div class="wrap dlayout">
   <div>
-    <nav class="toc" aria-label="Sayfa içeriği"><p class="eyebrow">Bu sayfada</p><ul><li><a href="#nedir">Yıldırımdan Korunma Tesisatı Projesi nedir?</a></li><li><a href="#ne-zaman">Ne zaman gerekir?</a></li><li><a href="#kapsam">Kapsam</a></li><li><a href="#rapor">Teslim</a></li><li><a href="#sss">Sık sorulanlar</a></li></ul></nav>
+    <nav class="toc" aria-label="Sayfa içeriği"><p class="eyebrow">Bu sayfada</p><ul><li><a href="#nedir">Yıldırımdan Korunma Tesisatı Projesi nedir?</a></li><li><a href="#ne-zaman">Ne zaman gerekir?</a></li><li><a href="#kapsam">Kapsam</a></li><li><a href="#rapor">Teslim</a></li><li><a href="#ornek-proje">Örnek proje</a></li><li><a href="#sss">Sık sorulanlar</a></li></ul></nav>
     <section class="grp grp-intro" id="nedir" aria-labelledby="h-ne"><div class="grp-h"><span class="gno">01</span><div><h2 id="h-ne">Yıldırımdan Korunma Tesisatı Projesi nedir?</h2></div></div><div class="prose"><p>Yıldırımdan korunma tesisatı projesi, halk arasında paratoner projesi olarak bilinir. Projede önce TS EN 62305-2'ye göre yıldırım risk analizi yapılır; binanın konumu, yüksekliği, kullanım amacı ve içindeki sistemler değerlendirilerek gerekli koruma seviyesi belirlenir. Ardından yakalama uçlarının veya Faraday kafesinin yerleri, iniş iletkenleri ve topraklama bağlantıları projelendirilir.</p><p>Yanlış konumlandırılmış bir paratoner, binanın bir bölümünü korumasız bırakabilir. Biz koruma alanını binanın gerçek ölçülerine göre hesaplıyor, korunmayan bir nokta kalmadığını çizimle gösteriyoruz.</p></div></section>
     <section class="grp" id="ne-zaman" aria-labelledby="h-nz"><div class="grp-h"><span class="gno">02</span><div><h2 id="h-nz">Yıldırımdan Korunma Tesisatı Projesi ne zaman gerekir?</h2><p>İşletmelerin bu hizmete en çok ihtiyaç duyduğu durumlar:</p></div></div><ul class="glist"><li>Periyodik kontrolde paratoner projesi eksik bulunduysa</li><li>Yeni paratoner kurulacak veya mevcut sistem yenilenecekse</li><li>Binaya ek kat, çatı ekipmanı veya güneş paneli eklendiyse</li><li>Patlayıcı ortam, akaryakıt veya yüksek yapı gibi yüksek riskli tesislerde</li></ul></section>
     <section class="grp" id="kapsam" aria-labelledby="h-ka"><div class="grp-h"><span class="gno">06</span><div><h2 id="h-ka">Yıldırımdan Korunma Tesisatı Projesi kapsamında neler yapıyoruz?</h2></div></div><ul class="items"><li><div class="it-h"><h3>Yıldırım risk analizi</h3></div><p>TS EN 62305-2'ye göre risk bileşenlerinin hesaplanması ve koruma seviyesinin seçimi.</p></li><li><div class="it-h"><h3>Koruma alanı hesabı</h3></div><p>Yuvarlanan küre veya koruma açısı yöntemiyle paratoner etki alanının belirlenmesi.</p></li><li><div class="it-h"><h3>Yakalama ucu yerleşimi</h3></div><p>Yakalama uçlarının, çatı iletkenlerinin veya Faraday kafesinin yeri ve adedi.</p></li><li><div class="it-h"><h3>İniş iletkenleri</h3></div><p>İniş iletkenlerinin sayısı, güzergâhı ve test klemensleri.</p></li><li><div class="it-h"><h3>Topraklama bağlantısı</h3></div><p>Yıldırım topraklamasının bina topraklamasıyla bağlantısı.</p></li><li><div class="it-h"><h3>Aşırı gerilim koruması</h3></div><p>Parafudr (SPD) seçimi ve yerleri.</p></li></ul></section>
     <section class="grp" id="rapor" aria-labelledby="h-ra"><div class="grp-h"><span class="gno">✓</span><div><h2 id="h-ra">Size ne teslim ediyoruz?</h2></div></div><ul class="outl"><li>Yıldırım risk analizi raporu</li><li>Ölçekli koruma alanı çizimleri (plan ve kesit)</li><li>Malzeme listesi</li><li>EMO kayıtlı S.M.M. elektrik mühendisi imzalı e-imzalı PDF</li></ul></section>
     
+    <section class="grp" id="ornek-proje" aria-labelledby="h-op"><div class="grp-h"><span class="gno">PDF</span><div><h2 id="h-op">Yıldırımdan Korunma Tesisatı Projesi örneği</h2><p>Bir üretim tesisi için hazırladığımız örnek proje dosyası: 12 sayfa teknik rapor ve 4 adet A3 pafta. İşveren, yapı ve ölçüler temsilidir.</p></div></div>
+      <div class="sample">
+        <figure class="pages">
+          <button type="button" data-pg="1" aria-label="Örnek proje sayfa 1'i büyüt"><img src="yildirimdan-korunma-ornek-proje-sayfa-1.jpg" width="1000" height="1414" loading="lazy" alt="Yıldırımdan korunma projesi örneği kapak: Faraday kafesi, yakalama çubukları, iniş iletkenleri ve halka topraklamanın üç boyutlu görünümü"></button>
+          <button type="button" data-pg="2" aria-label="Örnek proje sayfa 2'yi büyüt"><img src="yildirimdan-korunma-ornek-proje-sayfa-2.jpg" width="1000" height="1414" loading="lazy" alt="Yıldırımdan korunma projesi örneği proje özeti: koruma sınıfı, iniş sayısı, malzeme miktarları ve çatı yakalama sistemi planı"></button>
+          <button type="button" data-pg="3" aria-label="Örnek proje sayfa 3'ü büyüt"><img src="yildirimdan-korunma-ornek-proje-sayfa-3.jpg" width="1000" height="1414" loading="lazy" alt="Yıldırımdan korunma projesi örneği: TS EN 62305-2 risk analizi grafiği, tasarım esasları ve Faraday kafesi yakalama sistemi"></button>
+          <figcaption>Sayfayı büyütmek için tıklayın</figcaption>
+        </figure>
+        <div class="sres"><div class="sl">
+          <div><p class="eyebrow">Örnekte belirlenen koruma</p><p class="snote" style="margin-top:4px">Üretim holü 90 × 45 m (H 10 m) + idari bina 30 × 15 m (H 14 m) · çatıda GES ve çelik baca</p></div>
+          <div class="caps"><div><span>Koruma sınıfı</span><b>LPS II</b></div><div><span>İniş iletkeni</span><b>31</b> <small>adet</small></div><div><span>Ø8 galv. iletken</span><b>≈ 1.600</b> <small>m</small></div></div>
+          <p class="snote">Risk analizinde LPS Sınıf III yeterli çıkmadı; LPS Sınıf II dış koruma ve koordineli parafudr ile insan hayatı kaybı riski kabul sınırının altına indi.</p>
+          <div class="sact"><a class="btn teal" href="yildirimdan-korunma-projesi-ornek.pdf" target="_blank" rel="noopener">Örnek projeyi açın (PDF, 1,5 MB)</a><button type="button" class="btn outline quote" data-svc="Yıldırımdan Korunma Tesisatı Projesi">Binanız için teklif alın</button></div>
+          </div>
+          <div class="tblwrap"><table class="util"><thead><tr><th>Kontrol</th><th>Örnekteki sonuç</th></tr></thead><tbody>
+          <tr><td>Risk analizi (TS EN 62305-2)</td><td>R1 korumasız 2,7 × 10⁻⁴ → LPS II ile 8,8 × 10⁻⁶ (sınır 1 × 10⁻⁵)</td></tr>
+          <tr><td>Faraday kafesi</td><td>Hol çatısında 10 × 9 m, idari binada 10 × 7,5 m göz</td></tr>
+          <tr><td>Yuvarlanan küre</td><td>r = 30 m; GES bölgesinde 18 adet 1,5 m yakalama çubuğu</td></tr>
+          <tr><td>Ayırma mesafesi</td><td>GES için gereken 0,47 m, uygulanan 0,70 m</td></tr>
+          <tr><td>Topraklama</td><td>≈ 308 m B tipi halka, 30 × 3,5 mm galvaniz şerit</td></tr>
+          <tr><td>Malzeme metrajı</td><td>23 kalem, hesap esasıyla birlikte</td></tr></tbody></table></div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:12px">Örnek dosyada risk analizi, tasarım esasları, yakalama sistemi ve yuvarlanan küre kesiti, ayırma mesafesi hesabı, iniş iletkenleri ve cepheler, topraklama ve potansiyel dengeleme, yıldırım koruma bölgeleri (LPZ) ve parafudr yerleşimi, uygulama detayları, malzeme metrajı, iş programı ve kabul testleri yer alır. Gerçek projelerde ölçüler yerinde keşifle alınır. Çatınız için tahmini malzeme listesini <a href="faraday-kafesi-hesaplama">Faraday kafesi hesaplama aracıyla</a> görebilirsiniz.</p>
+    </section>
     <section class="grp faq" id="sss" aria-labelledby="h-sss"><div class="grp-h"><span class="gno">?</span><div><h2 id="h-sss">Yıldırımdan Korunma Tesisatı Projesi hakkında sık sorulanlar</h2></div></div><details><summary>Paratoner projesi ile yıldırımdan korunma tesisatı projesi aynı şey mi?</summary><p>Evet. Yönetmelik ve standartlardaki adı yıldırımdan korunma tesisatı projesidir; günlük dilde paratoner projesi denir.</p></details><details><summary>Her binaya paratoner gerekir mi?</summary><p>Hayır. Gerekliliği TS EN 62305-2'ye göre yapılan risk analizi belirler. Risk kabul edilebilir sınırın üzerindeyse koruma sistemi gerekir.</p></details><details><summary>Paratoner ne sıklıkla kontrol edilir?</summary><p>Yıldırımdan korunma tesisatı yılda bir periyodik olarak ölçülür ve kontrol edilir. Bu ölçümü de yapıyoruz.</p></details><details><summary>Teklif için hangi bilgiler gerekiyor?</summary><p>Binanın ilçesi, oturum alanı, yüksekliği ve kullanım amacı yeterlidir.</p></details></section>
     <section class="grp" id="ilgili" aria-labelledby="h-il"><div class="grp-h"><span class="gno">+</span><div><h2 id="h-il">İlgili hizmetler</h2></div></div><div class="relgrid"><a href="yildirimdan-korunma-tesisati-paratoner-olcumu">Yıldırımdan Korunma Tesisatı (Paratoner) Ölçümü<span aria-hidden="true">→</span></a><a href="topraklama-olcumu">Topraklama Ölçümü<span aria-hidden="true">→</span></a><a href="toprak-ozgul-direnci-olcumu">Toprak Özgül Direnci Ölçümü<span aria-hidden="true">→</span></a><a href="elektrik-ic-tesisat-projesi">Elektrik İç Tesisat Projesi<span aria-hidden="true">→</span></a></div></section>
   </div>
@@ -656,5 +713,15 @@ b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true'
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){p.hidden=true;b.setAttribute('aria-expanded','false');b.focus()}});})();
 </script>
 <nav class="mcta" aria-label="Hızlı iletişim"><a href="tel:+905551428474"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Ara</a><a class="wa" href="https://wa.me/905551428474?text=Merhaba%2C%20teklif%20almak%20istiyorum." rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a><a class="tk" href="teklif">Teklif Al</a></nav>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Örnek proje sayfası"><div class="lb-bar"><span id="lb-t">Sayfa 1 / 3</span><div><button type="button" id="lb-p" aria-label="Önceki sayfa">←</button><button type="button" id="lb-n" aria-label="Sonraki sayfa">→</button><button type="button" id="lb-x">Kapat</button></div></div><div class="lb-img"><img id="lb-i" src="" alt=""></div></div>
+<script>
+(function(){const lb=document.getElementById('lb'),im=document.getElementById('lb-i'),t=document.getElementById('lb-t');let cur=1,last=null;
+function show(n){cur=(n+2)%3+1;const src=document.querySelector('.pages button[data-pg="'+cur+'"] img');im.src=src.src;im.alt=src.alt;t.textContent='Sayfa '+cur+' / 3'}
+document.querySelectorAll('.pages button').forEach(b=>b.addEventListener('click',()=>{last=b;show(+b.dataset.pg);lb.hidden=false;document.getElementById('lb-x').focus();document.body.style.overflow='hidden'}));
+function close(){lb.hidden=true;document.body.style.overflow='';last&&last.focus()}
+document.getElementById('lb-x').onclick=close;document.getElementById('lb-p').onclick=()=>show(cur-1);document.getElementById('lb-n').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-img'))close()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});})();
+</script>
 </body>
 </html>
