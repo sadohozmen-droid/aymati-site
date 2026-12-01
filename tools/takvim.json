@@ -522,5 +522,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); toz bölgeleri için TS EN IEC 60079-10-2 (TSE). No 4 (sektör listesi) ve no 26 (bölge sınıfları) ile çakışmaması için yalnız yanıcı toz riskine odaklanılacak."
+ },
+ {
+  "no": 43,
+  "konu": "Havalandırma projesi nedir? Hangi işyerlerinde ve binalarda gerekir, projede neler bulunur?",
+  "kategori": "isg",
+  "ilgili": [
+   "havalandirma-tesisat-projesi",
+   "projelendirme",
+   "patlamadan-korunma-dokumani"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: Search Console'da 'havalandırma projesi' sorgusu 94. sırada gösterim alıyor; blogda konu yok. Zorunluluk koşulları Binaların Yangından Korunması Hakkında Yönetmelik ve İSG mevzuatından (mevzuat.gov.tr) doğrulanmalı; MMO kayıtlı makina mühendisi imzası vurgulanmalı. Periyodik havalandırma kontrolü (havalandirma-tesisati-kontrolu) konusuna girilmeyecek."
  }
 ]
