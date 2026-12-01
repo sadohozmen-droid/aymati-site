@@ -1,541 +1,542 @@
 [
-  {
-    "no": 1,
-    "konu": "Topraklama ölçümü kaç yılda bir yapılır?",
-    "kategori": "isg",
-    "ilgili": [
-      "topraklama-olcumu",
-      "elektrik-ic-tesisat-periyodik-kontrolu",
-      "kacak-akim-rolesi-olcumu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/3"
-  },
-  {
-    "no": 2,
-    "konu": "Periyodik kontrol süreleri tablosu: hangi ekipman ne sıklıkla kontrol edilir?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "periyodik-muayene",
-      "forklift-periyodik-kontrolu",
-      "hava-tanki-ve-kompresor-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/22"
-  },
-  {
-    "no": 3,
-    "konu": "Kalorifer kazanı kontrolü: ısıtma sezonu öncesi kontrol listesi",
-    "kategori": "isg",
-    "ilgili": [
-      "kalorifer-kazani-kontrolu",
-      "hidrofor-ve-genlesme-tanki-kontrolu",
-      "havalandirma-tesisati-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/31"
-  },
-  {
-    "no": 13,
-    "konu": "Ağır sanayide patlama ve büyük kaza riskine karşı temel kontroller (Aliağa sonrası)",
-    "kategori": "isg",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "periyodik-muayene",
-      "elektrik-ic-tesisat-periyodik-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/41"
-  },
-  {
-    "no": 14,
-    "konu": "Periyodik kontrol raporunda hafif kusur ve ağır kusur nedir? Giderilmezse ne olur?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "periyodik-muayene",
-      "elektrik-ic-tesisat-periyodik-kontrolu",
-      "forklift-periyodik-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/45",
-    "kaynak": "https://csgb.gov.tr/isggm/duyurular/24122025/",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 21,
-    "konu": "Monoray ve vinç yolu statik hesabı nedir? Hangi durumda istenir?",
-    "kategori": "saha",
-    "ilgili": [
-      "monoray-vinc-yolu-statik-analizi",
-      "vinc-statik-analizi",
-      "vinc-periyodik-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/49",
-    "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628"
-  },
-  {
-    "no": 17,
-    "konu": "İşin durdurulması: hangi eksiklikler işyerinin kapatılmasına yol açar?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "periyodik-muayene",
-      "patlamadan-korunma-dokumani",
-      "elektrik-panosu-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/59",
-    "kaynak": "6331 sayılı Kanun md. 25 (https://csgb.gov.tr/Media/fldk2co0/6331_isgkanunu_tr.pdf); İşyerlerinde İşin Durdurulmasına Dair Yönetmelik, Resmî Gazete 30.03.2013/28603; değişiklik Resmî Gazete 21.07.2026/33316",
-    "oncelik": "gündem",
-    "konu_yayinlanan": "İşin Durdurulması Nedir? Hangi Eksiklikler İşyerinin Kapatılmasına Yol Açar?"
-  },
-  {
-    "no": 25,
-    "konu": "Patlamadan korunma dokümanı ne zaman güncellenir? Revizyon gerektiren durumlar",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "anlik-gaz-olcumu",
-      "elektrik-ic-tesisat-periyodik-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/55",
-    "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm)",
-    "konu_yayinlanan": "Patlamadan Korunma Dokümanı Ne Zaman Güncellenir? Revizyon Gerektiren 7 Durum"
-  },
-  {
-    "no": 33,
-    "konu": "Kule vinç kurulumunda temel ve ankraj statik hesabı gerekir mi?",
-    "kategori": "saha",
-    "ilgili": [
-      "vinc-statik-analizi",
-      "statik-analiz",
-      "vinc-periyodik-kontrolu"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/72",
-    "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628; gündem: İstanbul'da şantiyede vinç devrilmesi haberi (NTV, 11 Kasım: https://www.ntv.com.tr/gundem/umraniyede-vinc-devrildi-yol-trafige-kapatildi-1750387)",
-    "oncelik": "gündem",
-    "konu_yayinlanan": "Kule Vinç Kurulumunda Temel ve Ankraj Statik Hesabı Gerekir mi?"
-  },
-  {
-    "no": 34,
-    "konu": "Çatı ve platform çalışmalarında yaşam hattı ve ankraj noktası için statik hesap gerekir mi?",
-    "kategori": "saha",
-    "ilgili": [
-      "platform-statik-analizi",
-      "statik-analiz",
-      "iskele-statik-analizi"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/75",
-    "kaynak": "Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği, Resmî Gazete 05.10.2013/28786; gündem: çatıdan düşme iş kazası haberi (NTV, 8 Kasım: https://www.ntv.com.tr/gundem/mersinde-fabrika-catisindan-dusen-2-isci-yasamini-yitirdi-1750002); standart atıfları TSE kaynağından doğrulanacak",
-    "oncelik": "gündem",
-    "slug": "cati-yasam-hatti-ve-ankraj-noktasi-statik-hesabi"
-  },
-  {
-    "no": 20,
-    "konu": "Periyodik kontrol yaptırmamanın idari para cezası ne kadar?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "periyodik-muayene",
-      "forklift-periyodik-kontrolu",
-      "topraklama-olcumu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "6331 sayılı Kanun md. 26 ve güncel yıl için yeniden değerleme oranıyla açıklanan tutarlar (resmî kaynaktan doğrulanacak)",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 24,
-    "konu": "Tabela ve pilon için statik hesap gerekir mi? Rüzgâr yükü ve ruhsat",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "tabela-pilon-statik-hesabi",
-      "statik-analiz",
-      "projelendirme"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/84",
-    "kaynak": "TS 498 ve TS EN 1991-1-4 (TSE) yük ve rüzgâr esasları; belediye tabela/reklam yönetmelikleri belediyeye göre değişir, genel ifade edilecek",
-    "konu_yayinlanan": "Tabela ve Pilon İçin Statik Hesap Gerekir mi? Rüzgâr Yükü ve Belediye İzni",
-    "slug": "tabela-ve-pilon-statik-hesabi-gerekir-mi"
-  },
-  {
-    "no": 16,
-    "konu": "Önemli bakım ve onarım nedir? Bakımdan sonra periyodik kontrol ne zaman tekrarlanır?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "periyodik-muayene",
-      "elektrik-ic-tesisat-periyodik-kontrolu",
-      "vinc-periyodik-kontrolu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "https://www.alomaliye.com/2025/12/23/is-ekipmanlarinin-kullaniminda-saglik-ve-guvenlik-sartlari-degisiklik-23-12-2025/",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 27,
-    "konu": "Periyodik kontrolde \"elektrik projesi yok\" eksikliği çıktı: ne yapmalı?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "elektrik-ic-tesisat-projesi",
-      "projelendirme",
-      "pano-tek-hat-semasi-projesi",
-      "elektrik-ic-tesisat-periyodik-kontrolu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Elektrik İç Tesisleri Yönetmeliği, Resmî Gazete 04.11.1984/18565; Elektrik Tesisleri Proje Yönetmeliği, Resmî Gazete 30.12.2014"
-  },
-  {
-    "no": 18,
-    "konu": "İşyeri tehlike sınıfınız değişti mi? Tehlike sınıfı değişince neler güncellenir?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "acil-durum-tahliye-plani-projesi",
-      "periyodik-muayene",
-      "is-hijyeni-olcumleri"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Resmî Gazete 1 Nisan 2026 (33211): İşyeri Tehlike Sınıfları Tebliğinde Değişiklik",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 4,
-    "konu": "Patlamadan korunma dokümanı hangi işyerlerine zorunlu? Sektör sektör liste",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "anlik-gaz-olcumu",
-      "ortam-voc-olcumu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 11,
-    "konu": "Yıldırım sezonu öncesi paratoner kontrolü",
-    "kategori": "isg",
-    "ilgili": [
-      "yildirimdan-korunma-tesisati-paratoner-olcumu",
-      "yildirimdan-korunma-tesisati-projesi",
-      "topraklama-olcumu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 23,
-    "konu": "Konser ve etkinlik sahnesi için statik rapor nasıl alınır? Truss ve tribün kontrolü",
-    "kategori": "saha",
-    "ilgili": [
-      "sahne-truss-tribun-statik-analizi",
-      "statik-analiz",
-      "iskele-statik-analizi"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Etkinlik izinlerinde belediye ve valilik talepleri; standart atıfları TSE kaynağından doğrulanacak, doğrulanamazsa genel ifade edilecek"
-  },
-  {
-    "no": 5,
-    "konu": "Raf hasarı: yeşil, sarı, kırmızı sınıfı ne anlama gelir?",
-    "kategori": "saha",
-    "ilgili": [
-      "endustriyel-raf-kontrolu",
-      "raf-statik-analizi",
-      "forklift-periyodik-kontrolu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 22,
-    "konu": "Kaldırma aparatı (lifting beam, spreader) için statik hesap zorunlu mu?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "kaldirma-aparati-statik-hesabi",
-      "kaldirma-aparatlari-kontrolu",
-      "caraskal-ve-palanga-kontrolu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628"
-  },
-  {
-    "no": 12,
-    "konu": "Yaz öncesi termal konfor: sıcak çalışma ortamlarında ölçüm",
-    "kategori": "isg",
-    "ilgili": [
-      "termal-konfor-olcumu",
-      "havalandirma-tesisati-kontrolu",
-      "gunduz-aydinlatma-olcumu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 26,
-    "konu": "Tehlikeli bölge sınıflandırması nedir? Bölge 0, 1, 2 ve 20, 21, 22 ne anlama gelir?",
-    "kategori": "isg",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "havalandirma-tesisat-projesi",
-      "elektrik-ic-tesisat-periyodik-kontrolu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); TS EN IEC 60079-10-1 ve 60079-10-2 (TSE)"
-  },
-  {
-    "no": 6,
-    "konu": "Kaçak akım rölesi neden sürekli atar?",
-    "kategori": "saha",
-    "ilgili": [
-      "kacak-akim-olcumu",
-      "kacak-akim-rolesi-olcumu",
-      "yalitim-izolasyon-direnci-olcumu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 28,
-    "konu": "Yangın algılama ve ihbar sistemi projesi hangi binalarda zorunlu?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "yangin-algilama-ve-ihbar-sistemleri-projesi",
-      "yangin-algilama-ve-ihbar-sistemi-kontrolu",
-      "sulu-sondurme-yangin-tesisat-projesi"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Binaların Yangından Korunması Hakkında Yönetmelik, Resmî Gazete 19.12.2007/26735"
-  },
-  {
-    "no": 15,
-    "konu": "EKİPNET nedir? Periyodik kontrol raporları sisteme nasıl kaydedilir?",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "periyodik-muayene",
-      "vinc-periyodik-kontrolu",
-      "kaldirma-aparatlari-kontrolu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "https://csgb.gov.tr/isggm/duyurular/24122025/",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 19,
-    "konu": "Patlayıcı ortamda kullanılan ekipmanların (Ex) uygunluk kontrolü neden yapılır?",
-    "kategori": "isg",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "elektrik-ic-tesisat-periyodik-kontrolu",
-      "termal-kamera-ile-pano-sicaklik-olcumu"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "EMO İzmir Şubesi, İş Ekipmanları Yönetmeliği 18.02.2022 değişikliği değerlendirmesi",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 8,
-    "konu": "Akü şarj odası güvenliği: hidrojen riski ve havalandırma",
-    "kategori": "saha",
-    "ilgili": [
-      "akumulator-olcumu",
-      "patlamadan-korunma-dokumani",
-      "forklift-periyodik-kontrolu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 7,
-    "konu": "Pano tek hat şeması nasıl okunur?",
-    "kategori": "isg",
-    "ilgili": [
-      "pano-tek-hat-semasi-projesi",
-      "elektrik-panosu-kontrolu",
-      "elektrik-ic-tesisat-projesi"
-    ],
-    "durum": "yayında",
-    "konu_yayinlanan": "Pano Tek Hat Şeması Nedir, Zorunlu mu, Nasıl Okunur? Merak Edilen 10 Soru",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/50"
-  },
-  {
-    "no": 10,
-    "konu": "Kapalı alana giriş öncesi gaz ölçümü adım adım",
-    "kategori": "isg",
-    "ilgili": [
-      "anlik-gaz-olcumu",
-      "ortam-gaz-olcumu",
-      "patlamadan-korunma-dokumani"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 9,
-    "konu": "Gerilim düşümü hesabı: sınırlar ve örnek",
-    "kategori": "isg",
-    "ilgili": [
-      "elektrik-ic-tesisat-projesi",
-      "pano-tek-hat-semasi-projesi",
-      "enerji-analizi-ve-harmonik-olcumu"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 29,
-    "konu": "Paratoner (yıldırım) risk analizi nedir? TS EN 62305-2 raporunda neler bulunur?",
-    "kategori": "isg",
-    "ilgili": [
-      "yildirimdan-korunma-tesisati-projesi",
-      "faraday-kafesi-hesaplama",
-      "projelendirme"
-    ],
-    "durum": "taslak",
-    "oncelik": "gündem",
-    "kaynak": "Bina Yangın Yönetmeliği, Resmî Gazete 27.11.2026/33443 (Cumhurbaşkanı Kararı 12041; yürürlük 01.01.2028). Yıldırımdan korunma maddesinin metni yazıdan önce Resmî Gazete'den teyit edilmeli: operasyon/mevzuat/2026-12.md"
-  },
-  {
-    "no": 30,
-    "konu": "Patlamadan korunma dokümanını kim hazırlar? Hazırlayan kişide aranan nitelikler",
-    "kategori": "isg",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "projelendirme"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 31,
-    "konu": "FM-200 gazlı söndürme sistemi projesi: hangi mekânlarda tercih edilir, projede neler bulunur?",
-    "kategori": "isg",
-    "ilgili": [
-      "otomatik-gazli-yangin-sondurme-fm-200-projesi",
-      "yangin-algilama-ve-ihbar-sistemleri-projesi",
-      "projelendirme"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 32,
-    "konu": "Faraday kafesi mi, paratoner mi? Yapıya göre yıldırımdan korunma yöntemi nasıl seçilir?",
-    "kategori": "isg",
-    "ilgili": [
-      "faraday-kafesi-hesaplama",
-      "yildirimdan-korunma-tesisati-projesi",
-      "projelendirme"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 35,
-    "konu": "Raf statik raporu almak için hangi bilgi ve belgeler hazırlanmalı? Keşif öncesi kontrol listesi",
-    "kategori": "isg",
-    "ilgili": [
-      "raf-statik-analizi",
-      "statik-analiz",
-      "bolge-hadimkoy-arnavutkoy"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 36,
-    "konu": "Depoya çelik asma kat (mezanin) eklenecek: statik hesap gerekir mi, taşıma kapasitesi nasıl belgelenir?",
-    "kategori": "isg",
-    "ilgili": [
-      "platform-statik-analizi",
-      "statik-analiz",
-      "raf-statik-analizi"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/81"
-  },
-  {
-    "no": 37,
-    "konu": "Boya kabini ve boyahane için patlamadan korunma: tehlikeli bölge, havalandırma ve Ex ekipman",
-    "kategori": "isg",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "havalandirma-tesisat-projesi",
-      "blog-patlamadan-korunma-dokumani-ne-zaman-guncellenir"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 38,
-    "konu": "Sprinkler (sulu söndürme) sistemi hangi binalarda gerekir? Proje hazırlanırken hangi bilgiler istenir",
-    "kategori": "mevzuat",
-    "ilgili": [
-      "sulu-sondurme-yangin-tesisat-projesi",
-      "yangin-algilama-ve-ihbar-sistemleri-projesi",
-      "projelendirme"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 39,
-    "konu": "Paratoner koruma alanı nasıl hesaplanır? Yuvarlanan küre, koruma açısı ve ağ (göz) yöntemi",
-    "kategori": "saha",
-    "ilgili": [
-      "yildirimdan-korunma-tesisati-projesi",
-      "faraday-kafesi-hesaplama",
-      "projelendirme"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 40,
-    "konu": "Cephe iskelesinde tip proje yeterli mi? Hangi durumda iskeleye özel statik hesap gerekir?",
-    "kategori": "saha",
-    "ilgili": [
-      "iskele-kurulum-projesi",
-      "iskele-statik-analizi",
-      "statik-analiz"
-    ],
-    "durum": "bekliyor"
-  },
-  {
-    "no": 41,
-    "konu": "Pano projesi nedir? Pano imalat projesi, tek hat şeması ve görünüş çizimi arasındaki fark",
-    "kategori": "saha",
-    "ilgili": [
-      "pano-tek-hat-semasi-projesi",
-      "elektrik-ic-tesisat-projesi",
-      "projelendirme"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Search Console: 'pano projesi' 7 günde 4 gösterim, ort. 45. sıra; pano-tek-hat-semasi-projesi 177 gösterim / 2 tıklama, 24. sıra. Yazılırken EMO ve TS EN 61439 esasları resmî kaynaktan doğrulanmalı."
-  },
-  {
-    "no": 42,
-    "konu": "Toz patlaması nedir? Un, şeker, ahşap ve metal tozu olan işyerlerinde patlamadan korunma dokümanı gerekir mi?",
-    "kategori": "isg",
-    "ilgili": [
-      "patlamadan-korunma-dokumani",
-      "havalandirma-tesisat-projesi",
-      "projelendirme"
-    ],
-    "durum": "yayında",
-    "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/94",
-    "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); toz bölgeleri için TS EN IEC 60079-10-2 (TSE). No 4 (sektör listesi) ve no 26 (bölge sınıfları) ile çakışmaması için yalnız yanıcı toz riskine odaklanılacak.",
-    "slug": "toz-patlamasi-nedir-patlamadan-korunma-dokumani-gerekir-mi",
-    "oncelik": "gündem"
-  },
-  {
-    "no": 43,
-    "konu": "Havalandırma projesi nedir? Hangi işyerlerinde ve binalarda gerekir, projede neler bulunur?",
-    "kategori": "isg",
-    "ilgili": [
-      "havalandirma-tesisat-projesi",
-      "projelendirme",
-      "patlamadan-korunma-dokumani"
-    ],
-    "durum": "bekliyor",
-    "pr": "",
-    "kaynak": "Gerekçe: Search Console'da 'havalandırma projesi' sorgusu 94. sırada gösterim alıyor; blogda konu yok. Zorunluluk koşulları Binaların Yangından Korunması Hakkında Yönetmelik ve İSG mevzuatından (mevzuat.gov.tr) doğrulanmalı; MMO kayıtlı makina mühendisi imzası vurgulanmalı. Periyodik havalandırma kontrolü (havalandirma-tesisati-kontrolu) konusuna girilmeyecek."
-  }
+ {
+  "no": 1,
+  "konu": "Topraklama ölçümü kaç yılda bir yapılır?",
+  "kategori": "isg",
+  "ilgili": [
+   "topraklama-olcumu",
+   "elektrik-ic-tesisat-periyodik-kontrolu",
+   "kacak-akim-rolesi-olcumu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/3"
+ },
+ {
+  "no": 2,
+  "konu": "Periyodik kontrol süreleri tablosu: hangi ekipman ne sıklıkla kontrol edilir?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "periyodik-muayene",
+   "forklift-periyodik-kontrolu",
+   "hava-tanki-ve-kompresor-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/22"
+ },
+ {
+  "no": 3,
+  "konu": "Kalorifer kazanı kontrolü: ısıtma sezonu öncesi kontrol listesi",
+  "kategori": "isg",
+  "ilgili": [
+   "kalorifer-kazani-kontrolu",
+   "hidrofor-ve-genlesme-tanki-kontrolu",
+   "havalandirma-tesisati-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/31"
+ },
+ {
+  "no": 13,
+  "konu": "Ağır sanayide patlama ve büyük kaza riskine karşı temel kontroller (Aliağa sonrası)",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "periyodik-muayene",
+   "elektrik-ic-tesisat-periyodik-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/41"
+ },
+ {
+  "no": 14,
+  "konu": "Periyodik kontrol raporunda hafif kusur ve ağır kusur nedir? Giderilmezse ne olur?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "periyodik-muayene",
+   "elektrik-ic-tesisat-periyodik-kontrolu",
+   "forklift-periyodik-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/45",
+  "kaynak": "https://csgb.gov.tr/isggm/duyurular/24122025/",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 21,
+  "konu": "Monoray ve vinç yolu statik hesabı nedir? Hangi durumda istenir?",
+  "kategori": "saha",
+  "ilgili": [
+   "monoray-vinc-yolu-statik-analizi",
+   "vinc-statik-analizi",
+   "vinc-periyodik-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/49",
+  "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628"
+ },
+ {
+  "no": 17,
+  "konu": "İşin durdurulması: hangi eksiklikler işyerinin kapatılmasına yol açar?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "periyodik-muayene",
+   "patlamadan-korunma-dokumani",
+   "elektrik-panosu-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/59",
+  "kaynak": "6331 sayılı Kanun md. 25 (https://csgb.gov.tr/Media/fldk2co0/6331_isgkanunu_tr.pdf); İşyerlerinde İşin Durdurulmasına Dair Yönetmelik, Resmî Gazete 30.03.2013/28603; değişiklik Resmî Gazete 21.07.2026/33316",
+  "oncelik": "gündem",
+  "konu_yayinlanan": "İşin Durdurulması Nedir? Hangi Eksiklikler İşyerinin Kapatılmasına Yol Açar?"
+ },
+ {
+  "no": 25,
+  "konu": "Patlamadan korunma dokümanı ne zaman güncellenir? Revizyon gerektiren durumlar",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "anlik-gaz-olcumu",
+   "elektrik-ic-tesisat-periyodik-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/55",
+  "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm)",
+  "konu_yayinlanan": "Patlamadan Korunma Dokümanı Ne Zaman Güncellenir? Revizyon Gerektiren 7 Durum"
+ },
+ {
+  "no": 33,
+  "konu": "Kule vinç kurulumunda temel ve ankraj statik hesabı gerekir mi?",
+  "kategori": "saha",
+  "ilgili": [
+   "vinc-statik-analizi",
+   "statik-analiz",
+   "vinc-periyodik-kontrolu"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/72",
+  "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628; gündem: İstanbul'da şantiyede vinç devrilmesi haberi (NTV, 11 Kasım: https://www.ntv.com.tr/gundem/umraniyede-vinc-devrildi-yol-trafige-kapatildi-1750387)",
+  "oncelik": "gündem",
+  "konu_yayinlanan": "Kule Vinç Kurulumunda Temel ve Ankraj Statik Hesabı Gerekir mi?"
+ },
+ {
+  "no": 34,
+  "konu": "Çatı ve platform çalışmalarında yaşam hattı ve ankraj noktası için statik hesap gerekir mi?",
+  "kategori": "saha",
+  "ilgili": [
+   "platform-statik-analizi",
+   "statik-analiz",
+   "iskele-statik-analizi"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/75",
+  "kaynak": "Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği, Resmî Gazete 05.10.2013/28786; gündem: çatıdan düşme iş kazası haberi (NTV, 8 Kasım: https://www.ntv.com.tr/gundem/mersinde-fabrika-catisindan-dusen-2-isci-yasamini-yitirdi-1750002); standart atıfları TSE kaynağından doğrulanacak",
+  "oncelik": "gündem",
+  "slug": "cati-yasam-hatti-ve-ankraj-noktasi-statik-hesabi"
+ },
+ {
+  "no": 20,
+  "konu": "Periyodik kontrol yaptırmamanın idari para cezası ne kadar?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "periyodik-muayene",
+   "forklift-periyodik-kontrolu",
+   "topraklama-olcumu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "6331 sayılı Kanun md. 26 ve güncel yıl için yeniden değerleme oranıyla açıklanan tutarlar (resmî kaynaktan doğrulanacak)",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 24,
+  "konu": "Tabela ve pilon için statik hesap gerekir mi? Rüzgâr yükü ve ruhsat",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "tabela-pilon-statik-hesabi",
+   "statik-analiz",
+   "projelendirme"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/84",
+  "kaynak": "TS 498 ve TS EN 1991-1-4 (TSE) yük ve rüzgâr esasları; belediye tabela/reklam yönetmelikleri belediyeye göre değişir, genel ifade edilecek",
+  "konu_yayinlanan": "Tabela ve Pilon İçin Statik Hesap Gerekir mi? Rüzgâr Yükü ve Belediye İzni",
+  "slug": "tabela-ve-pilon-statik-hesabi-gerekir-mi"
+ },
+ {
+  "no": 16,
+  "konu": "Önemli bakım ve onarım nedir? Bakımdan sonra periyodik kontrol ne zaman tekrarlanır?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "periyodik-muayene",
+   "elektrik-ic-tesisat-periyodik-kontrolu",
+   "vinc-periyodik-kontrolu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "https://www.alomaliye.com/2025/12/23/is-ekipmanlarinin-kullaniminda-saglik-ve-guvenlik-sartlari-degisiklik-23-12-2025/",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 27,
+  "konu": "Periyodik kontrolde \"elektrik projesi yok\" eksikliği çıktı: ne yapmalı?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "elektrik-ic-tesisat-projesi",
+   "projelendirme",
+   "pano-tek-hat-semasi-projesi",
+   "elektrik-ic-tesisat-periyodik-kontrolu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Elektrik İç Tesisleri Yönetmeliği, Resmî Gazete 04.11.1984/18565; Elektrik Tesisleri Proje Yönetmeliği, Resmî Gazete 30.12.2014"
+ },
+ {
+  "no": 18,
+  "konu": "İşyeri tehlike sınıfınız değişti mi? Tehlike sınıfı değişince neler güncellenir?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "acil-durum-tahliye-plani-projesi",
+   "periyodik-muayene",
+   "is-hijyeni-olcumleri"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Resmî Gazete 1 Nisan 2026 (33211): İşyeri Tehlike Sınıfları Tebliğinde Değişiklik",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 4,
+  "konu": "Patlamadan korunma dokümanı hangi işyerlerine zorunlu? Sektör sektör liste",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "anlik-gaz-olcumu",
+   "ortam-voc-olcumu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 11,
+  "konu": "Yıldırım sezonu öncesi paratoner kontrolü",
+  "kategori": "isg",
+  "ilgili": [
+   "yildirimdan-korunma-tesisati-paratoner-olcumu",
+   "yildirimdan-korunma-tesisati-projesi",
+   "topraklama-olcumu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 23,
+  "konu": "Konser ve etkinlik sahnesi için statik rapor nasıl alınır? Truss ve tribün kontrolü",
+  "kategori": "saha",
+  "ilgili": [
+   "sahne-truss-tribun-statik-analizi",
+   "statik-analiz",
+   "iskele-statik-analizi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Etkinlik izinlerinde belediye ve valilik talepleri; standart atıfları TSE kaynağından doğrulanacak, doğrulanamazsa genel ifade edilecek"
+ },
+ {
+  "no": 5,
+  "konu": "Raf hasarı: yeşil, sarı, kırmızı sınıfı ne anlama gelir?",
+  "kategori": "saha",
+  "ilgili": [
+   "endustriyel-raf-kontrolu",
+   "raf-statik-analizi",
+   "forklift-periyodik-kontrolu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 22,
+  "konu": "Kaldırma aparatı (lifting beam, spreader) için statik hesap zorunlu mu?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "kaldirma-aparati-statik-hesabi",
+   "kaldirma-aparatlari-kontrolu",
+   "caraskal-ve-palanga-kontrolu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628"
+ },
+ {
+  "no": 12,
+  "konu": "Yaz öncesi termal konfor: sıcak çalışma ortamlarında ölçüm",
+  "kategori": "isg",
+  "ilgili": [
+   "termal-konfor-olcumu",
+   "havalandirma-tesisati-kontrolu",
+   "gunduz-aydinlatma-olcumu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 26,
+  "konu": "Tehlikeli bölge sınıflandırması nedir? Bölge 0, 1, 2 ve 20, 21, 22 ne anlama gelir?",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "havalandirma-tesisat-projesi",
+   "elektrik-ic-tesisat-periyodik-kontrolu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); TS EN IEC 60079-10-1 ve 60079-10-2 (TSE)"
+ },
+ {
+  "no": 6,
+  "konu": "Kaçak akım rölesi neden sürekli atar?",
+  "kategori": "saha",
+  "ilgili": [
+   "kacak-akim-olcumu",
+   "kacak-akim-rolesi-olcumu",
+   "yalitim-izolasyon-direnci-olcumu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 28,
+  "konu": "Yangın algılama ve ihbar sistemi projesi hangi binalarda zorunlu?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "yangin-algilama-ve-ihbar-sistemleri-projesi",
+   "yangin-algilama-ve-ihbar-sistemi-kontrolu",
+   "sulu-sondurme-yangin-tesisat-projesi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Binaların Yangından Korunması Hakkında Yönetmelik, Resmî Gazete 19.12.2007/26735"
+ },
+ {
+  "no": 15,
+  "konu": "EKİPNET nedir? Periyodik kontrol raporları sisteme nasıl kaydedilir?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "periyodik-muayene",
+   "vinc-periyodik-kontrolu",
+   "kaldirma-aparatlari-kontrolu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "https://csgb.gov.tr/isggm/duyurular/24122025/",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 19,
+  "konu": "Patlayıcı ortamda kullanılan ekipmanların (Ex) uygunluk kontrolü neden yapılır?",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "elektrik-ic-tesisat-periyodik-kontrolu",
+   "termal-kamera-ile-pano-sicaklik-olcumu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "EMO İzmir Şubesi, İş Ekipmanları Yönetmeliği 18.02.2022 değişikliği değerlendirmesi",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 8,
+  "konu": "Akü şarj odası güvenliği: hidrojen riski ve havalandırma",
+  "kategori": "saha",
+  "ilgili": [
+   "akumulator-olcumu",
+   "patlamadan-korunma-dokumani",
+   "forklift-periyodik-kontrolu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 7,
+  "konu": "Pano tek hat şeması nasıl okunur?",
+  "kategori": "isg",
+  "ilgili": [
+   "pano-tek-hat-semasi-projesi",
+   "elektrik-panosu-kontrolu",
+   "elektrik-ic-tesisat-projesi"
+  ],
+  "durum": "yayında",
+  "konu_yayinlanan": "Pano Tek Hat Şeması Nedir, Zorunlu mu, Nasıl Okunur? Merak Edilen 10 Soru",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/50"
+ },
+ {
+  "no": 10,
+  "konu": "Kapalı alana giriş öncesi gaz ölçümü adım adım",
+  "kategori": "isg",
+  "ilgili": [
+   "anlik-gaz-olcumu",
+   "ortam-gaz-olcumu",
+   "patlamadan-korunma-dokumani"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 9,
+  "konu": "Gerilim düşümü hesabı: sınırlar ve örnek",
+  "kategori": "isg",
+  "ilgili": [
+   "elektrik-ic-tesisat-projesi",
+   "pano-tek-hat-semasi-projesi",
+   "enerji-analizi-ve-harmonik-olcumu"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 29,
+  "konu": "Paratoner (yıldırım) risk analizi nedir? TS EN 62305-2 raporunda neler bulunur?",
+  "kategori": "isg",
+  "ilgili": [
+   "yildirimdan-korunma-tesisati-projesi",
+   "faraday-kafesi-hesaplama",
+   "projelendirme"
+  ],
+  "durum": "yayında",
+  "oncelik": "gündem",
+  "kaynak": "Bina Yangın Yönetmeliği, Resmî Gazete 27.11.2026/33443 (Cumhurbaşkanı Kararı 12041; yürürlük 01.01.2028). Yıldırımdan korunma maddesinin metni yazıdan önce Resmî Gazete'den teyit edilmeli: operasyon/mevzuat/2026-12.md",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/95"
+ },
+ {
+  "no": 30,
+  "konu": "Patlamadan korunma dokümanını kim hazırlar? Hazırlayan kişide aranan nitelikler",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "projelendirme"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 31,
+  "konu": "FM-200 gazlı söndürme sistemi projesi: hangi mekânlarda tercih edilir, projede neler bulunur?",
+  "kategori": "isg",
+  "ilgili": [
+   "otomatik-gazli-yangin-sondurme-fm-200-projesi",
+   "yangin-algilama-ve-ihbar-sistemleri-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 32,
+  "konu": "Faraday kafesi mi, paratoner mi? Yapıya göre yıldırımdan korunma yöntemi nasıl seçilir?",
+  "kategori": "isg",
+  "ilgili": [
+   "faraday-kafesi-hesaplama",
+   "yildirimdan-korunma-tesisati-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 35,
+  "konu": "Raf statik raporu almak için hangi bilgi ve belgeler hazırlanmalı? Keşif öncesi kontrol listesi",
+  "kategori": "isg",
+  "ilgili": [
+   "raf-statik-analizi",
+   "statik-analiz",
+   "bolge-hadimkoy-arnavutkoy"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 36,
+  "konu": "Depoya çelik asma kat (mezanin) eklenecek: statik hesap gerekir mi, taşıma kapasitesi nasıl belgelenir?",
+  "kategori": "isg",
+  "ilgili": [
+   "platform-statik-analizi",
+   "statik-analiz",
+   "raf-statik-analizi"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/81"
+ },
+ {
+  "no": 37,
+  "konu": "Boya kabini ve boyahane için patlamadan korunma: tehlikeli bölge, havalandırma ve Ex ekipman",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "havalandirma-tesisat-projesi",
+   "blog-patlamadan-korunma-dokumani-ne-zaman-guncellenir"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 38,
+  "konu": "Sprinkler (sulu söndürme) sistemi hangi binalarda gerekir? Proje hazırlanırken hangi bilgiler istenir",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "sulu-sondurme-yangin-tesisat-projesi",
+   "yangin-algilama-ve-ihbar-sistemleri-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 39,
+  "konu": "Paratoner koruma alanı nasıl hesaplanır? Yuvarlanan küre, koruma açısı ve ağ (göz) yöntemi",
+  "kategori": "saha",
+  "ilgili": [
+   "yildirimdan-korunma-tesisati-projesi",
+   "faraday-kafesi-hesaplama",
+   "projelendirme"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 40,
+  "konu": "Cephe iskelesinde tip proje yeterli mi? Hangi durumda iskeleye özel statik hesap gerekir?",
+  "kategori": "saha",
+  "ilgili": [
+   "iskele-kurulum-projesi",
+   "iskele-statik-analizi",
+   "statik-analiz"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "no": 41,
+  "konu": "Pano projesi nedir? Pano imalat projesi, tek hat şeması ve görünüş çizimi arasındaki fark",
+  "kategori": "saha",
+  "ilgili": [
+   "pano-tek-hat-semasi-projesi",
+   "elektrik-ic-tesisat-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Search Console: 'pano projesi' 7 günde 4 gösterim, ort. 45. sıra; pano-tek-hat-semasi-projesi 177 gösterim / 2 tıklama, 24. sıra. Yazılırken EMO ve TS EN 61439 esasları resmî kaynaktan doğrulanmalı."
+ },
+ {
+  "no": 42,
+  "konu": "Toz patlaması nedir? Un, şeker, ahşap ve metal tozu olan işyerlerinde patlamadan korunma dokümanı gerekir mi?",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "havalandirma-tesisat-projesi",
+   "projelendirme"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/94",
+  "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); toz bölgeleri için TS EN IEC 60079-10-2 (TSE). No 4 (sektör listesi) ve no 26 (bölge sınıfları) ile çakışmaması için yalnız yanıcı toz riskine odaklanılacak.",
+  "slug": "toz-patlamasi-nedir-patlamadan-korunma-dokumani-gerekir-mi",
+  "oncelik": "gündem"
+ },
+ {
+  "no": 43,
+  "konu": "Havalandırma projesi nedir? Hangi işyerlerinde ve binalarda gerekir, projede neler bulunur?",
+  "kategori": "isg",
+  "ilgili": [
+   "havalandirma-tesisat-projesi",
+   "projelendirme",
+   "patlamadan-korunma-dokumani"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: Search Console'da 'havalandırma projesi' sorgusu 94. sırada gösterim alıyor; blogda konu yok. Zorunluluk koşulları Binaların Yangından Korunması Hakkında Yönetmelik ve İSG mevzuatından (mevzuat.gov.tr) doğrulanmalı; MMO kayıtlı makina mühendisi imzası vurgulanmalı. Periyodik havalandırma kontrolü (havalandirma-tesisati-kontrolu) konusuna girilmeyecek."
+ }
 ]
