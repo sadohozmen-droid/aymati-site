@@ -538,5 +538,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: Search Console'da 'havalandırma projesi' sorgusu 94. sırada gösterim alıyor; blogda konu yok. Zorunluluk koşulları Binaların Yangından Korunması Hakkında Yönetmelik ve İSG mevzuatından (mevzuat.gov.tr) doğrulanmalı; MMO kayıtlı makina mühendisi imzası vurgulanmalı. Periyodik havalandırma kontrolü (havalandirma-tesisati-kontrolu) konusuna girilmeyecek."
+ },
+ {
+  "no": 44,
+  "konu": "Elektrik iç tesisat projesi çizdirmek için hangi bilgi ve belgeler hazırlanmalı? Fabrika ve işyeri için keşif öncesi liste",
+  "kategori": "isg",
+  "ilgili": [
+   "elektrik-ic-tesisat-projesi",
+   "pano-tek-hat-semasi-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: elektrik-ic-tesisat-projesi son 7 günde 40 gösterim alıp 36. sırada tıklamasız; projelendirme kümesindeki 8 aramada Aymati görünmüyor, 'elektrik proje çizimi için hangi belgeler gerekir' tipi rehber içerikler öne çıkıyor. Onay/başvuru süreci ve ilgili yönetmelik maddeleri resmî kaynaktan (mevzuat.gov.tr, EMO) doğrulanmadan yazılmamalı; EMO kayıtlı S.M.M. imzası vurgulanmalı."
  }
 ]
