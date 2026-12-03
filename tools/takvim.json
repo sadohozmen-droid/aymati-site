@@ -551,5 +551,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: elektrik-ic-tesisat-projesi son 7 günde 40 gösterim alıp 36. sırada tıklamasız; projelendirme kümesindeki 8 aramada Aymati görünmüyor, 'elektrik proje çizimi için hangi belgeler gerekir' tipi rehber içerikler öne çıkıyor. Onay/başvuru süreci ve ilgili yönetmelik maddeleri resmî kaynaktan (mevzuat.gov.tr, EMO) doğrulanmadan yazılmamalı; EMO kayıtlı S.M.M. imzası vurgulanmalı."
+ },
+ {
+  "no": 45,
+  "konu": "Çatısında güneş paneli (GES) olan binada yıldırımdan korunma: Faraday kafesi, ayırma mesafesi ve panellerin korunması",
+  "kategori": "isg",
+  "ilgili": [
+   "yildirimdan-korunma-tesisati-projesi",
+   "faraday-kafesi-hesaplama",
+   "blog-paratoner-yildirim-risk-analizi-nedir-ts-en-62305-2"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: Faraday kafesi/paratoner kümesindeki 8 aramada Aymati ilk sonuçlarda görünmüyor; yarışan sayfalar (yilkomer, escoelektrik) yöntem karşılaştırması ve standart anlatımıyla öne çıkıyor. Çatı GES'i olan fabrika ve depolar için ayrı bir niyet; takvimde ve sitede bu konu yok. Ayırma mesafesi ve kurallar TS EN 62305-3'ten, GES'e ilişkin yükümlülükler resmî kaynaktan (mevzuat.gov.tr, Bina Yangın Yönetmeliği) doğrulanmadan yazılmamalı; EMO kayıtlı S.M.M. imzası vurgulanmalı. Periyodik paratoner ölçümüne girilmeyecek."
  }
 ]
