@@ -564,5 +564,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: Faraday kafesi/paratoner kümesindeki 8 aramada Aymati ilk sonuçlarda görünmüyor; yarışan sayfalar (yilkomer, escoelektrik) yöntem karşılaştırması ve standart anlatımıyla öne çıkıyor. Çatı GES'i olan fabrika ve depolar için ayrı bir niyet; takvimde ve sitede bu konu yok. Ayırma mesafesi ve kurallar TS EN 62305-3'ten, GES'e ilişkin yükümlülükler resmî kaynaktan (mevzuat.gov.tr, Bina Yangın Yönetmeliği) doğrulanmadan yazılmamalı; EMO kayıtlı S.M.M. imzası vurgulanmalı. Periyodik paratoner ölçümüne girilmeyecek."
+ },
+ {
+  "no": 46,
+  "konu": "Depo raflarında deprem güvenliği: raflar zemine nasıl ankrajlanır, raf statik hesabında deprem yükü nasıl dikkate alınır?",
+  "kategori": "isg",
+  "ilgili": [
+   "raf-statik-analizi",
+   "blog-raf-etiketi-olmayan-depolar",
+   "blog-asma-kat-statik-hesabi-gerekir-mi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: raf-statik-analizi 7 günde 54 gösterimle statik kümesinin en çok gösterim alan sayfası (20,9. sıra); 'raf statik analiz raporu İstanbul' aramasında rakipler (isgmuhendislik, statikproje.gen.tr, pheifen, celikyucel) hizmet sayfasıyla çıkıyor, raf deprem/ankraj niyetine ayrı yazı yok. Takvimdeki 5 (raf hasar sınıfları) ve 35 (keşif kontrol listesi) konularından farklı niyet. TBDY 2018 ve TS EN 16681 gibi standart atıfları resmî kaynaktan doğrulanmadan yazılmamalı; MMO kayıtlı makina mühendisi imzası vurgulanmalı. Raf periyodik kontrolüne girilmeyecek (teknikisg.com alanı)."
  }
 ]
