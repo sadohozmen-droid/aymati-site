@@ -577,5 +577,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: raf-statik-analizi 7 günde 54 gösterimle statik kümesinin en çok gösterim alan sayfası (20,9. sıra); 'raf statik analiz raporu İstanbul' aramasında rakipler (isgmuhendislik, statikproje.gen.tr, pheifen, celikyucel) hizmet sayfasıyla çıkıyor, raf deprem/ankraj niyetine ayrı yazı yok. Takvimdeki 5 (raf hasar sınıfları) ve 35 (keşif kontrol listesi) konularından farklı niyet. TBDY 2018 ve TS EN 16681 gibi standart atıfları resmî kaynaktan doğrulanmadan yazılmamalı; MMO kayıtlı makina mühendisi imzası vurgulanmalı. Raf periyodik kontrolüne girilmeyecek (teknikisg.com alanı)."
+ },
+ {
+  "no": 47,
+  "konu": "Akaryakıt ve LPG istasyonlarında patlamadan korunma dokümanı: pompa adası, tank dolum ağzı ve havalandırma borusu çevresinde tehlikeli bölgeler",
+  "kategori": "isg",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "blog-patlamadan-korunma-dokumani-ne-zaman-guncellenir",
+   "blog-toz-patlamasi-nedir-patlamadan-korunma-dokumani-gerekir-mi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 6 Aralık PKD/ATEX kümesindeki 8 aramada Aymati görünmüyor; 'akaryakıt istasyonu patlamadan korunma dokümanı' aramasında öne çıkanlar ÇSGB uzmanlık tezi (pdf), ekipman satıcıları ve genel OSGB sayfaları, sektöre özel rehber yazı az. Takvimdeki 4 (sektör listesi), 26 (bölge sınıfları) ve 37 (boyahane) konularından farklı niyet. Bölge mesafeleri TS EN IEC 60079-10-1 ve ilgili yönetmelikten (resmigazete.gov.tr, mevzuat.gov.tr) doğrulanmadan yazılmamalı; rakam verilmeyecekse genel anlatılmalı. Ex ekipman periyodik muayenesine girilmeyecek (teknikisg.com alanı)."
  }
 ]
