@@ -273,7 +273,7 @@
    "kaldirma-aparatlari-kontrolu",
    "vinc-statik-analizi"
   ],
-  "durum": "taslak",
+  "durum": "yayında",
   "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/104",
   "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628; Makine Emniyeti Yönetmeliği (2023/1230/AB), Resmî Gazete 16.10.2026/33402 (ikincil kaynaktan doğrulandı)",
   "slug": "kaldirma-aparati-statik-hesabi-zorunlu-mu",
