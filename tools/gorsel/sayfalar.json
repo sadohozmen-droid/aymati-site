@@ -802,5 +802,12 @@
   "alt": "Periyodik Kontrolde \"Elektrik Projesi Yok\" Eksikliği Çıktı: Ne Yapmalı?: konu çizimi",
   "motif": "pano",
   "args": []
+ },
+ "blog-kaldirma-aparati-statik-hesabi-zorunlu-mu": {
+  "title": "Kaldırma Aparatı (Travers, Lifting Beam, Spreader) İçin Statik Hesap Zorunlu mu?",
+  "eyebrow": "Blog · Mevzuat ve Bakanlık",
+  "alt": "Kaldırma Aparatı (Travers, Lifting Beam, Spreader) İçin Statik Hesap Zorunlu mu?: konu çizimi",
+  "motif": "travers",
+  "args": []
  }
 }
