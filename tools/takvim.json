@@ -134,6 +134,20 @@
   "slug": "cati-yasam-hatti-ve-ankraj-noktasi-statik-hesabi"
  },
  {
+  "no": 49,
+  "konu": "Yeni Makine Emniyeti Yönetmeliği (2023/1230/AB) ne getiriyor? Atölyede imal edilen kaldırma aparatı, platform ve makineler için ne değişir?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "kaldirma-aparati-statik-hesabi",
+   "statik-analiz",
+   "projelendirme"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Makine Emniyeti Yönetmeliği (2023/1230/AB), Resmî Gazete 16.10.2026/33402 (https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-12.htm); hükümlerin çoğu 20.01.2027'de yürürlüğe girer, 2009 tarihli Makina Emniyeti Yönetmeliği (2006/42/AT) aynı tarihte kalkar. Kapsam md. 2/1-c (kaldırma aksesuarları), tanım md. 4/1-m. Bilgiler ikincil kaynaktan (alomaliye.com, lexpera) doğrulandı; ekler (temel sağlık ve güvenlik gereklilikleri, uygunluk değerlendirmesi) Resmî Gazete metninden teyit edilmeden yazılmamalı. CE danışmanlığı vaadi verilmeyecek; tasarım hesabı ve statik rapor tarafı anlatılacak.",
+  "oncelik": "gündem"
+ },
+ {
   "no": 20,
   "konu": "Periyodik kontrol yaptırmamanın idari para cezası ne kadar?",
   "kategori": "mevzuat",
@@ -257,11 +271,13 @@
   "ilgili": [
    "kaldirma-aparati-statik-hesabi",
    "kaldirma-aparatlari-kontrolu",
-   "caraskal-ve-palanga-kontrolu"
+   "vinc-statik-analizi"
   ],
-  "durum": "bekliyor",
-  "pr": "",
-  "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628"
+  "durum": "taslak",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/104",
+  "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Resmî Gazete 25.04.2013/28628; Makine Emniyeti Yönetmeliği (2023/1230/AB), Resmî Gazete 16.10.2026/33402 (ikincil kaynaktan doğrulandı)",
+  "slug": "kaldirma-aparati-statik-hesabi-zorunlu-mu",
+  "konu_yayinlanan": "Kaldırma Aparatı (Travers, Lifting Beam, Spreader) İçin Statik Hesap Zorunlu mu?"
  },
  {
   "no": 12,
