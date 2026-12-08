@@ -142,10 +142,11 @@
    "statik-analiz",
    "projelendirme"
   ],
-  "durum": "bekliyor",
-  "pr": "",
+  "durum": "taslak",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/117",
   "kaynak": "Makine Emniyeti Yönetmeliği (2023/1230/AB), Resmî Gazete 16.10.2026/33402 (https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-12.htm); hükümlerin çoğu 20.01.2027'de yürürlüğe girer, 2009 tarihli Makina Emniyeti Yönetmeliği (2006/42/AT) aynı tarihte kalkar. Kapsam md. 2/1-c (kaldırma aksesuarları), tanım md. 4/1-m. Bilgiler ikincil kaynaktan (alomaliye.com, lexpera) doğrulandı; ekler (temel sağlık ve güvenlik gereklilikleri, uygunluk değerlendirmesi) Resmî Gazete metninden teyit edilmeden yazılmamalı. CE danışmanlığı vaadi verilmeyecek; tasarım hesabı ve statik rapor tarafı anlatılacak.",
-  "oncelik": "gündem"
+  "oncelik": "gündem",
+  "slug": "yeni-makine-emniyeti-yonetmeligi-ne-getiriyor"
  },
  {
   "no": 20,
