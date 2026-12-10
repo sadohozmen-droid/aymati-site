@@ -620,5 +620,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 7 Aralık Search Console (7 gün) 'kuvvet projeleri' 3 gösterim (39. sıra), 'kuvvet projesi' 1 (45), 'elektrik linye nedir' 2 (79) elektrik-ic-tesisat-projesi sayfasına düşüyor; sayfa hizmet listesi olduğu için soruyu cevaplamıyor. 'kuvvet projesi nedir' aramasında öne çıkanlar MEB modülleri (pdf), eski bloglar ve proje firması sayfaları. Takvimdeki 9 (gerilim düşümü) ve 44 (belge listesi) konularından farklı niyet. Yönetmelik ayrıntıları Elektrik İç Tesisleri Yönetmeliği'nden (mevzuat.gov.tr) doğrulanmalı."
+ },
+ {
+  "no": 49,
+  "konu": "Mevcut çatı makasına veya çelik kirişe yük asılacak (tesisat borusu, sprinkler hattı, klima kanalı, el vinci): statik kontrol gerekir mi?",
+  "kategori": "statik",
+  "ilgili": [
+   "statik-analiz",
+   "monoray-vinc-yolu-statik-analizi",
+   "blog-monoray-ve-vinc-yolu-statik-hesabi-nedir"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 10 Aralık sıra takibinde 'monoray vinç yolu statik hesap' aramasında rakip bir firmanın 'çatı vinç ve sprinkler hattı asma yükü statik raporu' hizmet sayfası çıktı; takvimde mevcut yapıya sonradan eklenen askı yükleri konusu yok. Monoray yazısından farkı: vinç yolu değil, mevcut taşıyıcıya eklenen sabit askı yükleri. Yük ve tasarım esasları TSE (TS 498, TS EN 1991-1-1, TS EN 1993-1-1) kaynağından doğrulanmalı; mevzuat zorunluluğu genel ifade edilecek."
  }
 ]
