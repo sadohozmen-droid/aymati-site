@@ -228,8 +228,9 @@
    "anlik-gaz-olcumu",
    "ortam-voc-olcumu"
   ],
-  "durum": "taslak",
-  "slug": "patlamadan-korunma-dokumani-hangi-isyerlerine-zorunlu"
+  "durum": "yayında",
+  "slug": "patlamadan-korunma-dokumani-hangi-isyerlerine-zorunlu",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/121"
  },
  {
   "no": 11,
