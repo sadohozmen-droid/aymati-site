@@ -823,5 +823,12 @@
   "alt": "Patlamadan Korunma Dokümanı Hangi İşyerlerine Zorunlu? Sektör Sektör Liste: konu çizimi",
   "motif": "atex",
   "args": []
+ },
+ "blog-konser-ve-etkinlik-sahnesi-statik-rapor-nasil-alinir": {
+  "title": "Konser ve Etkinlik Sahnesi İçin Statik Rapor Nasıl Alınır? Truss ve Tribün Kontrolü",
+  "eyebrow": "Blog · Sahadan uygunsuzluklar",
+  "alt": "Konser ve Etkinlik Sahnesi İçin Statik Rapor Nasıl Alınır? Truss ve Tribün Kontrolü: konu çizimi",
+  "motif": "sahne",
+  "args": []
  }
 }

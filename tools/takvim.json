@@ -149,6 +149,20 @@
   "slug": "yeni-makine-emniyeti-yonetmeligi-ne-getiriyor"
  },
  {
+  "no": 50,
+  "konu": "Apartman ve site otoparkına elektrikli araç şarj istasyonu kurulacak: hangi izin ve elektrik projesi gerekir?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "elektrik-ic-tesisat-projesi",
+   "pano-tek-hat-semasi-projesi",
+   "projelendirme"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı.",
+  "oncelik": "gündem"
+ },
+ {
   "no": 20,
   "konu": "Periyodik kontrol yaptırmamanın idari para cezası ne kadar?",
   "kategori": "mevzuat",
@@ -252,7 +266,7 @@
    "statik-analiz",
    "iskele-statik-analizi"
   ],
-  "durum": "bekliyor",
+  "durum": "taslak",
   "pr": "",
   "kaynak": "Etkinlik izinlerinde belediye ve valilik talepleri; standart atıfları TSE kaynağından doğrulanacak, doğrulanamazsa genel ifade edilecek"
  },
