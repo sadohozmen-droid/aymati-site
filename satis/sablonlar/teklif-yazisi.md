@@ -28,7 +28,7 @@ Teklif no: [NO] · Tarih: [TARİH] · Geçerlilik: [GÜN — site sahibi] gün
 - [ör. Varsa üretici kataloğu, mevcut proje veya önceki raporlar]
 
 ### 4. Süre
-Keşiften sonra [GÜN — site sahibi] iş günü içinde teslim.
+Keşif yapılıp sizden beklenen belgeler tamamlandıktan sonra [GÜN — site sahibi] iş günü içinde teslim (bkz. 7. Kabuller).
 
 ### 5. Bedel ve ödeme
 - Hizmet bedeli: [TUTAR — site sahibi] + KDV
