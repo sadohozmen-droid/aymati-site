@@ -316,8 +316,8 @@
    "havalandirma-tesisat-projesi",
    "elektrik-ic-tesisat-periyodik-kontrolu"
   ],
-  "durum": "taslak",
-  "pr": "",
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/135",
   "kaynak": "ÇSGB, Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunmalarına İlişkin Uygulama Rehberi (https://www.csgb.gov.tr/Media/jtdbfc44/): bölge tanımları (s.35-37) ve ekipman kategorisi tablosu (s.39-40). Dayanak yönetmelik: Resmî Gazete 30.04.2013/28633.",
   "slug": "tehlikeli-bolge-siniflandirmasi-nedir-bolge-0-1-2-20-21-22"
  },
