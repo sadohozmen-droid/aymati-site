@@ -663,5 +663,19 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 15 Aralık sıra takibinde 'iskele statik analiz raporu fiyat teklif firma' aramasında rakip celikyucel.com 'Asma İskele ve Hareketli Platform Statik Raporu' hizmet sayfasıyla çıktı; sitede ve takvimde asma iskele konusu yok. Takvimdeki cephe iskelesi (tip proje) ve yaşam hattı konularından farklı niyet: burada yük çatıdan askı kolu ve karşı ağırlıkla taşınıyor. Mevzuat ve standart atıfları resmî kaynaktan (mevzuat.gov.tr, TSE) doğrulanmadan yazılmamalı. Periyodik kontrole girilmeyecek (teknikisg.com alanı)."
+ },
+ {
+  "no": 52,
+  "konu": "Telehandler (teleskopik yükleyici) risk analizi raporu nedir, kim hazırlar, neleri kapsar?",
+  "kategori": "isg",
+  "ilgili": [
+   "vinc-statik-analizi",
+   "kaldirma-aparati-statik-hesabi",
+   "platform-statik-analizi"
+  ],
+  "durum": "yayında",
+  "pr": "",
+  "oncelik": "site sahibi talebi",
+  "kaynak": "Site sahibi talebi (15 Aralık). Dayanak: 6331 sayılı İSG Kanunu; İSG Risk Değerlendirmesi Yönetmeliği (RG 29.12.2012, 28512); İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği (RG 25.04.2013, 28628). Madde numarası ve standart numarası yazılmadı; resmî sitelere bu oturumda erişilemedi."
  }
 ]
