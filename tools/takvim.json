@@ -649,5 +649,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 10 Aralık sıra takibinde 'monoray vinç yolu statik hesap' aramasında rakip bir firmanın 'çatı vinç ve sprinkler hattı asma yükü statik raporu' hizmet sayfası çıktı; takvimde mevcut yapıya sonradan eklenen askı yükleri konusu yok. Monoray yazısından farkı: vinç yolu değil, mevcut taşıyıcıya eklenen sabit askı yükleri. Yük ve tasarım esasları TSE (TS 498, TS EN 1991-1-1, TS EN 1993-1-1) kaynağından doğrulanmalı; mevzuat zorunluluğu genel ifade edilecek."
+ },
+ {
+  "no": 51,
+  "konu": "Cephe temizliği ve bakımı için asma iskele kurulacak: askı kolu, karşı ağırlık ve çatı döşemesi için statik hesap gerekir mi?",
+  "kategori": "statik",
+  "ilgili": [
+   "iskele-statik-analizi",
+   "statik-analiz",
+   "blog-cati-yasam-hatti-ve-ankraj-noktasi-statik-hesabi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 15 Aralık sıra takibinde 'iskele statik analiz raporu fiyat teklif firma' aramasında rakip celikyucel.com 'Asma İskele ve Hareketli Platform Statik Raporu' hizmet sayfasıyla çıktı; sitede ve takvimde asma iskele konusu yok. Takvimdeki cephe iskelesi (tip proje) ve yaşam hattı konularından farklı niyet: burada yük çatıdan askı kolu ve karşı ağırlıkla taşınıyor. Mevzuat ve standart atıfları resmî kaynaktan (mevzuat.gov.tr, TSE) doğrulanmadan yazılmamalı. Periyodik kontrole girilmeyecek (teknikisg.com alanı)."
  }
 ]
