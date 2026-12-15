@@ -159,7 +159,7 @@
   ],
   "durum": "bekliyor",
   "pr": "",
-  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı.",
+  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı. 15 Aralık notu: yazı ertelendi; resmigazete.gov.tr, mevzuat.gov.tr ve csb.gov.tr otomatik erişime kapalıydı, izin ve ruhsat hükümleri resmî metinden doğrulanamadı. İkincil kaynaklar toplu yapı (site) ile müstakil yapı ayrımında ve kat malikleri çoğunluğunda birbirini tutmuyor; resmî metin okunmadan yazılmamalı.",
   "oncelik": "gündem"
  },
  {
@@ -316,9 +316,10 @@
    "havalandirma-tesisat-projesi",
    "elektrik-ic-tesisat-periyodik-kontrolu"
   ],
-  "durum": "bekliyor",
-  "pr": "",
-  "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633 (https://www.resmigazete.gov.tr/eskiler/2013/04/20130430-6.htm); TS EN IEC 60079-10-1 ve 60079-10-2 (TSE)"
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/135",
+  "kaynak": "ÇSGB, Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunmalarına İlişkin Uygulama Rehberi (https://www.csgb.gov.tr/Media/jtdbfc44/): bölge tanımları (s.35-37) ve ekipman kategorisi tablosu (s.39-40). Dayanak yönetmelik: Resmî Gazete 30.04.2013/28633.",
+  "slug": "tehlikeli-bolge-siniflandirmasi-nedir-bolge-0-1-2-20-21-22"
  },
  {
   "no": 6,
