@@ -677,5 +677,18 @@
   "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/136",
   "oncelik": "site sahibi talebi",
   "kaynak": "Site sahibi talebi (15 Aralık). Dayanak: 6331 sayılı İSG Kanunu; İSG Risk Değerlendirmesi Yönetmeliği (RG 29.12.2012, 28512); İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği (RG 25.04.2013, 28628). Madde numarası ve standart numarası yazılmadı; resmî sitelere bu oturumda erişilemedi."
+ },
+ {
+  "no": 53,
+  "konu": "Doğal gazlı kazan dairesi için patlamadan korunma dokümanı gerekir mi? Havalandırma, gaz kaçağı ve tehlikeli bölge değerlendirmesi",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "havalandirma-tesisat-projesi",
+   "blog-patlamadan-korunma-dokumani-hangi-isyerlerine-zorunlu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 16 Aralık sıra takibinde 'doğalgaz kazan dairesi patlamadan korunma dokümanı gerekir mi' aramasında başlıklara göre yalnızca genel PKD hizmet sayfaları çıktı, soruya özel yazı görülmedi; sitede PKD sayfa ve yazılarında kazan dairesi geçmiyor. Takvimdeki 4 (sektör listesi), 37 (boyahane) ve 47 (akaryakıt/LPG) konularından farklı niyet. Dayanak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633; kapsam istisnaları (gaz yakan cihazlar) resmî metinden okunmadan yazılmamalı. Kazan periyodik kontrolüne girilmeyecek (teknikisg.com alanı)."
  }
 ]
