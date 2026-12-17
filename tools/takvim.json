@@ -690,5 +690,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 16 Aralık sıra takibinde 'doğalgaz kazan dairesi patlamadan korunma dokümanı gerekir mi' aramasında başlıklara göre yalnızca genel PKD hizmet sayfaları çıktı, soruya özel yazı görülmedi; sitede PKD sayfa ve yazılarında kazan dairesi geçmiyor. Takvimdeki 4 (sektör listesi), 37 (boyahane) ve 47 (akaryakıt/LPG) konularından farklı niyet. Dayanak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633; kapsam istisnaları (gaz yakan cihazlar) resmî metinden okunmadan yazılmamalı. Kazan periyodik kontrolüne girilmeyecek (teknikisg.com alanı)."
+ },
+ {
+  "no": 54,
+  "konu": "Fabrikada makine yerleşimi değişti veya yeni hat eklendi: elektrik projesi güncellenmeli mi? Mevcut durum (as-built) projesi nasıl hazırlanır?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "elektrik-ic-tesisat-projesi",
+   "pano-tek-hat-semasi-projesi",
+   "blog-periyodik-kontrolde-elektrik-projesi-yok-eksikligi-ne-yapmali"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 17 Aralık sıra takibinde 'fabrika makine yerleşimi değişti elektrik tesisat projesi revizyon' aramasında başlıklara göre çoğunlukla genel hizmet ve as-built tanım sayfaları çıktı. Takvimdeki 27 (proje hiç yok), 44 (proje için gereken belgeler) ve 48 (kuvvet projesi tanımı) konularından farklı niyet: proje var ama güncel değil. Güncelleme yükümlülüğü resmî metinden (Elektrik İç Tesisleri Yönetmeliği ve ilgili mevzuat) doğrulanmadan yazılmamalı; periyodik kontrole girilmeyecek (teknikisg.com alanı)."
  }
 ]
