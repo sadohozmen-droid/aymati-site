@@ -844,5 +844,12 @@
   "alt": "Telehandler Risk Analizi Raporu Nedir, Kim Hazırlar, Neleri Kapsar?: konu çizimi",
   "motif": "forklift",
   "args": []
+ },
+ "blog-cephe-iskelesi-tip-proje-yeterli-mi": {
+  "title": "Cephe İskelesinde Tip Proje Yeterli mi? Ne Zaman Özel Statik Hesap Gerekir?",
+  "eyebrow": "Blog · Sahadan uygunsuzluklar",
+  "alt": "Cephe İskelesinde Tip Proje Yeterli mi? Ne Zaman Özel Statik Hesap Gerekir?: konu çizimi",
+  "motif": "iskele",
+  "args": []
  }
 }
