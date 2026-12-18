@@ -720,5 +720,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 18 Aralık sıra takibinde 'paratoner zorunlu mu hangi binalarda' aramasında paratoner.net üç ayrı sayfayla çıktı; aymati.com.tr yok. Proje sayfasında yalnızca kısa bir soru-cevap var ('Her binaya paratoner gerekir mi?'). Takvimdeki 29 (risk analizi raporu), 32 (Faraday mı paratoner mi) ve 39 (koruma alanı hesabı) konularından farklı niyet: zorunluluk. Zorunluluk yalnızca resmî metinden (Resmî Gazete, mevzuat.gov.tr) doğrulanarak yazılmalı; internette dolaşan 'Yıldırımdan Korunma Yönetmeliği' metninin yürürlükte olup olmadığı doğrulanamadı, kaynak gösterilmeden önce kontrol edilmeli. Periyodik kontrole girilmeyecek (teknikisg.com alanı)."
+ },
+ {
+  "no": 56,
+  "konu": "Tahliye planı nereye asılır, kaç adet gerekir?",
+  "kategori": "saha",
+  "ilgili": [
+   "acil-durum-tahliye-plani-projesi",
+   "acil-aydinlatma-kontrolu",
+   "blog-acil-durum-tahliye-plani-hangi-standarda-gore-hazirlanir"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/142",
+  "kaynak": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik (RG 18.06.2013/28681) md. 12-14; ÇSGB Acil Durum Planı Hazırlama Rehberi; ISO 23601:2020 (en küçük boyut A3, oda içi A4). Site sahibinin 18 Aralık talebi: tahliye planı çalışması."
  }
 ]
