@@ -707,5 +707,18 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 17 Aralık sıra takibinde 'fabrika makine yerleşimi değişti elektrik tesisat projesi revizyon' aramasında başlıklara göre çoğunlukla genel hizmet ve as-built tanım sayfaları çıktı. Takvimdeki 27 (proje hiç yok), 44 (proje için gereken belgeler) ve 48 (kuvvet projesi tanımı) konularından farklı niyet: proje var ama güncel değil. Güncelleme yükümlülüğü resmî metinden (Elektrik İç Tesisleri Yönetmeliği ve ilgili mevzuat) doğrulanmadan yazılmamalı; periyodik kontrole girilmeyecek (teknikisg.com alanı)."
+ },
+ {
+  "no": 55,
+  "konu": "Paratoner hangi binalarda zorunlu? Yıldırımdan korunma gerekip gerekmediğine nasıl karar verilir?",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "yildirimdan-korunma-tesisati-projesi",
+   "faraday-kafesi-hesaplama",
+   "blog-paratoner-yildirim-risk-analizi-nedir-ts-en-62305-2"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 18 Aralık sıra takibinde 'paratoner zorunlu mu hangi binalarda' aramasında paratoner.net üç ayrı sayfayla çıktı; aymati.com.tr yok. Proje sayfasında yalnızca kısa bir soru-cevap var ('Her binaya paratoner gerekir mi?'). Takvimdeki 29 (risk analizi raporu), 32 (Faraday mı paratoner mi) ve 39 (koruma alanı hesabı) konularından farklı niyet: zorunluluk. Zorunluluk yalnızca resmî metinden (Resmî Gazete, mevzuat.gov.tr) doğrulanarak yazılmalı; internette dolaşan 'Yıldırımdan Korunma Yönetmeliği' metninin yürürlükte olup olmadığı doğrulanamadı, kaynak gösterilmeden önce kontrol edilmeli. Periyodik kontrole girilmeyecek (teknikisg.com alanı)."
  }
 ]
