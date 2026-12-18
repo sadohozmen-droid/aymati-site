@@ -851,5 +851,12 @@
   "alt": "Cephe İskelesinde Tip Proje Yeterli mi? Ne Zaman Özel Statik Hesap Gerekir?: konu çizimi",
   "motif": "iskele",
   "args": []
+ },
+ "blog-tahliye-plani-nereye-asilir-kac-adet-gerekir": {
+  "title": "Tahliye Planı Nereye Asılır, Kaç Adet Gerekir?",
+  "eyebrow": "Blog · Sahadan uygunsuzluklar",
+  "alt": "Tahliye Planı Nereye Asılır, Kaç Adet Gerekir?: konu çizimi",
+  "motif": "tahliye",
+  "args": []
  }
 }
