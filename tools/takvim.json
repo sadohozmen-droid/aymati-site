@@ -730,8 +730,8 @@
    "acil-aydinlatma-kontrolu",
    "blog-acil-durum-tahliye-plani-hangi-standarda-gore-hazirlanir"
   ],
-  "durum": "taslak",
-  "pr": "",
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/142",
   "kaynak": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik (RG 18.06.2013/28681) md. 12-14; ÇSGB Acil Durum Planı Hazırlama Rehberi; ISO 23601:2020 (en küçük boyut A3, oda içi A4). Site sahibinin 18 Aralık talebi: tahliye planı çalışması."
  }
 ]
