@@ -8,7 +8,7 @@ JSON alanları:
   cat       : "mevzuat" | "isg" | "saha"
   date      : "YYYY-MM-DD" (sayfada görünmez, yalnızca Google verisinde)
   title     : sayfadaki başlık (H1)
-  seo       : <title> etiketi (60-65 karakter civarı)
+  seo       : <title> etiketi, " | Aymati Proje" dahil en fazla 60 karakter
   desc      : meta açıklama (150-160 karakter)
   summary   : kart ve giriş metni (1 cümle)
   related   : ilgili hizmet sayfalarının dosya adları, .html olmadan (2-4 adet)
@@ -17,7 +17,7 @@ JSON alanları:
 
 Yapılanlar: site/blog-<slug>.html oluşturulur; blog.html listesinin başına kart,
 index.html "Son yazılar" bölümüne kart (en yeni 3) eklenir; tüm yazılardaki
-"Diğer yazılar" listesi ve sitemap.xml güncellenir.
+"Diğer yazılar" listesi, sitemap.xml ve llms.txt (Blog bölümü) güncellenir.
 """
 import json, re, sys, glob, os, html
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gorsel'))
@@ -122,6 +122,13 @@ def main(path):
     if url not in sm:
         sm = sm.replace('</urlset>', f'  <url><loc>{url}</loc><lastmod>{x["date"]}</lastmod></url>\n</urlset>')
         wr('sitemap.xml', sm)
+    import site_bakim
+    site_bakim.SITE = ROOT
+    site_bakim.llms()
+    if len(x['seo']) > 60:
+        print(f'UYARI: <title> {len(x["seo"])} karakter; 60 karakteri aşmamalı.')
+    if not 120 <= len(x['desc']) <= 160:
+        print(f'UYARI: açıklama {len(x["desc"])} karakter; 120-160 arası olmalı.')
     print('Oluşturuldu:', fn)
 
 if __name__ == '__main__':
