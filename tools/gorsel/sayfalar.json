@@ -858,5 +858,12 @@
   "alt": "Tahliye Planı Nereye Asılır, Kaç Adet Gerekir?: konu çizimi",
   "motif": "tahliye",
   "args": []
+ },
+ "blog-paratoner-hangi-binalarda-zorunlu": {
+  "title": "Paratoner Hangi Binalarda Zorunlu? Yıldırımdan Korunma Gerekip Gerekmediğine Nasıl Karar Verilir?",
+  "eyebrow": "Blog · Mevzuat ve Bakanlık",
+  "alt": "Paratoner Hangi Binalarda Zorunlu? Yıldırımdan Korunma Gerekip Gerekmediğine Nasıl Karar Verilir?: konu çizimi",
+  "motif": "paratoner",
+  "args": []
  }
 }
