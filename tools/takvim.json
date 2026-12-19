@@ -733,5 +733,18 @@
   "durum": "yayında",
   "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/142",
   "kaynak": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik (RG 18.06.2013/28681) md. 12-14; ÇSGB Acil Durum Planı Hazırlama Rehberi; ISO 23601:2020 (en küçük boyut A3, oda içi A4). Site sahibinin 18 Aralık talebi: tahliye planı çalışması."
+ },
+ {
+  "no": 57,
+  "konu": "Fuar standı teknik onay süreci: statik raporun yanında elektrik projesi ve hangi belgeler istenir?",
+  "kategori": "saha",
+  "ilgili": [
+   "fuar-standi-statik-analizi",
+   "elektrik-ic-tesisat-projesi",
+   "blog-fuar-standi-statik-rapor-ne-zaman-zorunlu"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 19 Aralık sıra takibinde 'Beylikdüzü fuar standı statik hesap raporu' aramasında fuaryapim.com.tr'nin 'Stand Onay Süreci: Statik, Elektrik, Rigging' yazısı çıktı; aymati.com.tr yok. Mevcut fuar yazısı yalnız statik raporun ne zaman istendiğini anlatıyor, elektrik tarafına değinmiyor. Farklı niyet: onay dosyasının bütünü. İstenen belgeler fuar merkezlerinin yayımladığı teknik şartnamelerden doğrulanmalı; genel zorunluluk gibi yazılmamalı."
  }
 ]
