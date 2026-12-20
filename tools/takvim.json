@@ -717,7 +717,7 @@
    "faraday-kafesi-hesaplama",
    "blog-paratoner-yildirim-risk-analizi-nedir-ts-en-62305-2"
   ],
-  "durum": "taslak",
+  "durum": "yayında",
   "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/144",
   "kaynak": "Gerekçe: 18 Aralık sıra takibinde 'paratoner zorunlu mu hangi binalarda' aramasında paratoner.net üç ayrı sayfayla çıktı; aymati.com.tr yok. Proje sayfasında yalnızca kısa bir soru-cevap var ('Her binaya paratoner gerekir mi?'). Takvimdeki 29 (risk analizi raporu), 32 (Faraday mı paratoner mi) ve 39 (koruma alanı hesabı) konularından farklı niyet: zorunluluk. Zorunluluk yalnızca resmî metinden (Resmî Gazete, mevzuat.gov.tr) doğrulanarak yazılmalı; internette dolaşan 'Yıldırımdan Korunma Yönetmeliği' metninin yürürlükte olup olmadığı doğrulanamadı, kaynak gösterilmeden önce kontrol edilmeli. Periyodik kontrole girilmeyecek (teknikisg.com alanı)."
  },
@@ -746,5 +746,17 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 19 Aralık sıra takibinde 'Beylikdüzü fuar standı statik hesap raporu' aramasında fuaryapim.com.tr'nin 'Stand Onay Süreci: Statik, Elektrik, Rigging' yazısı çıktı; aymati.com.tr yok. Mevcut fuar yazısı yalnız statik raporun ne zaman istendiğini anlatıyor, elektrik tarafına değinmiyor. Farklı niyet: onay dosyasının bütünü. İstenen belgeler fuar merkezlerinin yayımladığı teknik şartnamelerden doğrulanmalı; genel zorunluluk gibi yazılmamalı."
+ },
+ {
+  "no": 58,
+  "konu": "Kule vinç kurulumu için hangi izin ve belgeler hazırlanır? Temel ve ankraj raporu başvuru dosyasının neresinde?",
+  "kategori": "saha",
+  "ilgili": [
+   "vinc-statik-analizi",
+   "blog-kule-vinc-temel-ve-ankraj-statik-hesabi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 20 Aralık sıra takibinde 'vinç temeli statik hesap raporu' aramasında ilk sırada dahan.com.tr'nin kule vinç belediye izinleri ve başvuru süreci yazısı çıktı; aymati.com.tr yok. Mevcut kule vinç yazısı temel ve ankraj hesabının ne zaman gerektiğini anlatıyor, izin ve başvuru dosyasını anlatmıyor. İstenen belgeler belediyeye göre değişebilir; ilgili belediyenin ve mevzuatın resmî kaynağından doğrulanmalı, ülke geneli kuralı gibi yazılmamalı. Periyodik kontrol ayrıntısına girilmemeli (teknikisg.com alanı)."
  }
 ]
