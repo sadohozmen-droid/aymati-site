@@ -93,6 +93,34 @@ Sayfa: https://www.aymati.com.tr/vinc-statik-analizi
 6. Kurulum ya da kaldırma tarihi ne zaman?
 7. Kurulum yerinin krokisi veya fotoğrafını gönderebilir misiniz?
 
+## Kaldırma Aparatı Statik Hesabı (travers, kaldırma kirişi, kaldırma kulağı)
+
+Sayfa: https://www.aymati.com.tr/kaldirma-aparati-statik-hesabi
+
+1. Hangi aparat: travers / kaldırma kirişi, yayıcı kiriş, kaldırma kulağı, özel çatal veya kanca? Kaç adet?
+2. Aparatla kaldırılacak en ağır yük kaç kilogram (ton)?
+3. Aparat mevcut mu, yoksa yeni mi imal edilecek? İmalat çizimi ve malzeme bilgisi var mı; yoksa sahada ölçülecek mi?
+4. Aparatın fotoğrafını ve ana ölçülerini (boy, kesit, kulak / delik yerleri) gönderebilir misiniz?
+5. Sapanlar nasıl bağlanıyor: kaç noktadan, yaklaşık hangi açıyla? Aparat farklı yük veya sapan düzeniyle de kullanılacak mı?
+6. Kaldırma kulağı bir makineye veya kalıba kaynatılmış mı? (Öyleyse kulak, kaynak ve bağlandığı gövde birlikte değerlendirilir.)
+7. Talebin nedeni: periyodik kontrolde yazılan uygunsuzluk, aparata WLL etiketi yazılması, yurt dışından gelen aparatın eksik belgesi?
+
+Not: Hesap yük testinin yerine geçmez; periyodik kontrolde aparat ayrıca muayene edilir (sayfadaki SSS ile aynı ifade). Hesap yetersiz çıkarsa raporda güçlendirme önerisi veya daha düşük yük sınırı verilir; telefonda sonuç tahmini yapılmaz.
+
+## Monoray ve Vinç Yolu Statik Analizi (monoray, köprülü vinç yolu, konsol vinç)
+
+Sayfa: https://www.aymati.com.tr/monoray-vinc-yolu-statik-analizi · Saha listesi: `operasyon/sablonlar/kesif-vinc-temeli-monoray.md` (bölüm 2C)
+
+1. Vinç tipi nedir: monoray (caraskal), tek / çift kirişli köprülü vinç, konsol (pergel) vinç? Kapasitesi kaç ton?
+2. Ray veya vinç yolu toplam kaç metre; kolon / askı aralıkları (açıklıklar) yaklaşık ne kadar?
+3. Ray ve taşıyıcı yapının çizimi (çelik yapı projesi, imalat resmi) var mı, yoksa sahada mı imal edildi?
+4. Vinç etiketi okunuyor mu; tekerlek yükleri ve öz ağırlıklar gibi üretici belgeleri elinizde mi? (Etiket fotoğrafı yeterli.)
+5. Kapasite artırımı veya ikinci vinç eklenmesi planlanıyor mu?
+6. Kirişte sarkma, çatlak, gevşek cıvata gibi gözle görülür bir sorun var mı; periyodik kontrol raporunda ray / taşıyıcı için uygunsuzluk yazıldı mı?
+7. Keşif günü raya güvenli erişim (sepetli platform, sabit platform) ve vincin enerjisinin kesilmesi sağlanabilir mi?
+
+Not: Konsol vinç mevcut bir kolona veya duvara bağlanacaksa binanın statik projesi ayrıca istenir. Vinç periyodik kontrolü bu hizmetin konusu değildir; istenirse `vinc-periyodik-kontrolu` sayfasına yönlendirilir.
+
 ## Tabela ve Pilon Statik Hesabı
 
 Sayfa: https://www.aymati.com.tr/tabela-pilon-statik-hesabi
@@ -154,3 +182,27 @@ Sayfa: https://www.aymati.com.tr/faraday-kafesi-hesaplama
 7. Bina İstanbul içinde mi?
 
 Not: Hesap aracı yalnızca tahmini malzeme miktarı verir; fiyat keşiften sonra çıkar. Keşif ücreti sayfada yazan bilgidir (İstanbul içi; İstanbul dışı ayrıca bildirilir); telefonda söylemeden önce sayfadaki güncel metne bakın, başka tutar söylemeyin.
+
+---
+
+## Telehandler sorusu gelirse (blog yazısından gelen talep)
+
+Yazı: https://www.aymati.com.tr/blog-telehandler-risk-analizi-raporu
+
+Müşteri çoğu zaman "telehandler risk analizi raporu" ister. **Aymati risk değerlendirmesi hazırlamaz;** raporu işyerinin risk değerlendirmesi ekibi (iş güvenliği uzmanının yürütmesiyle) hazırlar, işveren onaylar. Aymati bu rapora girdi olacak hesapları teklif eder:
+
+- Ayak yükü, zemin basıncı ve altlık hesabı (yazı ve https://www.aymati.com.tr/vinc-statik-analizi ile aynı yaklaşım)
+- Atölye yapımı kanca, travers veya özel çatal aparatı için Kaldırma Aparatı Statik Hesabı
+- Makine döşeme, rampa veya çelik platform üzerinde çalışacaksa Platform Statik Analizi
+
+Kalıp cümle: "Risk analizi raporunu işyerinizin risk değerlendirmesi ekibi hazırlar. Biz bu rapora eklenecek ayak yükü ve zemin hesabını, gerekiyorsa aparat ve platform hesabını MMO kayıtlı makina mühendisi imzasıyla hazırlıyoruz."
+
+Telefonda sorulacaklar:
+
+1. Telehandlerın marka ve modeli nedir; hangi ataşmanlarla çalışacak (çatal, kanca / jib, kova, personel sepeti)? Üreticinin yük diyagramları elinizde mi?
+2. Kaldırılacak en ağır yük, en büyük erişim ve yükseklik ne kadar?
+3. Makine nerede çalışacak: doğal zemin, dolgu, asfalt / beton, yoksa döşeme, rampa veya platform üzerinde mi? Yakında kazı kenarı, kanal veya kapak var mı?
+4. Atölyede yapılmış bir kanca, travers veya özel çatal aparatı kullanılacak mı?
+5. Belgeyi kim istiyor (ana yüklenici, fabrika, müşteri tesisi) ve makine sahaya ne zaman girecek?
+
+Makinenin periyodik kontrolü sorulursa yalnız belge olarak istenir; risk analizinin ya da hesabın yerine geçmez. Risk değerlendirmesinin kendisi istenirse müşteri kendi iş güvenliği uzmanına yönlendirilir; yeni kapsam açılmaz.
