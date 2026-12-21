@@ -159,7 +159,7 @@
   ],
   "durum": "bekliyor",
   "pr": "",
-  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı. 15 Aralık notu: yazı ertelendi; resmigazete.gov.tr, mevzuat.gov.tr ve csb.gov.tr otomatik erişime kapalıydı, izin ve ruhsat hükümleri resmî metinden doğrulanamadı. İkincil kaynaklar toplu yapı (site) ile müstakil yapı ayrımında ve kat malikleri çoğunluğunda birbirini tutmuyor; resmî metin okunmadan yazılmamalı.",
+  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı. 15 Aralık notu: yazı ertelendi; resmigazete.gov.tr, mevzuat.gov.tr ve csb.gov.tr otomatik erişime kapalıydı, izin ve ruhsat hükümleri resmî metinden doğrulanamadı. İkincil kaynaklar toplu yapı (site) ile müstakil yapı ayrımında ve kat malikleri çoğunluğunda birbirini tutmuyor; resmî metin okunmadan yazılmamalı. 21 Aralık notu: yine ertelendi; resmigazete.gov.tr günlük sayfası otomatik erişimde izin isteğine takıldı, resmî metin okunamadı.",
   "oncelik": "gündem"
  },
  {
@@ -474,7 +474,8 @@
    "statik-analiz",
    "bolge-hadimkoy-arnavutkoy"
   ],
-  "durum": "bekliyor"
+  "durum": "taslak",
+  "pr": ""
  },
  {
   "no": 36,
