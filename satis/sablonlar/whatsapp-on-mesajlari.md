@@ -131,6 +131,39 @@ https://wa.me/905551428474?text=Merhaba%2C%20asma%20kat%20%2F%20platform%20i%C3%
 
 ---
 
+## 8. Kaldırma Aparatı Statik Hesabı
+
+Sayfa: `kaldirma-aparati-statik-hesabi`
+
+> Merhaba, Kaldırma Aparatı Statik Hesabı için teklif almak istiyorum. Aparat tipi ve adedi (travers, kaldırma kulağı vb.): … / Kaldırılacak en ağır yük (kg): … / Mevcut aparat mı, yeni imalat mı (çizim var mı): …
+
+Sorulan bilgilerin dayanağı: sayfadaki "Teklif için hangi bilgiler gerekiyor?" SSS'si (aparat adedi, yük, çizim) ve `hizmet-bazli-sorular.md` Kaldırma Aparatı bölümünün ilk üç sorusu. Fotoğraf ve ana ölçüler ilk cevapta istenir. Konum alanı yoktur; çoğu iş çizim / fotoğraf üzerinden yürür, keşif gerekirse ilk cevapta sorulur.
+
+Bağlantı:
+
+```
+https://wa.me/905551428474?text=Merhaba%2C%20Kald%C4%B1rma%20Aparat%C4%B1%20Statik%20Hesab%C4%B1%20i%C3%A7in%20teklif%20almak%20istiyorum.%20Aparat%20tipi%20ve%20adedi%20%28travers%2C%20kald%C4%B1rma%20kula%C4%9F%C4%B1%20vb.%29%3A%20%E2%80%A6%20%2F%20Kald%C4%B1r%C4%B1lacak%20en%20a%C4%9F%C4%B1r%20y%C3%BCk%20%28kg%29%3A%20%E2%80%A6%20%2F%20Mevcut%20aparat%20m%C4%B1%2C%20yeni%20imalat%20m%C4%B1%20%28%C3%A7izim%20var%20m%C4%B1%29%3A%20%E2%80%A6
+```
+
+---
+
+## 9. Monoray ve Vinç Yolu Statik Analizi
+
+Sayfa: `monoray-vinc-yolu-statik-analizi`
+
+> Merhaba, Monoray ve Vinç Yolu Statik Analizi için teklif almak istiyorum. Konum (ilçe): … / Vinç tipi ve kapasitesi (monoray, köprülü, konsol): … / Ray uzunluğu ve açıklıklar (m): …
+
+Sorulan bilgilerin dayanağı: iş tipi ve vinç; yük ve geometri; yer (`kesif-vinc-temeli-monoray.md` §5). Çizim durumu ve kapasite artırımı planı ilk cevapta sorulur.
+
+Bağlantı:
+
+```
+https://wa.me/905551428474?text=Merhaba%2C%20Monoray%20ve%20Vin%C3%A7%20Yolu%20Statik%20Analizi%20i%C3%A7in%20teklif%20almak%20istiyorum.%20Konum%20%28il%C3%A7e%29%3A%20%E2%80%A6%20%2F%20Vin%C3%A7%20tipi%20ve%20kapasitesi%20%28monoray%2C%20k%C3%B6pr%C3%BCl%C3%BC%2C%20konsol%29%3A%20%E2%80%A6%20%2F%20Ray%20uzunlu%C4%9Fu%20ve%20a%C3%A7%C4%B1kl%C4%B1klar%20%28m%29%3A%20%E2%80%A6
+```
+
+
+---
+
 ## İskele / Fuar Standı / Sahne için sayfaya göre ilk cümle
 
 Ortak metin üç hizmeti birlikte sunan bir yerde (ör. Statik Analiz küme sayfası) kullanılır. Tek bir hizmet sayfasında ilk cümle o sayfanın adıyla yazılır, alanlar aynı kalır:
