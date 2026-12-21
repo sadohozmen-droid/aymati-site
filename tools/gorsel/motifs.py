@@ -374,6 +374,17 @@ def kiris():
     for x in range(110, 541, 43): s += arrow(x, 110, x, 174, G, 2)
     s += Ln(100, 110, 540, 110, G, 1.5) + Tx(320, 96, 'q', 18, G, 'middle', 700) + P('M80 300 Q320 400 560 300', T, 2.5, '#f2c2001f') + Ln(80, 300, 560, 300, D, 1.5) + Tx(320, 350, 'M', 18, T, 'middle', 700)
     return s
+def sondurucu():
+    # kat planı: bölgeler, söndürücü noktaları, en uzak noktadan yürüme yolu
+    s = R(40, 40, 560, 360, L, 3) + Ln(300, 40, 300, 250, L, 2.5) + Ln(40, 250, 600, 250, L, 2.5) + Ln(450, 250, 450, 400, L, 2.5)
+    s += ''.join(R(x, 246, 34, 8, BG, 0, BG) for x in [150, 380, 520]) + R(296, 120, 8, 40, BG, 0, BG)
+    s += R(304, 44, 292, 202, T, 0, '#f2c2001a') + R(454, 254, 142, 142, G, 0, '#ff8a1f1f')
+    s += Tx(60, 70, 'OFİS', 13, D) + Tx(320, 70, 'ÜRETİM', 13, D) + Tx(60, 280, 'DEPO', 13, D) + Tx(468, 280, 'BOYA', 13, G)
+    for x, y in [(268, 210), (320, 214), (560, 60), (410, 262), (470, 360), (60, 362)]:
+        s += R(x, y, 18, 26, '#e8734a', 2, '#e8734a40') + Ln(x + 5, y - 4, x + 13, y - 4, '#e8734a', 2)
+    s += P('M575 300 H520 V372 H494', T, 2.5, extra='stroke-dasharray="7 6"') + C(575, 300, 6, T, 0, T) + Tx(500, 230, 'L ≤ Lmaks', 15, T, 'start', 700)
+    s += tag(330, 180, '13A · 89B', L)
+    return s
 def soru():
     s = C(320, 210, 140, L, 3, F) + Tx(320, 262, '?', 150, T, 'middle', 800, False)
     return s
