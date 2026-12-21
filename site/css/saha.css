@@ -163,7 +163,7 @@ footer a{color:#f3f0e8!important}footer a:hover{color:var(--y)!important}
 .mcta a.tk{background:var(--y)!important;border-color:var(--y)!important;color:var(--k)!important}
 
 /* düzeltmeler */
-.eyebrow{width:max-content!important;max-width:100%;white-space:normal}
+.eyebrow{width:fit-content!important;max-width:100%!important;white-space:normal}
 .hero .eyebrow,.dhero .eyebrow,.hero .hs-slide .eyebrow{color:var(--y)!important;background:var(--k)!important}
 .sheet{background:#111!important;border-color:var(--k)!important;color:#cfcabd!important}
 .hb-t{background:#2a2a2a!important;border-color:#555!important}
