@@ -675,6 +675,13 @@
   "motif": "yangin",
   "args": []
  },
+ "yangin-sondurucu-yerlesim-projesi": {
+  "title": "Yangın Söndürücü Yerleşim Projesi",
+  "eyebrow": "Projelendirme",
+  "alt": "Yangın Söndürücü Yerleşim Projesi: kat planında söndürücü noktaları ve yürüme mesafesi çizimi",
+  "motif": "sondurucu",
+  "args": []
+ },
  "yildirimdan-korunma-tesisati-paratoner-olcumu": {
   "title": "Paratoner Ölçümü ve Yıldırımdan Korunma Tesisatı Kontrolü",
   "eyebrow": "Periyodik Muayene",
