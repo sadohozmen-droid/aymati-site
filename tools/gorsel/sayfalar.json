@@ -865,5 +865,12 @@
   "alt": "Paratoner Hangi Binalarda Zorunlu? Yıldırımdan Korunma Gerekip Gerekmediğine Nasıl Karar Verilir?: konu çizimi",
   "motif": "paratoner",
   "args": []
+ },
+ "blog-raf-statik-raporu-icin-hangi-bilgi-ve-belgeler-gerekir": {
+  "title": "Raf Statik Raporu İçin Hangi Bilgi ve Belgeler Gerekir? Keşif Öncesi Kontrol Listesi",
+  "eyebrow": "Blog · İSG gelişmeleri",
+  "alt": "Raf Statik Raporu İçin Hangi Bilgi ve Belgeler Gerekir? Keşif Öncesi Kontrol Listesi: konu çizimi",
+  "motif": "raf",
+  "args": []
  }
 }
