@@ -137,6 +137,7 @@
 - [Yaşam Hattı ve Ankraj Noktası İçin Statik Hesap Gerekir mi?](https://www.aymati.com.tr/blog-cati-yasam-hatti-ve-ankraj-noktasi-statik-hesabi): Çatı ve platformlarda yaşam hattı ile ankraj noktasının bağlandığı yapı düşme yükünü taşır mı? Ne zaman statik hesap gerekir, hangi belgeler istenir, anlattık.
 - [Yeni Bina Yangın Yönetmeliği: Öne Çıkan Değişiklikler](https://www.aymati.com.tr/blog-bina-yangin-yonetmeligi-yenilikler-ozet): Bina Yangın Yönetmeliği Resmî Gazete'de yayımlandı, 1 Ocak 2028'de yürürlüğe giriyor. Yangın güvenlik raporu, şarj istasyonu, GES ve periyodik muayene kuralları.
 - [Yeni Makine Emniyeti Yönetmeliği (2023/1230/AB) Ne Getiriyor? Atölyede İmal Edilen Makine ve Kaldırma Aparatları](https://www.aymati.com.tr/blog-yeni-makine-emniyeti-yonetmeligi-ne-getiriyor): Yeni Makine Emniyeti Yönetmeliği kimi kapsıyor? Kendi kullanımı için makine ve kaldırma aparatı yapan atölyeler imalatçı mı sayılır, hangi belgeler gerekir?
+- [Çatı Makasına veya Çelik Kirişe Yük Asılacak: Statik Kontrol Gerekir mi?](https://www.aymati.com.tr/blog-cati-makasina-yuk-asilacak-statik-kontrol-gerekir-mi): Çatı makasına boru, sprinkler, klima kanalı veya el vinci asmadan önce statik kontrol gerekir mi? Hangi yükler riskli, kontrol nasıl yapılır, neler hazırlanır.
 
 ## Kurumsal
 - [Hakkımızda](https://www.aymati.com.tr/hakkimizda): Aymati Proje Mühendislik: EMO ve MMO kayıtlı mühendislerle projelendirme, periyodik muayene ve iş hijyeni ölçümleri. Gaziosmanpaşa, İstanbul.

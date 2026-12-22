@@ -652,9 +652,10 @@
    "monoray-vinc-yolu-statik-analizi",
    "blog-monoray-ve-vinc-yolu-statik-hesabi-nedir"
   ],
-  "durum": "bekliyor",
-  "pr": "",
-  "kaynak": "Gerekçe: 10 Aralık sıra takibinde 'monoray vinç yolu statik hesap' aramasında rakip bir firmanın 'çatı vinç ve sprinkler hattı asma yükü statik raporu' hizmet sayfası çıktı; takvimde mevcut yapıya sonradan eklenen askı yükleri konusu yok. Monoray yazısından farkı: vinç yolu değil, mevcut taşıyıcıya eklenen sabit askı yükleri. Yük ve tasarım esasları TSE (TS 498, TS EN 1991-1-1, TS EN 1993-1-1) kaynağından doğrulanmalı; mevzuat zorunluluğu genel ifade edilecek."
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/158",
+  "kaynak": "Gerekçe: 10 Aralık sıra takibinde 'monoray vinç yolu statik hesap' aramasında rakip bir firmanın 'çatı vinç ve sprinkler hattı asma yükü statik raporu' hizmet sayfası çıktı; takvimde mevcut yapıya sonradan eklenen askı yükleri konusu yok. Monoray yazısından farkı: vinç yolu değil, mevcut taşıyıcıya eklenen sabit askı yükleri. Yük ve tasarım esasları TSE (TS 498, TS EN 1991-1-1, TS EN 1993-1-1) kaynağından doğrulanmalı; mevzuat zorunluluğu genel ifade edilecek.",
+  "slug": "cati-makasina-yuk-asilacak-statik-kontrol-gerekir-mi"
  },
  {
   "no": 51,

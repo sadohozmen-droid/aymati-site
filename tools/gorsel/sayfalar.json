@@ -879,5 +879,12 @@
   "alt": "Raf Statik Raporu İçin Hangi Bilgi ve Belgeler Gerekir? Keşif Öncesi Kontrol Listesi: konu çizimi",
   "motif": "raf",
   "args": []
+ },
+ "blog-cati-makasina-yuk-asilacak-statik-kontrol-gerekir-mi": {
+  "title": "Çatı Makasına veya Çelik Kirişe Yük Asılacak: Statik Kontrol Gerekir mi?",
+  "eyebrow": "Blog · Sahadan uygunsuzluklar",
+  "alt": "Çatı Makasına veya Çelik Kirişe Yük Asılacak: Statik Kontrol Gerekir mi?: konu çizimi",
+  "motif": "kiris",
+  "args": []
  }
 }
