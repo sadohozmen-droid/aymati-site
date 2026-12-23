@@ -760,5 +760,17 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 20 Aralık sıra takibinde 'vinç temeli statik hesap raporu' aramasında ilk sırada dahan.com.tr'nin kule vinç belediye izinleri ve başvuru süreci yazısı çıktı; aymati.com.tr yok. Mevcut kule vinç yazısı temel ve ankraj hesabının ne zaman gerektiğini anlatıyor, izin ve başvuru dosyasını anlatmıyor. İstenen belgeler belediyeye göre değişebilir; ilgili belediyenin ve mevzuatın resmî kaynağından doğrulanmalı, ülke geneli kuralı gibi yazılmamalı. Periyodik kontrol ayrıntısına girilmemeli (teknikisg.com alanı)."
+ },
+ {
+  "no": 59,
+  "konu": "Metal (sandviç panel, trapez sac) çatıda Faraday kafesi: çatı kaplaması doğal yakalama ucu olarak kullanılabilir mi, ağ nereye ve nasıl tutturulur?",
+  "kategori": "saha",
+  "ilgili": [
+   "faraday-kafesi-hesaplama",
+   "yildirimdan-korunma-tesisati-projesi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 23 Aralık sıra takibinde 'faraday kafesi kurulumu fabrika çatısı' aramasında ilk sırada kontrolkalemi forumunda 'Metal sandviç panel çatıda Faraday kafesi' sorusu çıktı; aymati.com.tr yok. Takvimdeki 32 (Faraday mı paratoner mi) ve GES konusundan farklı niyet: metal çatı kaplamasında uygulama. Metal levhanın doğal bileşen sayılma koşulları (kalınlık, malzeme, delinme) TS EN 62305-3'ten doğrulanmalı; rakam standarttan alınmadan yazılmamalı."
  }
 ]
