@@ -772,5 +772,20 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: 23 Aralık sıra takibinde 'faraday kafesi kurulumu fabrika çatısı' aramasında ilk sırada kontrolkalemi forumunda 'Metal sandviç panel çatıda Faraday kafesi' sorusu çıktı; aymati.com.tr yok. Takvimdeki 32 (Faraday mı paratoner mi) ve GES konusundan farklı niyet: metal çatı kaplamasında uygulama. Metal levhanın doğal bileşen sayılma koşulları (kalınlık, malzeme, delinme) TS EN 62305-3'ten doğrulanmalı; rakam standarttan alınmadan yazılmamalı."
+ },
+ {
+  "no": 60,
+  "konu": "İskele ankrajı nasıl yapılır? Cephe iskelesini binaya bağlama planı ve statik hesap",
+  "kategori": "saha",
+  "ilgili": [
+   "iskele-statik-analizi",
+   "iskele-kurulum-projesi",
+   "statik-analiz"
+  ],
+  "durum": "yayında",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/161",
+  "slug": "iskele-ankraji-nasil-yapilir",
+  "oncelik": "gündem",
+  "kaynak": "ÇSGB Cephe İskelelerinde Güvenli Çalışma Rehberi (https://www.csgb.gov.tr/Media/nujlkoad/cephe_iskeleleri_guevenli_calisma_rehberi_in%C5%9Ft%C5%9Fb_revize.pdf); ÇSGB Cephe İskeleleri Kontrol Listesi (https://csgb.gov.tr/Media/r5cdy3cy/cephe-iskeleleri-kontrol-listesi.pdf)"
  }
 ]
