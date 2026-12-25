@@ -1,0 +1,9 @@
+{
+  "name": "aymati-sahne",
+  "private": true,
+  "description": "Ana sayfadaki 3D tesis sahnesi. npm install && npm run build -> site/js/tesis.js",
+  "scripts": {
+    "build": "esbuild tesis.js --bundle --minify --format=iife --target=es2020 --legal-comments=none --outfile=../../site/js/tesis.js"
+  },
+  "devDependencies": { "esbuild": "0.25.10", "three": "0.180.0" }
+}
