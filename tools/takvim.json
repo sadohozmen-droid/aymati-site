@@ -159,7 +159,7 @@
   ],
   "durum": "bekliyor",
   "pr": "",
-  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı. 15 Aralık notu: yazı ertelendi; resmigazete.gov.tr, mevzuat.gov.tr ve csb.gov.tr otomatik erişime kapalıydı, izin ve ruhsat hükümleri resmî metinden doğrulanamadı. İkincil kaynaklar toplu yapı (site) ile müstakil yapı ayrımında ve kat malikleri çoğunluğunda birbirini tutmuyor; resmî metin okunmadan yazılmamalı. 21 Aralık notu: yine ertelendi; resmigazete.gov.tr günlük sayfası otomatik erişimde izin isteğine takıldı, resmî metin okunamadı.",
+  "kaynak": "Resmî Gazete 10.12.2026/33456: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar Sayısı 12111) - müstakil binaların ortak alanları ve kamu kurumlarındaki şarj istasyonları kapsama alındı. Metin resmigazete.gov.tr üzerinden yeniden doğrulanmalı; şarj ünitesinin bağlantı ve proje şartları EMO / Elektrik İç Tesisleri Yönetmeliği'nden doğrulanmadan yazılmamalı. 15 Aralık notu: yazı ertelendi; resmigazete.gov.tr, mevzuat.gov.tr ve csb.gov.tr otomatik erişime kapalıydı, izin ve ruhsat hükümleri resmî metinden doğrulanamadı. İkincil kaynaklar toplu yapı (site) ile müstakil yapı ayrımında ve kat malikleri çoğunluğunda birbirini tutmuyor; resmî metin okunmadan yazılmamalı. 21 Aralık notu: yine ertelendi; resmigazete.gov.tr günlük sayfası otomatik erişimde izin isteğine takıldı, resmî metin okunamadı. 28 Aralık notu: yine ertelendi; arama sonuçlarında resmigazete.gov.tr 10.12.2026 sayısının bağlantısı çıkmadı, resmî metin okunamadı; yalnızca ikincil kaynaklar (alomaliye, haber siteleri) bulundu.",
   "oncelik": "gündem"
  },
  {
@@ -693,9 +693,10 @@
    "havalandirma-tesisat-projesi",
    "blog-patlamadan-korunma-dokumani-hangi-isyerlerine-zorunlu"
   ],
-  "durum": "bekliyor",
+  "durum": "taslak",
   "pr": "",
-  "kaynak": "Gerekçe: 16 Aralık sıra takibinde 'doğalgaz kazan dairesi patlamadan korunma dokümanı gerekir mi' aramasında başlıklara göre yalnızca genel PKD hizmet sayfaları çıktı, soruya özel yazı görülmedi; sitede PKD sayfa ve yazılarında kazan dairesi geçmiyor. Takvimdeki 4 (sektör listesi), 37 (boyahane) ve 47 (akaryakıt/LPG) konularından farklı niyet. Dayanak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633; kapsam istisnaları (gaz yakan cihazlar) resmî metinden okunmadan yazılmamalı. Kazan periyodik kontrolüne girilmeyecek (teknikisg.com alanı)."
+  "kaynak": "Gerekçe: 16 Aralık sıra takibinde 'doğalgaz kazan dairesi patlamadan korunma dokümanı gerekir mi' aramasında başlıklara göre yalnızca genel PKD hizmet sayfaları çıktı, soruya özel yazı görülmedi; sitede PKD sayfa ve yazılarında kazan dairesi geçmiyor. Takvimdeki 4 (sektör listesi), 37 (boyahane) ve 47 (akaryakıt/LPG) konularından farklı niyet. Dayanak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633; kapsam istisnaları (gaz yakan cihazlar) resmî metinden okunmadan yazılmamalı. Kazan periyodik kontrolüne girilmeyecek (teknikisg.com alanı). 28 Aralık notu: yazıldı. Kapsam istisnası (gaz yakan cihazların kullanımı) Madde 2 ve PKD Madde 10 resmî metin kopyasından okundu: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, RG 30.04.2013/28633 (resmî metin kopyası: https://rayp.adalet.gov.tr/resimler/275/dosya/calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik04-12-202510-36-am.pdf); ÇSGB uygulama rehberi: https://csgb.gov.tr/Media/jtdbfc44/çalişanlarin-patlayici-ortamlarin-tehlikelerinden-korunmalarina-ilişkin-uygulama-rehberi.pdf. Kazan dairesi şartları Binaların Yangından Korunması Hakkında Yönetmelik metninden (aile.gov.tr kopyası) okundu; madde numarası ve sayısal değer yazılmadı.",
+  "slug": "dogal-gazli-kazan-dairesi-patlamadan-korunma-dokumani-gerekir-mi"
  },
  {
   "no": 54,
@@ -787,5 +788,31 @@
   "slug": "iskele-ankraji-nasil-yapilir",
   "oncelik": "gündem",
   "kaynak": "ÇSGB Cephe İskelelerinde Güvenli Çalışma Rehberi (https://www.csgb.gov.tr/Media/nujlkoad/cephe_iskeleleri_guevenli_calisma_rehberi_in%C5%9Ft%C5%9Fb_revize.pdf); ÇSGB Cephe İskeleleri Kontrol Listesi (https://csgb.gov.tr/Media/r5cdy3cy/cephe-iskeleleri-kontrol-listesi.pdf)"
+ },
+ {
+  "no": 61,
+  "konu": "Patlamadan korunma dokümanında neler bulunur? Yönetmeliğin istediği asgari içerik ve bölge haritası",
+  "kategori": "mevzuat",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "blog-tehlikeli-bolge-siniflandirmasi-nedir-bolge-0-1-2-20-21-22",
+   "havalandirma-tesisat-projesi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: 28 Aralık taramasında PKD Madde 10(2) içerik listesi resmî metinden okundu (risk belirleme, önlemler, Ek-1'e göre sınıflandırılmış yerler, Ek-2/Ek-3 uygulanacak yerler, ekipman güvenliği ve İş Ekipmanları Yönetmeliği'ne uygunluk). Sitede 'hangi işyerlerine zorunlu', 'ne zaman güncellenir' ve 'kim hazırlar' (no 30) var; içerik/şablon niyeti yok. Kaynak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, RG 30.04.2013/28633 (resmî metin kopyası: https://rayp.adalet.gov.tr/resimler/275/dosya/calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik04-12-202510-36-am.pdf); ÇSGB uygulama rehberi: https://csgb.gov.tr/Media/jtdbfc44/çalişanlarin-patlayici-ortamlarin-tehlikelerinden-korunmalarina-ilişkin-uygulama-rehberi.pdf"
+ },
+ {
+  "no": 62,
+  "konu": "Patlayıcı ortam uyarı işareti (Ex levhası) zorunlu mu, nereye asılır? Tehlikeli bölge girişlerinin işaretlenmesi",
+  "kategori": "saha",
+  "ilgili": [
+   "patlamadan-korunma-dokumani",
+   "blog-tehlikeli-bolge-siniflandirmasi-nedir-bolge-0-1-2-20-21-22",
+   "acil-durum-tahliye-plani-projesi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "kaynak": "Gerekçe: Yönetmelik Madde 9 işverenin Ek-4'teki uyarı işaretini yerleştirmesini istiyor (28 Aralık taramasında resmî metin kopyasından okundu). İşaretin biçimi ve yeri Ek-4'ten aynen doğrulanmalı. Kaynak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, RG 30.04.2013/28633 (resmî metin kopyası: https://rayp.adalet.gov.tr/resimler/275/dosya/calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik04-12-202510-36-am.pdf); ÇSGB uygulama rehberi: https://csgb.gov.tr/Media/jtdbfc44/çalişanlarin-patlayici-ortamlarin-tehlikelerinden-korunmalarina-ilişkin-uygulama-rehberi.pdf"
  }
 ]
