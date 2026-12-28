@@ -694,7 +694,7 @@
    "blog-patlamadan-korunma-dokumani-hangi-isyerlerine-zorunlu"
   ],
   "durum": "taslak",
-  "pr": "",
+  "pr": "https://github.com/sadohozmen-droid/aymati-site/pull/168",
   "kaynak": "Gerekçe: 16 Aralık sıra takibinde 'doğalgaz kazan dairesi patlamadan korunma dokümanı gerekir mi' aramasında başlıklara göre yalnızca genel PKD hizmet sayfaları çıktı, soruya özel yazı görülmedi; sitede PKD sayfa ve yazılarında kazan dairesi geçmiyor. Takvimdeki 4 (sektör listesi), 37 (boyahane) ve 47 (akaryakıt/LPG) konularından farklı niyet. Dayanak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, Resmî Gazete 30.04.2013/28633; kapsam istisnaları (gaz yakan cihazlar) resmî metinden okunmadan yazılmamalı. Kazan periyodik kontrolüne girilmeyecek (teknikisg.com alanı). 28 Aralık notu: yazıldı. Kapsam istisnası (gaz yakan cihazların kullanımı) Madde 2 ve PKD Madde 10 resmî metin kopyasından okundu: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, RG 30.04.2013/28633 (resmî metin kopyası: https://rayp.adalet.gov.tr/resimler/275/dosya/calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik04-12-202510-36-am.pdf); ÇSGB uygulama rehberi: https://csgb.gov.tr/Media/jtdbfc44/çalişanlarin-patlayici-ortamlarin-tehlikelerinden-korunmalarina-ilişkin-uygulama-rehberi.pdf. Kazan dairesi şartları Binaların Yangından Korunması Hakkında Yönetmelik metninden (aile.gov.tr kopyası) okundu; madde numarası ve sayısal değer yazılmadı.",
   "slug": "dogal-gazli-kazan-dairesi-patlamadan-korunma-dokumani-gerekir-mi"
  },
