@@ -907,5 +907,12 @@
   "alt": "Depo Raflarında Deprem Güvenliği: Raflar Zemine Nasıl Ankrajlanır, Statik Hesapta Deprem Yükü Nasıl Dikkate Alınır?: konu çizimi",
   "motif": "raf",
   "args": []
+ },
+ "blog-akredite-muayene-raporu-statik-hesap-ve-proje-farki": {
+  "title": "Akredite Muayene Raporu, Statik Hesap ve Proje Farkı: TÜRKAK Bülteni Ne Diyor?",
+  "eyebrow": "Blog · İSG gelişmeleri",
+  "alt": "Akredite Muayene Raporu, Statik Hesap ve Proje Farkı: TÜRKAK Bülteni Ne Diyor?: konu çizimi",
+  "motif": "kontrol",
+  "args": []
  }
 }
