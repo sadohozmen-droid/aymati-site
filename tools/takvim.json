@@ -814,5 +814,21 @@
   "durum": "bekliyor",
   "pr": "",
   "kaynak": "Gerekçe: Yönetmelik Madde 9 işverenin Ek-4'teki uyarı işaretini yerleştirmesini istiyor (28 Aralık taramasında resmî metin kopyasından okundu). İşaretin biçimi ve yeri Ek-4'ten aynen doğrulanmalı. Kaynak: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik, RG 30.04.2013/28633 (resmî metin kopyası: https://rayp.adalet.gov.tr/resimler/275/dosya/calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik04-12-202510-36-am.pdf); ÇSGB uygulama rehberi: https://csgb.gov.tr/Media/jtdbfc44/çalişanlarin-patlayici-ortamlarin-tehlikelerinden-korunmalarina-ilişkin-uygulama-rehberi.pdf"
+ },
+ {
+  "no": 63,
+  "konu": "Akredite muayene raporu, statik hesap ve proje farkı: TÜRKAK Akreditasyon Bülteni 13. sayı",
+  "kategori": "isg",
+  "ilgili": [
+   "statik-analiz",
+   "projelendirme",
+   "raf-statik-analizi",
+   "periyodik-muayene"
+  ],
+  "durum": "yayında",
+  "pr": "",
+  "slug": "akredite-muayene-raporu-statik-hesap-ve-proje-farki",
+  "oncelik": "gündem",
+  "kaynak": "TÜRKAK Akreditasyon Bülteni, Sayı 13 (https://www.turkak.org.tr/akreditasyon-bulteni/akreditasyon-bulteni-sayi-13)"
  }
 ]

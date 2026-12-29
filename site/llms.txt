@@ -100,6 +100,7 @@
 - [Tuzla OSB ve Tuzla: PKD, VOC Ölçümü, Vinç](https://www.aymati.com.tr/bolge-tuzla-osb-tuzla): Tuzla'daki kimya, boya, metal işleme ve tersane işletmeleri için patlamadan korunma dokümanı, VOC ve gaz ölçümü, topraklama, vinç ve kaldırma aparatı kontrolü.
 
 ## Blog
+- [Akredite Muayene Raporu, Statik Hesap ve Proje Farkı: TÜRKAK Bülteni Ne Diyor?](https://www.aymati.com.tr/blog-akredite-muayene-raporu-statik-hesap-ve-proje-farki): Akredite muayene raporu, statik hesap raporu ve proje farkı nedir, hangisi ne zaman gerekir? TÜRKAK Akreditasyon Bülteni 13. sayı ışığında kısa rehber.
 - [Asma Kat Statik Hesabı Gerekir mi? Yük Sınırı](https://www.aymati.com.tr/blog-asma-kat-statik-hesabi-gerekir-mi): Depoya çelik asma kat eklerken statik hesap gerekir mi? Taşıma kapasitesi nasıl belirlenir, projesi olmayan mezanin nasıl belgelenir, raporda neler olur?
 - [Ağır Sanayide Patlama ve Büyük Kaza Riskine Karşı Kontroller](https://www.aymati.com.tr/blog-agir-sanayide-patlama-ve-buyuk-kaza-riskine-karsi-temel-kontroller): Ağır sanayi tesislerinde patlama ve büyük kaza riskini azaltan temel yükümlülükler: risk değerlendirmesi, patlamadan korunma dokümanı, periyodik kontroller ve bakım dönemi güvenliği.
 - [Blog: Mevzuat, İSG ve Sahadan Notlar](https://www.aymati.com.tr/blog): Periyodik kontrol mevzuatı, Çalışma ve Sosyal Güvenlik Bakanlığı duyuruları, iş güvenliği gelişmeleri ve sahada karşılaşılan uygunsuzluklar.
