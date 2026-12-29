@@ -900,5 +900,12 @@
   "alt": "Doğal Gazlı Kazan Dairesi İçin Patlamadan Korunma Dokümanı Gerekir mi?: konu çizimi",
   "motif": "atex",
   "args": []
+ },
+ "blog-depo-raflarinda-deprem-guvenligi-ankraj-ve-statik-hesap": {
+  "title": "Depo Raflarında Deprem Güvenliği: Raflar Zemine Nasıl Ankrajlanır, Statik Hesapta Deprem Yükü Nasıl Dikkate Alınır?",
+  "eyebrow": "Blog · İSG gelişmeleri",
+  "alt": "Depo Raflarında Deprem Güvenliği: Raflar Zemine Nasıl Ankrajlanır, Statik Hesapta Deprem Yükü Nasıl Dikkate Alınır?: konu çizimi",
+  "motif": "raf",
+  "args": []
  }
 }
