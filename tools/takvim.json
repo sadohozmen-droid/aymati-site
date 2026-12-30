@@ -830,5 +830,20 @@
   "slug": "akredite-muayene-raporu-statik-hesap-ve-proje-farki",
   "oncelik": "gündem",
   "kaynak": "TÜRKAK Akreditasyon Bülteni, Sayı 13 (https://www.turkak.org.tr/akreditasyon-bulteni/akreditasyon-bulteni-sayi-13)"
+ },
+ {
+  "no": 64,
+  "konu": "Mobil vinç kurulacak zemin taşır mı? Ayak yükü, zemin basıncı ve altlık plakası hesabı",
+  "kategori": "statik",
+  "ilgili": [
+   "vinc-statik-analizi",
+   "statik-analiz",
+   "kaldirma-aparati-statik-hesabi"
+  ],
+  "durum": "bekliyor",
+  "pr": "",
+  "slug": "mobil-vinc-ayak-yuku-ve-zemin-basinci-hesabi",
+  "oncelik": "normal",
+  "kaynak": "Gerekçe: 30 Aralık sıra takibinde vinç sorgularında rakipler kule vinç temeline odaklanıyor; vinc-statik-analizi sayfası mobil vinç ayak yükünü de kapsıyor ama blogda bu niyete yazı yok (kule vinç yazısından farklı niyet). Standart ve mevzuat atıfları resmî kaynaktan doğrulanmadan yazılmamalı. Periyodik kontrole girilmeyecek (teknikisg.com alanı)."
  }
 ]
